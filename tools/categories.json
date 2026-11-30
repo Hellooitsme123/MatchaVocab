@@ -1,0 +1,1241 @@
+{
+ "_note": "Word categories for progress tracking. A word has 0-2 categories; not every word needs one. Category names are never shown during a question. Rerun node tools/build.js after editing.",
+ "categories": [
+  {
+   "id": "character",
+   "name": "Character & personality"
+  },
+  {
+   "id": "feelings",
+   "name": "Feelings & moods"
+  },
+  {
+   "id": "speech",
+   "name": "Speech & argument"
+  },
+  {
+   "id": "truth",
+   "name": "Truth & deception"
+  },
+  {
+   "id": "praise",
+   "name": "Praise & criticism"
+  },
+  {
+   "id": "power",
+   "name": "Power & politics"
+  },
+  {
+   "id": "law",
+   "name": "Law & ethics"
+  },
+  {
+   "id": "money",
+   "name": "Money & resources"
+  },
+  {
+   "id": "nature",
+   "name": "Science & nature"
+  },
+  {
+   "id": "change",
+   "name": "Change & time"
+  },
+  {
+   "id": "amount",
+   "name": "More & less"
+  },
+  {
+   "id": "mind",
+   "name": "Thinking & reasoning"
+  }
+ ],
+ "words": {
+  "adamant": [
+   "character"
+  ],
+  "affluent": [
+   "money"
+  ],
+  "allocate": [
+   "money"
+  ],
+  "ambiguous": [
+   "speech"
+  ],
+  "ambivalent": [
+   "feelings"
+  ],
+  "apathy": [
+   "feelings"
+  ],
+  "arid": [
+   "nature"
+  ],
+  "augment": [
+   "amount"
+  ],
+  "belligerent": [
+   "character"
+  ],
+  "benevolent": [
+   "character"
+  ],
+  "callous": [
+   "character"
+  ],
+  "candid": [
+   "truth",
+   "speech"
+  ],
+  "caustic": [
+   "speech"
+  ],
+  "circumvent": [
+   "law"
+  ],
+  "clandestine": [
+   "truth"
+  ],
+  "complacent": [
+   "character"
+  ],
+  "concede": [
+   "speech"
+  ],
+  "conscientious": [
+   "character"
+  ],
+  "copious": [
+   "amount"
+  ],
+  "credence": [
+   "truth"
+  ],
+  "cryptic": [
+   "speech"
+  ],
+  "culpable": [
+   "law"
+  ],
+  "cynical": [
+   "character"
+  ],
+  "deference": [
+   "character"
+  ],
+  "deluge": [
+   "amount"
+  ],
+  "denounce": [
+   "praise"
+  ],
+  "devoid": [
+   "amount"
+  ],
+  "disingenuous": [
+   "truth"
+  ],
+  "dispel": [
+   "truth"
+  ],
+  "disseminate": [
+   "speech"
+  ],
+  "egalitarian": [
+   "power"
+  ],
+  "elicit": [
+   "speech"
+  ],
+  "erratic": [
+   "change"
+  ],
+  "evoke": [
+   "feelings"
+  ],
+  "exemplary": [
+   "praise"
+  ],
+  "exorbitant": [
+   "money"
+  ],
+  "fluctuate": [
+   "change"
+  ],
+  "folly": [
+   "character"
+  ],
+  "fortitude": [
+   "character"
+  ],
+  "frugal": [
+   "money"
+  ],
+  "inert": [
+   "nature"
+  ],
+  "innate": [
+   "nature"
+  ],
+  "insatiable": [
+   "amount"
+  ],
+  "intrepid": [
+   "character"
+  ],
+  "invoke": [
+   "law"
+  ],
+  "latent": [
+   "change"
+  ],
+  "lavish": [
+   "money"
+  ],
+  "lucid": [
+   "speech"
+  ],
+  "lucrative": [
+   "money"
+  ],
+  "meticulous": [
+   "character"
+  ],
+  "mitigate": [
+   "amount"
+  ],
+  "myriad": [
+   "amount"
+  ],
+  "nefarious": [
+   "law"
+  ],
+  "nuance": [
+   "speech",
+   "mind"
+  ],
+  "plethora": [
+   "amount"
+  ],
+  "pragmatic": [
+   "character"
+  ],
+  "pretext": [
+   "truth"
+  ],
+  "procure": [
+   "money"
+  ],
+  "prolific": [
+   "amount"
+  ],
+  "proponent": [
+   "speech"
+  ],
+  "quell": [
+   "power"
+  ],
+  "rampant": [
+   "amount"
+  ],
+  "rapport": [
+   "feelings"
+  ],
+  "rectify": [
+   "change"
+  ],
+  "refute": [
+   "truth",
+   "speech"
+  ],
+  "reiterate": [
+   "speech"
+  ],
+  "relinquish": [
+   "power"
+  ],
+  "resilient": [
+   "character"
+  ],
+  "rudimentary": [
+   "change"
+  ],
+  "scrutinize": [
+   "truth",
+   "mind"
+  ],
+  "shrewd": [
+   "character",
+   "mind"
+  ],
+  "solace": [
+   "feelings"
+  ],
+  "somber": [
+   "feelings"
+  ],
+  "sporadic": [
+   "change"
+  ],
+  "spurious": [
+   "truth"
+  ],
+  "stagnant": [
+   "change"
+  ],
+  "stringent": [
+   "law"
+  ],
+  "tenacity": [
+   "character"
+  ],
+  "tenet": [
+   "law"
+  ],
+  "tranquil": [
+   "feelings"
+  ],
+  "transient": [
+   "change"
+  ],
+  "ubiquitous": [
+   "amount"
+  ],
+  "venerable": [
+   "change"
+  ],
+  "abate": [
+   "amount"
+  ],
+  "abdicate": [
+   "power"
+  ],
+  "acquiesce": [
+   "power"
+  ],
+  "allude": [
+   "speech"
+  ],
+  "ameliorate": [
+   "change"
+  ],
+  "anachronism": [
+   "change"
+  ],
+  "antipathy": [
+   "feelings"
+  ],
+  "ascetic": [
+   "character"
+  ],
+  "assuage": [
+   "feelings"
+  ],
+  "attenuate": [
+   "amount"
+  ],
+  "avarice": [
+   "money"
+  ],
+  "belie": [
+   "truth"
+  ],
+  "bulwark": [
+   "power"
+  ],
+  "capricious": [
+   "character"
+  ],
+  "chagrin": [
+   "feelings"
+  ],
+  "charlatan": [
+   "truth"
+  ],
+  "cogent": [
+   "speech",
+   "mind"
+  ],
+  "conciliatory": [
+   "speech"
+  ],
+  "consternation": [
+   "feelings"
+  ],
+  "corroborate": [
+   "truth",
+   "mind"
+  ],
+  "dearth": [
+   "amount"
+  ],
+  "debunk": [
+   "truth"
+  ],
+  "deleterious": [
+   "nature"
+  ],
+  "delineate": [
+   "speech"
+  ],
+  "denigrate": [
+   "praise"
+  ],
+  "deplete": [
+   "money"
+  ],
+  "despondent": [
+   "feelings"
+  ],
+  "didactic": [
+   "speech"
+  ],
+  "dispassionate": [
+   "character"
+  ],
+  "divulge": [
+   "truth"
+  ],
+  "elucidate": [
+   "speech",
+   "mind"
+  ],
+  "encroach": [
+   "law"
+  ],
+  "engender": [
+   "change"
+  ],
+  "ephemeral": [
+   "change"
+  ],
+  "equivocal": [
+   "speech"
+  ],
+  "erudite": [
+   "character",
+   "mind"
+  ],
+  "espouse": [
+   "speech"
+  ],
+  "extraneous": [
+   "amount"
+  ],
+  "fallacious": [
+   "truth",
+   "mind"
+  ],
+  "fastidious": [
+   "character"
+  ],
+  "flippant": [
+   "character"
+  ],
+  "fortuitous": [
+   "change"
+  ],
+  "furtive": [
+   "truth"
+  ],
+  "gregarious": [
+   "character"
+  ],
+  "hubris": [
+   "character"
+  ],
+  "incisive": [
+   "speech",
+   "mind"
+  ],
+  "incredulous": [
+   "truth",
+   "mind"
+  ],
+  "indomitable": [
+   "character"
+  ],
+  "inscrutable": [
+   "character"
+  ],
+  "instigate": [
+   "power"
+  ],
+  "intransigent": [
+   "character"
+  ],
+  "irreverent": [
+   "character"
+  ],
+  "judicious": [
+   "character"
+  ],
+  "laconic": [
+   "speech"
+  ],
+  "laudable": [
+   "praise"
+  ],
+  "magnanimous": [
+   "character"
+  ],
+  "malleable": [
+   "nature"
+  ],
+  "mercurial": [
+   "feelings"
+  ],
+  "modicum": [
+   "amount"
+  ],
+  "nebulous": [
+   "speech"
+  ],
+  "nonchalant": [
+   "feelings"
+  ],
+  "obsequious": [
+   "praise"
+  ],
+  "obstinate": [
+   "character"
+  ],
+  "ostensible": [
+   "truth"
+  ],
+  "paucity": [
+   "amount"
+  ],
+  "pecuniary": [
+   "money"
+  ],
+  "placate": [
+   "feelings"
+  ],
+  "posit": [
+   "speech",
+   "mind"
+  ],
+  "rancor": [
+   "feelings"
+  ],
+  "relegate": [
+   "power"
+  ],
+  "repudiate": [
+   "truth"
+  ],
+  "rescind": [
+   "law"
+  ],
+  "reticence": [
+   "character"
+  ],
+  "sanctimonious": [
+   "character"
+  ],
+  "sanguine": [
+   "feelings"
+  ],
+  "scrupulous": [
+   "law"
+  ],
+  "squander": [
+   "money"
+  ],
+  "strident": [
+   "speech"
+  ],
+  "substantiate": [
+   "truth",
+   "mind"
+  ],
+  "supplant": [
+   "change"
+  ],
+  "surmise": [
+   "truth",
+   "mind"
+  ],
+  "trepidation": [
+   "feelings"
+  ],
+  "trite": [
+   "speech"
+  ],
+  "urbane": [
+   "character"
+  ],
+  "usurp": [
+   "power"
+  ],
+  "vapid": [
+   "speech"
+  ],
+  "verbose": [
+   "speech"
+  ],
+  "vestige": [
+   "change"
+  ],
+  "vicarious": [
+   "feelings"
+  ],
+  "zealot": [
+   "character"
+  ],
+  "abrogate": [
+   "law"
+  ],
+  "abstruse": [
+   "speech",
+   "mind"
+  ],
+  "acrimony": [
+   "feelings"
+  ],
+  "admonish": [
+   "praise"
+  ],
+  "alacrity": [
+   "character"
+  ],
+  "assiduous": [
+   "character"
+  ],
+  "berate": [
+   "praise"
+  ],
+  "burgeon": [
+   "amount"
+  ],
+  "cajole": [
+   "praise"
+  ],
+  "castigate": [
+   "praise"
+  ],
+  "chicanery": [
+   "truth"
+  ],
+  "chide": [
+   "praise"
+  ],
+  "churlish": [
+   "character"
+  ],
+  "compunction": [
+   "law",
+   "feelings"
+  ],
+  "credulity": [
+   "truth",
+   "mind"
+  ],
+  "debilitate": [
+   "nature"
+  ],
+  "deprecate": [
+   "praise"
+  ],
+  "deride": [
+   "praise"
+  ],
+  "diffident": [
+   "character"
+  ],
+  "digression": [
+   "speech"
+  ],
+  "dilatory": [
+   "change"
+  ],
+  "dilettante": [
+   "character"
+  ],
+  "disputatious": [
+   "speech"
+  ],
+  "ebullient": [
+   "feelings"
+  ],
+  "efface": [
+   "change"
+  ],
+  "embroil": [
+   "power"
+  ],
+  "equanimity": [
+   "feelings"
+  ],
+  "exhort": [
+   "speech"
+  ],
+  "extemporaneous": [
+   "speech"
+  ],
+  "extol": [
+   "praise"
+  ],
+  "fatuous": [
+   "character"
+  ],
+  "histrionic": [
+   "character"
+  ],
+  "ignominious": [
+   "feelings"
+  ],
+  "impudence": [
+   "character"
+  ],
+  "impugn": [
+   "truth",
+   "praise"
+  ],
+  "indolent": [
+   "character"
+  ],
+  "ingenuous": [
+   "truth",
+   "character"
+  ],
+  "ingratiate": [
+   "praise"
+  ],
+  "inundate": [
+   "amount"
+  ],
+  "irascible": [
+   "feelings"
+  ],
+  "jocular": [
+   "character"
+  ],
+  "lackadaisical": [
+   "character"
+  ],
+  "maudlin": [
+   "feelings"
+  ],
+  "neophyte": [
+   "change"
+  ],
+  "obdurate": [
+   "character"
+  ],
+  "obfuscate": [
+   "speech"
+  ],
+  "officious": [
+   "character"
+  ],
+  "ostracize": [
+   "power"
+  ],
+  "palliate": [
+   "feelings"
+  ],
+  "pedant": [
+   "character"
+  ],
+  "peevish": [
+   "feelings"
+  ],
+  "penurious": [
+   "money"
+  ],
+  "peremptory": [
+   "power"
+  ],
+  "perfunctory": [
+   "character"
+  ],
+  "platitude": [
+   "speech"
+  ],
+  "presage": [
+   "change"
+  ],
+  "promulgate": [
+   "law"
+  ],
+  "punctilious": [
+   "law"
+  ],
+  "pusillanimous": [
+   "character"
+  ],
+  "quixotic": [
+   "character"
+  ],
+  "recalcitrant": [
+   "power"
+  ],
+  "recant": [
+   "truth"
+  ],
+  "ruminate": [
+   "speech",
+   "mind"
+  ],
+  "sagacious": [
+   "character",
+   "mind"
+  ],
+  "solicitous": [
+   "character"
+  ],
+  "sophistry": [
+   "truth",
+   "speech"
+  ],
+  "soporific": [
+   "nature"
+  ],
+  "supercilious": [
+   "character"
+  ],
+  "surfeit": [
+   "amount"
+  ],
+  "sycophant": [
+   "character"
+  ],
+  "temerity": [
+   "character"
+  ],
+  "torpor": [
+   "feelings"
+  ],
+  "tractable": [
+   "power"
+  ],
+  "truculent": [
+   "character"
+  ],
+  "venal": [
+   "money",
+   "law"
+  ],
+  "vicissitude": [
+   "change"
+  ],
+  "advocate": [
+   "speech"
+  ],
+  "anomaly": [
+   "mind"
+  ],
+  "arbitrary": [
+   "mind"
+  ],
+  "benign": [
+   "character"
+  ],
+  "coherent": [
+   "mind",
+   "speech"
+  ],
+  "compelling": [
+   "speech"
+  ],
+  "succinct": [
+   "speech"
+  ],
+  "consensus": [
+   "power"
+  ],
+  "pervasive": [
+   "amount"
+  ],
+  "diligent": [
+   "character"
+  ],
+  "diminish": [
+   "amount"
+  ],
+  "discrepancy": [
+   "truth"
+  ],
+  "contentious": [
+   "speech"
+  ],
+  "dogmatic": [
+   "character",
+   "mind"
+  ],
+  "dubious": [
+   "truth"
+  ],
+  "empirical": [
+   "mind",
+   "nature"
+  ],
+  "endorse": [
+   "praise"
+  ],
+  "explicit": [
+   "speech"
+  ],
+  "implicit": [
+   "speech"
+  ],
+  "fervent": [
+   "feelings"
+  ],
+  "hypothetical": [
+   "mind"
+  ],
+  "impartial": [
+   "law"
+  ],
+  "integrity": [
+   "character"
+  ],
+  "lament": [
+   "feelings"
+  ],
+  "meager": [
+   "amount"
+  ],
+  "obsolete": [
+   "change"
+  ],
+  "paradox": [
+   "mind"
+  ],
+  "plausible": [
+   "truth"
+  ],
+  "profound": [
+   "mind"
+  ],
+  "prudent": [
+   "character"
+  ],
+  "reluctant": [
+   "feelings"
+  ],
+  "resolute": [
+   "character"
+  ],
+  "skeptical": [
+   "mind"
+  ],
+  "speculate": [
+   "mind"
+  ],
+  "undermine": [
+   "power"
+  ],
+  "versatile": [
+   "character"
+  ],
+  "vindicate": [
+   "law"
+  ],
+  "volatile": [
+   "change"
+  ],
+  "wary": [
+   "feelings"
+  ],
+  "exacerbate": [
+   "change"
+  ],
+  "aloof": [
+   "character"
+  ],
+  "apprehensive": [
+   "feelings"
+  ],
+  "archaic": [
+   "change"
+  ],
+  "astute": [
+   "mind"
+  ],
+  "audacious": [
+   "character"
+  ],
+  "austere": [
+   "character"
+  ],
+  "banal": [
+   "speech"
+  ],
+  "censure": [
+   "praise"
+  ],
+  "coalesce": [
+   "change"
+  ],
+  "conjecture": [
+   "mind"
+  ],
+  "contrite": [
+   "feelings"
+  ],
+  "convoluted": [
+   "speech"
+  ],
+  "decorum": [
+   "character"
+  ],
+  "demagogue": [
+   "power"
+  ],
+  "derogatory": [
+   "praise"
+  ],
+  "duplicity": [
+   "truth"
+  ],
+  "eminent": [
+   "praise"
+  ],
+  "enmity": [
+   "feelings"
+  ],
+  "exonerate": [
+   "law"
+  ],
+  "garrulous": [
+   "speech"
+  ],
+  "hackneyed": [
+   "speech"
+  ],
+  "hegemony": [
+   "power"
+  ],
+  "iconoclast": [
+   "character"
+  ],
+  "idiosyncratic": [
+   "character"
+  ],
+  "impetuous": [
+   "character"
+  ],
+  "implacable": [
+   "feelings"
+  ],
+  "indignant": [
+   "feelings"
+  ],
+  "insular": [
+   "character"
+  ],
+  "lethargic": [
+   "feelings"
+  ],
+  "mollify": [
+   "feelings"
+  ],
+  "morose": [
+   "feelings"
+  ],
+  "myopic": [
+   "mind"
+  ],
+  "opulent": [
+   "money"
+  ],
+  "partisan": [
+   "power"
+  ],
+  "precocious": [
+   "character"
+  ],
+  "prodigal": [
+   "money"
+  ],
+  "propriety": [
+   "law"
+  ],
+  "provincial": [
+   "character"
+  ],
+  "querulous": [
+   "character"
+  ],
+  "reprehensible": [
+   "law"
+  ],
+  "rebuke": [
+   "praise"
+  ],
+  "stoic": [
+   "character"
+  ],
+  "redundant": [
+   "speech"
+  ],
+  "tacit": [
+   "speech"
+  ],
+  "tangential": [
+   "speech"
+  ],
+  "tirade": [
+   "speech"
+  ],
+  "unprecedented": [
+   "change"
+  ],
+  "vehement": [
+   "feelings"
+  ],
+  "vilify": [
+   "praise"
+  ],
+  "whimsical": [
+   "character"
+  ],
+  "petulant": [
+   "character"
+  ],
+  "abjure": [
+   "speech"
+  ],
+  "anathema": [
+   "feelings"
+  ],
+  "apocryphal": [
+   "truth"
+  ],
+  "approbation": [
+   "praise"
+  ],
+  "cabal": [
+   "power"
+  ],
+  "calumny": [
+   "truth",
+   "praise"
+  ],
+  "capitulate": [
+   "power"
+  ],
+  "cavalier": [
+   "character"
+  ],
+  "craven": [
+   "character"
+  ],
+  "decry": [
+   "praise"
+  ],
+  "demur": [
+   "speech"
+  ],
+  "diatribe": [
+   "speech"
+  ],
+  "tendentious": [
+   "truth"
+  ],
+  "evanescent": [
+   "change"
+  ],
+  "exculpate": [
+   "law"
+  ],
+  "fecund": [
+   "nature"
+  ],
+  "gainsay": [
+   "speech"
+  ],
+  "grandiloquent": [
+   "speech"
+  ],
+  "harangue": [
+   "speech"
+  ],
+  "inchoate": [
+   "change"
+  ],
+  "inveterate": [
+   "character"
+  ],
+  "invective": [
+   "speech"
+  ],
+  "loquacious": [
+   "speech"
+  ],
+  "lugubrious": [
+   "feelings"
+  ],
+  "mendacious": [
+   "truth"
+  ],
+  "misanthrope": [
+   "character"
+  ],
+  "munificent": [
+   "money",
+   "character"
+  ],
+  "nascent": [
+   "change"
+  ],
+  "opprobrium": [
+   "praise"
+  ],
+  "parsimonious": [
+   "money"
+  ],
+  "perfidious": [
+   "truth"
+  ],
+  "phlegmatic": [
+   "character"
+  ],
+  "polemic": [
+   "speech"
+  ],
+  "prevaricate": [
+   "truth"
+  ],
+  "probity": [
+   "character",
+   "law"
+  ],
+  "proclivity": [
+   "character"
+  ],
+  "puerile": [
+   "character"
+  ],
+  "rapacious": [
+   "money"
+  ],
+  "sardonic": [
+   "speech"
+  ],
+  "specious": [
+   "truth",
+   "mind"
+  ],
+  "discern": [
+   "mind"
+  ],
+  "fathom": [
+   "mind"
+  ],
+  "esoteric": [
+   "mind"
+  ],
+  "epiphany": [
+   "mind"
+  ],
+  "acumen": [
+   "mind"
+  ]
+ }
+}

@@ -1,0 +1,685 @@
+[
+ {
+  "word": "impartial",
+  "pos": "adjective",
+  "definition": "treating all sides fairly, without favoring anyone",
+  "definitionEdited": true,
+  "synonyms": [
+   "unbiased",
+   "neutral",
+   "fair"
+  ],
+  "antonyms": [
+   "biased",
+   "partisan"
+  ],
+  "sentences": [
+   "A referee must be *impartial*: she cannot cheer for either team, no matter who her cousin plays for.",
+   "The judge asked the jurors to set aside their hunches and remain *impartial* until they had heard every witness.",
+   "Because the editor was *impartial*, she printed both candidates' statements at exactly the same length."
+  ],
+  "hook": "IMPARTIAL → 'I'm not a part of either team': no side gets my favor.",
+  "check": {
+   "right": "The *impartial* umpire ruled against the home team without hesitation when the replay showed the runner was out.",
+   "wrong": "The *impartial* student refused to join any club, since he had no interest in school activities."
+  }
+ },
+ {
+  "word": "inevitable",
+  "pos": "adjective",
+  "definition": "certain to happen; impossible to avoid or prevent",
+  "definitionEdited": true,
+  "synonyms": [
+   "unavoidable",
+   "inescapable",
+   "certain"
+  ],
+  "antonyms": [
+   "avoidable",
+   "preventable"
+  ],
+  "sentences": [
+   "With no sunscreen and a cloudless afternoon at the beach, a painful sunburn was *inevitable*.",
+   "Glaciers carve valleys over thousands of years; once the ice begins to move, erosion of the rock is *inevitable*.",
+   "After the team lost its best players and its coach in one week, a losing season seemed *inevitable*."
+  ],
+  "hook": "INEVITABLE → 'in-ever-table': an appointment at the table you can never skip.",
+  "check": {
+   "right": "As the tide came in, the collapse of the sandcastle became *inevitable*.",
+   "wrong": "The *inevitable* surprise party caught her completely off guard because nobody could have predicted it."
+  }
+ },
+ {
+  "word": "integrity",
+  "pos": "noun",
+  "definition": "firm honesty and adherence to moral principles, even when no one is watching",
+  "definitionEdited": true,
+  "synonyms": [
+   "honesty",
+   "honor",
+   "principle"
+  ],
+  "antonyms": [
+   "dishonesty",
+   "corruption"
+  ],
+  "sentences": [
+   "The cashier showed *integrity* by returning the extra twenty dollars, even though no one would ever have noticed.",
+   "A scientist of *integrity* reports results that disprove her own theory rather than hiding them.",
+   "When offered a bribe to change the grade, the teacher's *integrity* did not waver for a second."
+  ],
+  "hook": "INTEGRITY → 'in-TEG-rity': you stay 'integrated', all one piece inside and out.",
+  "check": {
+   "right": "Her *integrity* showed when she admitted the mistake was hers, though blaming a coworker would have been easier.",
+   "wrong": "The bridge's *integrity* was praised because its designer was so famous and wealthy."
+  },
+  "altSenses": [
+   {
+    "definition": "the condition of being whole and undamaged",
+    "sentence": "Engineers tested the dam's structural *integrity* after the earthquake, checking every wall for cracks.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "intricate",
+  "pos": "adjective",
+  "definition": "having many small, finely detailed parts that fit together in a complicated way",
+  "definitionEdited": true,
+  "synonyms": [
+   "elaborate",
+   "complex",
+   "detailed"
+  ],
+  "antonyms": [
+   "simple",
+   "plain"
+  ],
+  "sentences": [
+   "The watchmaker bent over the *intricate* mechanism, whose dozens of tiny gears had to mesh perfectly.",
+   "Unlike the plain, bare walls of the old chapel, the mosque's ceiling was covered in *intricate* patterns of tile.",
+   "Following the *intricate* plot of the mystery novel meant tracking twelve characters and three timelines."
+  ],
+  "hook": "INTRICATE → 'in-TRICK-it': a puzzle full of tricks inside tricks.",
+  "check": {
+   "right": "The spider's *intricate* web, with every strand perfectly placed, glittered with dew.",
+   "wrong": "He drew a single straight line on the page and called it an *intricate* design."
+  }
+ },
+ {
+  "word": "inherent",
+  "pos": "adjective",
+  "definition": "being a natural, permanent part of something's basic nature",
+  "definitionEdited": true,
+  "synonyms": [
+   "innate",
+   "intrinsic",
+   "built-in"
+  ],
+  "antonyms": [
+   "acquired",
+   "external"
+  ],
+  "sentences": [
+   "Skydiving carries *inherent* risk: no amount of training can make falling from a plane perfectly safe.",
+   "The sweetness *inherent* in a ripe mango comes from the fruit itself, not from any sugar added later.",
+   "Every game of chance has an *inherent* element of luck that skill alone cannot remove."
+  ],
+  "hook": "INHERENT → 'in-HERE-ent': it lives right in here, part of the thing itself.",
+  "check": {
+   "right": "Wetness is *inherent* in water; you cannot have one without the other.",
+   "wrong": "The shirt's *inherent* stain came from the spaghetti dinner she spilled on it last night."
+  }
+ },
+ {
+  "word": "lament",
+  "pos": "verb",
+  "definition": "to express deep sorrow or regret about something",
+  "definitionEdited": true,
+  "synonyms": [
+   "mourn",
+   "bemoan",
+   "grieve"
+  ],
+  "antonyms": [
+   "celebrate",
+   "rejoice"
+  ],
+  "sentences": [
+   "Fans gathered outside the stadium to *lament* the closing of the team's historic home field.",
+   "Rather than cheer the sunny forecast, the farmer chose to *lament* the weeks of drought that had already ruined his corn.",
+   "Grandpa liked to *lament* the loss of the corner bookstore, sighing that nothing would ever replace it."
+  ],
+  "hook": "LAMENT → 'la-MENT': 'la, la, I'm so sad' sung through tears.",
+  "check": {
+   "right": "The poet chose to *lament* the fading of summer rather than enjoy its last warm days.",
+   "wrong": "The crowd gathered to *lament* the team's championship win with confetti and cheers."
+  },
+  "altSenses": [
+   {
+    "definition": "a song, poem, or cry that expresses grief",
+    "pos": "noun",
+    "sentence": "The bagpiper played a slow, haunting *lament* at the funeral, and even the strangers in the back row wept.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "meager",
+  "pos": "adjective",
+  "definition": "very small in amount and not nearly enough",
+  "definitionEdited": true,
+  "synonyms": [
+   "scanty",
+   "sparse",
+   "paltry"
+  ],
+  "antonyms": [
+   "ample",
+   "abundant"
+  ],
+  "sentences": [
+   "After rent and bills, her *meager* paycheck left only a few dollars for groceries.",
+   "Unlike the feast of the night before, breakfast was a *meager* bowl of rice with nothing else on the table.",
+   "The explorers survived the winter on *meager* supplies: one sack of flour and a handful of dried apples."
+  ],
+  "hook": "MEAGER → 'meager = me-a-GRR': my tiny portion makes me growl.",
+  "check": {
+   "right": "Hungry hikers stared at the *meager* trail mix, barely a spoonful for each of them.",
+   "wrong": "The *meager* banquet table was crowded with roast turkey, pies and heaping bowls of food."
+  }
+ },
+ {
+  "word": "obscure",
+  "pos": "adjective",
+  "definition": "little known, or hard to find or understand",
+  "definitionEdited": true,
+  "synonyms": [
+   "unknown",
+   "vague",
+   "hidden"
+  ],
+  "antonyms": [
+   "famous",
+   "clear"
+  ],
+  "sentences": [
+   "Though the band was *obscure*, known only to a few dozen fans, their first album sold out in a day online.",
+   "The professor's *obscure* reference to a forgotten medieval poem left the whole class puzzled.",
+   "The key was tucked in an *obscure* corner of the attic that nobody had visited in decades."
+  ],
+  "hook": "OBSCURE → 'ob-SCURE': hidden behind a curtain you can't see through.",
+  "check": {
+   "right": "The trivia question was so *obscure* that not one contestant had ever heard of the answer.",
+   "wrong": "The *obscure* actor was recognized instantly by crowds wherever he walked."
+  },
+  "altSenses": [
+   {
+    "definition": "to hide from view or make hard to understand",
+    "pos": "verb",
+    "sentence": "Thick fog began to *obscure* the lighthouse until only its faint glow could be seen from the shore.",
+    "avoid": [
+     "obfuscate",
+     "efface"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "obsolete",
+  "pos": "adjective",
+  "definition": "no longer used because something newer has replaced it",
+  "definitionEdited": true,
+  "synonyms": [
+   "outdated",
+   "outmoded",
+   "antiquated"
+  ],
+  "antonyms": [
+   "modern",
+   "current"
+  ],
+  "sentences": [
+   "Floppy disks are *obsolete*; most students have never even seen one, since flash drives replaced them.",
+   "Once the city built the new bridge, the old ferry service became *obsolete* almost overnight.",
+   "My phone is only three years old, yet its charger already feels *obsolete* since every new model uses a different port."
+  ],
+  "hook": "OBSOLETE → 'OB-so-LEET': no longer elite; it's yesterday's model.",
+  "check": {
+   "right": "The typewriter is *obsolete* in most offices now that everyone uses laptops.",
+   "wrong": "The *obsolete* smartphone sold out in minutes because it was the newest and most advanced model available."
+  }
+ },
+ {
+  "word": "paradox",
+  "pos": "noun",
+  "definition": "a statement or situation that seems self-contradictory yet may still be true",
+  "definitionEdited": true,
+  "synonyms": [
+   "contradiction",
+   "puzzle",
+   "enigma"
+  ],
+  "antonyms": [
+   "truism"
+  ],
+  "sentences": [
+   "It is a *paradox* that a crowded city can make a person feel lonelier than a quiet cabin in the woods.",
+   "'The more you learn, the less you know' sounds like nonsense, yet this *paradox* rings true for many scholars.",
+   "The coach faced a *paradox*: the harder the team trained, the more tired and slower they became."
+  ],
+  "hook": "PARADOX → 'pair of docks': two docks pointing opposite ways, yet one harbor.",
+  "check": {
+   "right": "Saying 'less is more' sounds like a *paradox*, yet a simple design often looks best.",
+   "wrong": "The scientist's *paradox* was a simple, obvious fact that nobody had ever questioned."
+  }
+ },
+ {
+  "word": "plausible",
+  "pos": "adjective",
+  "definition": "seeming reasonable and believable, though not proven true",
+  "definitionEdited": true,
+  "synonyms": [
+   "believable",
+   "credible",
+   "reasonable"
+  ],
+  "antonyms": [
+   "implausible",
+   "far-fetched"
+  ],
+  "sentences": [
+   "His excuse that the bus broke down was *plausible*, but the teacher still wanted to check the bus schedule.",
+   "Detectives found the suspect's alibi *plausible* at first, since three people said they had seen him at the cafe.",
+   "A *plausible* theory must fit the evidence; this one explained every clue, so the committee took it seriously."
+  ],
+  "hook": "PLAUSIBLE → 'applause-ible': a story good enough to earn applause.",
+  "check": {
+   "right": "The scientist offered a *plausible* explanation for the strange lights, though she still needed data.",
+   "wrong": "The *plausible* story about dragons stealing his homework convinced no one, since it was clearly false."
+  }
+ },
+ {
+  "word": "conspicuous",
+  "pos": "adjective",
+  "definition": "easily seen and attracting attention",
+  "definitionEdited": true,
+  "synonyms": [
+   "noticeable",
+   "obvious",
+   "prominent"
+  ],
+  "antonyms": [
+   "inconspicuous",
+   "hidden"
+  ],
+  "sentences": [
+   "In a sea of dark suits, her bright yellow dress was *conspicuous* the moment she entered the hall.",
+   "The hunter wore green and brown so he would not be *conspicuous* against the forest.",
+   "A single red sock among the white laundry was *conspicuous*, impossible to miss."
+  ],
+  "hook": "CONSPICUOUS → 'con-SPY-cuous': even a spy would spot it from across the room.",
+  "check": {
+   "right": "The neon-orange safety vest made the crossing guard *conspicuous* even in the morning fog.",
+   "wrong": "The spy's *conspicuous* disguise let him slip through the crowd without anyone noticing."
+  }
+ },
+ {
+  "word": "profound",
+  "pos": "adjective",
+  "definition": "showing deep thought, understanding, or insight",
+  "definitionEdited": true,
+  "synonyms": [
+   "deep",
+   "insightful",
+   "thoughtful"
+  ],
+  "antonyms": [
+   "shallow",
+   "superficial"
+  ],
+  "sentences": [
+   "Her essay was not a list of facts but a *profound* reflection on why people remember some moments forever.",
+   "The teenager's casual question, 'Is the color I see the same one you see?', turned out to be *profound*.",
+   "The old philosopher's *profound* remark silenced the debate, because it showed everyone a truth they had overlooked."
+  ],
+  "hook": "PROFOUND → 'pro-FOUND': a pro who has found the deepest truth.",
+  "check": {
+   "right": "The novel's *profound* message about forgiveness stayed with readers long after they finished it.",
+   "wrong": "His *profound* joke about the weather was so loud that the whole cafeteria turned to look."
+  },
+  "altSenses": [
+   {
+    "definition": "very great, strong, or intense",
+    "sentence": "The sudden loss of power caused a *profound* silence in the theater, thick enough to feel.",
+    "avoid": [
+     "vehement",
+     "fervent"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "prudent",
+  "pos": "adjective",
+  "definition": "showing good sense and caution in planning for the future",
+  "definitionEdited": true,
+  "synonyms": [
+   "sensible",
+   "careful",
+   "wise"
+  ],
+  "antonyms": [
+   "reckless",
+   "foolish"
+  ],
+  "sentences": [
+   "It was *prudent* to save part of every paycheck, so a car repair would not wreck her budget.",
+   "Rather than spend his whole bonus on a vacation, the *prudent* uncle put half of it into a savings account.",
+   "A *prudent* hiker checks the weather and packs extra water before starting up the mountain."
+  ],
+  "hook": "PRUDENT → 'PROO-dent': a pro who never gets a dent in his savings.",
+  "check": {
+   "right": "Packing an umbrella on a cloudy day was a *prudent* choice.",
+   "wrong": "It was *prudent* of him to spend his whole savings on a lottery ticket in one afternoon."
+  }
+ },
+ {
+  "word": "reluctant",
+  "pos": "adjective",
+  "definition": "hesitant and unwilling to do something",
+  "definitionEdited": true,
+  "synonyms": [
+   "unwilling",
+   "hesitant",
+   "loath"
+  ],
+  "antonyms": [
+   "eager",
+   "willing"
+  ],
+  "sentences": [
+   "Though he loved the water, Marcus was *reluctant* to jump off the high dive and stood at the edge for ten minutes.",
+   "Unlike her eager classmates who raised their hands at once, Priya was *reluctant* to speak and stared at her desk.",
+   "The cat was *reluctant* to enter the carrier, planting all four paws at the door."
+  ],
+  "hook": "RELUCTANT → 'really lacked-ant': really lacks the will to move, like an ant stuck in glue.",
+  "check": {
+   "right": "She was *reluctant* to leave the party early, but she had an exam in the morning.",
+   "wrong": "The *reluctant* volunteer jumped up, waving her hand and begging to be picked first."
+  }
+ },
+ {
+  "word": "resolute",
+  "pos": "adjective",
+  "definition": "firmly determined and unwilling to give up or change course",
+  "definitionEdited": true,
+  "synonyms": [
+   "determined",
+   "steadfast",
+   "unwavering"
+  ],
+  "antonyms": [
+   "wavering",
+   "hesitant"
+  ],
+  "sentences": [
+   "Despite the blizzard and the sore legs, the climbers remained *resolute* and pressed on toward the summit.",
+   "The senator was *resolute*, refusing to change her vote no matter how many protesters shouted outside her door.",
+   "Facing three defeats in a row, the *resolute* team doubled its practice time and never talked about quitting."
+  ],
+  "hook": "RESOLUTE → 're-SOLVE-ute': once I resolve something, I stay solved on it.",
+  "check": {
+   "right": "The *resolute* swimmer kept training every dawn until she finally made the national team.",
+   "wrong": "The *resolute* manager changed his mind four times in a single meeting before lunch."
+  }
+ },
+ {
+  "word": "skeptical",
+  "pos": "adjective",
+  "definition": "doubtful and unwilling to accept claims without proof",
+  "definitionEdited": true,
+  "synonyms": [
+   "doubtful",
+   "dubious",
+   "suspicious"
+  ],
+  "antonyms": [
+   "credulous",
+   "trusting"
+  ],
+  "sentences": [
+   "When the ad promised to cure every illness with one pill, the *skeptical* shopper asked to see the research.",
+   "Unlike her friends who believed the rumor instantly, Lena was *skeptical* and looked for a reliable source first.",
+   "The scientist was *skeptical* of the amazing result and insisted the experiment be repeated three times."
+  ],
+  "hook": "SKEPTICAL → 'SKEP-tickle': 'You can't tickle me into believing that without proof!'",
+  "check": {
+   "right": "The *skeptical* customer asked for a refund guarantee before believing the bold claims.",
+   "wrong": "The *skeptical* audience believed every word of the magician's story without any questions."
+  }
+ },
+ {
+  "word": "speculate",
+  "pos": "verb",
+  "definition": "to form guesses or theories about something without firm evidence",
+  "definitionEdited": true,
+  "synonyms": [
+   "guess",
+   "theorize",
+   "wonder"
+  ],
+  "antonyms": [
+   "know",
+   "verify"
+  ],
+  "sentences": [
+   "Without any facts, it is useless to *speculate* about why the school canceled the assembly.",
+   "Astronomers love to *speculate* about life on distant planets, though they have not yet found a single microbe.",
+   "Friends began to *speculate* about her sudden absence, offering theories that ranged from illness to a surprise trip."
+  ],
+  "hook": "SPECULATE → 'SPEC-u-late': you squint through spectacles and guess what's out there.",
+  "check": {
+   "right": "Reporters began to *speculate* about the winner before the votes were even counted.",
+   "wrong": "The detective chose to *speculate* the culprit by reading the signed confession and checking the fingerprints."
+  },
+  "altSenses": [
+   {
+    "definition": "to make risky investments hoping for a quick profit from price changes",
+    "sentence": "Rather than saving, he began to *speculate* in land, buying cheap lots in hopes that prices would soar.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "tedious",
+  "pos": "adjective",
+  "definition": "long, dull, and tiresome, making you lose interest",
+  "definitionEdited": true,
+  "synonyms": [
+   "boring",
+   "monotonous",
+   "tiresome"
+  ],
+  "antonyms": [
+   "exciting",
+   "fascinating"
+  ],
+  "sentences": [
+   "Copying out three hundred addresses by hand was *tedious*, and by the end her wrist ached and her mind wandered.",
+   "Unlike the thrilling first chapter, the next forty pages were *tedious* lists of dates and tax laws.",
+   "The *tedious* road trip across the flat, empty plains seemed to last forever."
+  ],
+  "hook": "TEDIOUS → 'TEE-dee-us': waiting for a golf tee-off that never comes.",
+  "check": {
+   "right": "Sorting ten thousand screws by size was a *tedious* job that took all day.",
+   "wrong": "The *tedious* roller coaster thrilled the riders so much that they screamed and cheered."
+  }
+ },
+ {
+  "word": "undermine",
+  "pos": "verb",
+  "definition": "to weaken or damage something gradually, often in secret",
+  "definitionEdited": true,
+  "synonyms": [
+   "weaken",
+   "sabotage",
+   "subvert"
+  ],
+  "antonyms": [
+   "strengthen",
+   "support"
+  ],
+  "sentences": [
+   "Rumors spread behind her back began to *undermine* the captain's authority, one whispered comment at a time.",
+   "Constant interruptions can *undermine* a student's confidence, making her afraid to speak up in class.",
+   "Cheating scandals *undermine* public trust in a sport, making fans doubt that any result is real."
+  ],
+  "hook": "UNDERMINE → 'under-MINE': digging a tunnel under a wall until it collapses.",
+  "check": {
+   "right": "Skipping practice will *undermine* the team's chances at the tournament.",
+   "wrong": "The coach's pep talk was meant to *undermine* the team's spirit and send them out feeling great."
+  },
+  "altSenses": [
+   {
+    "definition": "to dig or wear away the ground beneath something so it collapses",
+    "sentence": "Waves continued to *undermine* the sea cliff, carving out its base until the whole edge crashed onto the beach.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "versatile",
+  "pos": "adjective",
+  "definition": "able to adapt easily to many different uses or tasks",
+  "definitionEdited": true,
+  "synonyms": [
+   "adaptable",
+   "flexible",
+   "all-around"
+  ],
+  "antonyms": [
+   "limited",
+   "specialized"
+  ],
+  "sentences": [
+   "A *versatile* actor can play a villain on Monday and a comedian on Tuesday.",
+   "Unlike the single-purpose gadget, the *versatile* pocket knife could open cans, cut rope and tighten screws.",
+   "Our *versatile* point guard can score, pass, rebound and even fill in as goalie during practice."
+  ],
+  "hook": "VERSATILE → 'VERSE-a-tile': a poet who can write in every style and tile.",
+  "check": {
+   "right": "A plain white shirt is *versatile*; you can dress it up or down.",
+   "wrong": "The knife was *versatile* because it could do only one thing, slicing bread."
+  }
+ },
+ {
+  "word": "vindicate",
+  "pos": "verb",
+  "definition": "to prove someone or something right after others doubted them",
+  "definitionEdited": true,
+  "synonyms": [
+   "justify",
+   "prove right",
+   "confirm"
+  ],
+  "antonyms": [
+   "discredit",
+   "refute"
+  ],
+  "sentences": [
+   "When the missing painting was found exactly where she had said, the discovery served to *vindicate* the nervous guard.",
+   "For years critics laughed at his theory, but the new data would *vindicate* him at last.",
+   "The test results will *vindicate* her claim that the water was unsafe, silencing the officials who dismissed her."
+  ],
+  "hook": "VINDICATE → 'win-dic-ate': you finally win, and the doubters eat their words.",
+  "check": {
+   "right": "The final score helped *vindicate* the coach's unpopular decision to bench the star player.",
+   "wrong": "The judge's decision to *vindicate* the thief proved his guilt beyond any doubt."
+  }
+ },
+ {
+  "word": "volatile",
+  "pos": "adjective",
+  "definition": "likely to change suddenly or explode into anger or violence",
+  "definitionEdited": true,
+  "synonyms": [
+   "unstable",
+   "explosive",
+   "unpredictable"
+  ],
+  "antonyms": [
+   "stable",
+   "steady"
+  ],
+  "sentences": [
+   "The *volatile* stock market jumped ten percent on Monday and plunged twelve on Tuesday.",
+   "Her father had a *volatile* temper: calm one moment, shouting the next, so the family tiptoed around him.",
+   "Negotiators feared the *volatile* situation at the border could flare into fighting at any moment."
+  ],
+  "hook": "VOLATILE → 'VOLT-a-tile': electric, ready to jump and spark at any second.",
+  "check": {
+   "right": "The *volatile* crowd turned from cheering to rioting in a matter of minutes.",
+   "wrong": "The *volatile* weather stayed calm and identical for the whole month."
+  },
+  "altSenses": [
+   {
+    "definition": "evaporating quickly at ordinary temperatures",
+    "sentence": "Nail polish remover is highly *volatile*; leave the cap off and the liquid vanishes into the air within hours.",
+    "avoid": [
+     "evanescent"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "wary",
+  "pos": "adjective",
+  "definition": "cautious and watchful because of possible danger or trouble",
+  "definitionEdited": true,
+  "synonyms": [
+   "cautious",
+   "watchful",
+   "careful"
+  ],
+  "antonyms": [
+   "trusting",
+   "careless"
+  ],
+  "sentences": [
+   "After being scammed once, Dana grew *wary* of emails promising free prizes and deleted them unread.",
+   "The deer was *wary*, lifting its head and flicking its ears at every snap of a twig.",
+   "Be *wary* of strangers online: they may not be who they claim to be."
+  ],
+  "hook": "WARY → rhymes with 'scary': you watch carefully because things might get scary.",
+  "check": {
+   "right": "The *wary* cat sniffed the new food for a full minute before taking a bite.",
+   "wrong": "The *wary* driver sped through the red light without even looking around."
+  }
+ },
+ {
+  "word": "exacerbate",
+  "pos": "verb",
+  "definition": "to make a bad problem or condition even worse",
+  "definitionEdited": true,
+  "synonyms": [
+   "worsen",
+   "aggravate",
+   "intensify"
+  ],
+  "antonyms": [
+   "relieve",
+   "improve"
+  ],
+  "sentences": [
+   "Scratching a mosquito bite will only *exacerbate* the itch and may cause an infection.",
+   "Ignoring the leak did not fix it; the delay served to *exacerbate* the damage to the ceiling.",
+   "Cold air can *exacerbate* asthma, turning a mild cough into a serious struggle to breathe."
+  ],
+  "hook": "EXACERBATE → 'ex-ACID-bate': pouring acid on a burn makes it worse.",
+  "check": {
+   "right": "Arguing with the referee only helped *exacerbate* the team's trouble in the game.",
+   "wrong": "The medicine was given to *exacerbate* her fever so she would feel better by morning."
+  }
+ }
+]

@@ -1,0 +1,746 @@
+[
+  {
+    "word": "pragmatic",
+    "pos": "adjective",
+    "definition": "focused on what actually works in practice rather than on ideals or theory",
+    "definitionEdited": true,
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible"
+    ],
+    "antonyms": [
+      "idealistic",
+      "unrealistic"
+    ],
+    "sentences": [
+      "Dreamers wanted a gold-plated stadium, but the *pragmatic* mayor funded the cheaper renovation the budget could actually cover.",
+      "Her *pragmatic* study plan skipped the color-coded notes and just did practice problems until the mistakes stopped.",
+      "Though he loved the idea of a wind farm, the *pragmatic* engineer first asked whether the town even had steady wind."
+    ],
+    "hook": "PRAGMATIC → 'practical-matic': a machine that does only what really works.",
+    "check": {
+      "right": "A *pragmatic* shopper, she bought the sturdy boots that fit instead of the stylish ones that pinched.",
+      "wrong": "Always chasing impossible dreams, he was the most *pragmatic* person in the club."
+    }
+  },
+  {
+    "word": "disingenuous",
+    "pos": "adjective",
+    "definition": "pretending to be sincere or innocent while hiding one's real motives",
+    "definitionEdited": true,
+    "synonyms": [
+      "insincere",
+      "deceitful",
+      "two-faced"
+    ],
+    "antonyms": [
+      "sincere",
+      "honest"
+    ],
+    "sentences": [
+      "He acted shocked that the cake was gone, but his *disingenuous* innocence faded when frosting appeared on his sleeve.",
+      "The senator's *disingenuous* claim to be a humble everyman rang false, since he arrived by private jet.",
+      "Asking 'Who, me?' with wide eyes, the streamer made a *disingenuous* show of surprise at a sponsorship he had negotiated for weeks."
+    ],
+    "hook": "DISINGENUOUS → 'dis-in-GEN-yoo-us': sounds like 'not genuine', a fake innocent face.",
+    "check": {
+      "right": "Her *disingenuous* smile hid the fact that she had already decided to say no.",
+      "wrong": "He was so *disingenuous* that he blurted out every thought with no filter."
+    }
+  },
+  {
+    "word": "caustic",
+    "pos": "adjective",
+    "definition": "bitterly sarcastic or harsh in a way that stings",
+    "definitionEdited": true,
+    "synonyms": [
+      "biting",
+      "scathing",
+      "sarcastic",
+      "acerbic"
+    ],
+    "antonyms": [
+      "gentle",
+      "kind",
+      "mild"
+    ],
+    "sentences": [
+      "The critic's *caustic* review compared the film to 'two hours of watching paint dry, if the paint had better lines.'",
+      "Her *caustic* remarks about his haircut left him stung, even though she smiled while saying them.",
+      "Unlike his warm, encouraging coach, the *caustic* trainer mocked every missed shot, so players dreaded practice."
+    ],
+    "hook": "CAUSTIC → like caustic soda, a chemical that burns: words that burn.",
+    "check": {
+      "right": "The comedian's *caustic* wit left the mayor squirming in the front row.",
+      "wrong": "The *caustic* lullaby calmed the baby and soon had her fast asleep."
+    },
+    "altSenses": [
+      {
+        "definition": "able to burn or eat away materials through chemical action",
+        "sentence": "Wear gloves and goggles when handling the *caustic* drain cleaner, which can burn skin and eat through metal pipes.",
+        "avoid": []
+      }
+    ]
+  },
+  {
+    "word": "exorbitant",
+    "pos": "adjective",
+    "definition": "far higher or greater than is reasonable, especially a price",
+    "definitionEdited": true,
+    "synonyms": [
+      "excessive",
+      "outrageous",
+      "extravagant"
+    ],
+    "antonyms": [
+      "reasonable",
+      "modest",
+      "affordable"
+    ],
+    "sentences": [
+      "The theater charged an *exorbitant* eighteen dollars for a small bag of popcorn, so we smuggled in snacks from home.",
+      "Rent in the city became so *exorbitant* that three roommates squeezed into a one-bedroom apartment.",
+      "Some medieval kings imposed *exorbitant* taxes, taking nearly everything a farmer earned and sparking revolts."
+    ],
+    "hook": "EXORBITANT → 'ex-orbit-ant': a price so high it flies out of orbit.",
+    "check": {
+      "right": "The mechanic's *exorbitant* bill, triple the quote, made Dad demand an explanation.",
+      "wrong": "Because the shirt cost only two dollars, I thought its *exorbitant* price was a great bargain."
+    }
+  },
+  {
+    "word": "belligerent",
+    "pos": "adjective",
+    "definition": "openly hostile and eager to start a fight",
+    "definitionEdited": true,
+    "synonyms": [
+      "combative",
+      "hostile",
+      "aggressive"
+    ],
+    "antonyms": [
+      "peaceful",
+      "friendly",
+      "amicable"
+    ],
+    "sentences": [
+      "The *belligerent* driver leapt from his car, shouting and balling his fists over a tiny dent.",
+      "Instead of discussing the schedule, the *belligerent* manager glared at everyone and dared anyone to argue with him.",
+      "After two penalties, the *belligerent* goalie kept picking fights with referees, unlike his calm teammates."
+    ],
+    "hook": "BELLIGERENT → 'belly-gerent': a puffed-out belly bumping chests. (Latin bellum = war.)",
+    "check": {
+      "right": "The *belligerent* customer slammed the counter and demanded to fight the manager.",
+      "wrong": "Looking lost and *belligerent*, the tourist asked a stranger for directions."
+    },
+    "altSenses": [
+      {
+        "definition": "officially at war, as a nation or party in a conflict",
+        "sentence": "Both *belligerent* nations agreed to a ceasefire after a neutral country offered to host the peace talks.",
+        "avoid": []
+      }
+    ]
+  },
+  {
+    "word": "innocuous",
+    "pos": "adjective",
+    "definition": "causing no harm or offense; too mild to bother anyone",
+    "definitionEdited": true,
+    "synonyms": [
+      "harmless",
+      "inoffensive",
+      "benign",
+      "safe"
+    ],
+    "antonyms": [
+      "harmful",
+      "noxious",
+      "toxic"
+    ],
+    "sentences": [
+      "The snake looked scary, but the *innocuous* garter snake poses no threat to humans.",
+      "Chatting about the weather is an *innocuous* way to start a conversation, since nobody ever takes offense.",
+      "Most houseplants are *innocuous*, but a few can poison curious pets."
+    ],
+    "hook": "INNOCUOUS → 'in-NOCK-yoo-us': Latin 'in' + 'nocere' (to hurt): not hurting.",
+    "check": {
+      "right": "The kitten's *innocuous* nibble left no mark on my finger.",
+      "wrong": "The *innocuous* fumes from the factory sent several neighbors to the hospital."
+    }
+  },
+  {
+    "word": "auspicious",
+    "pos": "adjective",
+    "definition": "showing signs that success is likely; promising",
+    "definitionEdited": true,
+    "synonyms": [
+      "promising",
+      "favorable",
+      "propitious"
+    ],
+    "antonyms": [
+      "ominous",
+      "unfavorable",
+      "discouraging"
+    ],
+    "sentences": [
+      "With clear skies and a strong tailwind, it was an *auspicious* morning to begin the sailing race.",
+      "Scoring in her first game was an *auspicious* start to her season, hinting at many goals to come.",
+      "The startup's *auspicious* debut, selling out its first batch in an hour, convinced investors it would thrive."
+    ],
+    "hook": "AUSPICIOUS → Roman 'auspex' read birds for signs: a good bird meant 'go ahead!'",
+    "check": {
+      "right": "Finding a rainbow on moving day seemed an *auspicious* sign for the new house.",
+      "wrong": "The *auspicious* shadow over the village made everyone fear a coming disaster."
+    }
+  },
+  {
+    "word": "enigmatic",
+    "pos": "adjective",
+    "definition": "puzzling and mysterious, as if hiding a secret meaning",
+    "definitionEdited": true,
+    "synonyms": [
+      "mysterious",
+      "puzzling",
+      "cryptic",
+      "baffling"
+    ],
+    "antonyms": [
+      "clear",
+      "obvious",
+      "straightforward"
+    ],
+    "sentences": [
+      "The painting's *enigmatic* smile left visitors arguing about whether she was happy, sad, or hiding something.",
+      "He left an *enigmatic* note, 'Look where the sun never shines,' and nobody could decode it.",
+      "The new transfer student was *enigmatic*, never saying where he came from and smiling as if he knew a secret."
+    ],
+    "hook": "ENIGMATIC → contains 'enigma', a riddle: an enigmatic person is a walking riddle.",
+    "check": {
+      "right": "The sphinx's *enigmatic* riddle stumped every traveler who passed.",
+      "wrong": "Her *enigmatic* energy lit up the whole gym as she bounced around."
+    }
+  },
+  {
+    "word": "complacent",
+    "pos": "adjective",
+    "definition": "smugly satisfied with how things are, and unaware of possible dangers",
+    "definitionEdited": true,
+    "synonyms": [
+      "smug",
+      "self-satisfied",
+      "unconcerned"
+    ],
+    "antonyms": [
+      "vigilant",
+      "concerned"
+    ],
+    "sentences": [
+      "Having won three straight titles, the team grew *complacent* and skipped practices, so the underdogs beat them.",
+      "Don't get *complacent* just because your grade is an A; the final exam can still sink it.",
+      "Because no flood had hit in decades, townsfolk were *complacent* about the rising river until water reached their porches."
+    ],
+    "hook": "COMPLACENT → 'com-PLACE-ent': so pleased with your place that you stop trying.",
+    "check": {
+      "right": "Leading by ten points, the *complacent* runner stopped pushing and was passed at the finish.",
+      "wrong": "The *complacent* children quietly obeyed every instruction their teacher gave."
+    }
+  },
+  {
+    "word": "precarious",
+    "pos": "adjective",
+    "definition": "unsteady or uncertain, at risk of collapse or failure",
+    "definitionEdited": true,
+    "synonyms": [
+      "unstable",
+      "shaky",
+      "risky",
+      "perilous"
+    ],
+    "antonyms": [
+      "secure",
+      "stable",
+      "safe"
+    ],
+    "sentences": [
+      "The *precarious* stack of dishes teetered at the sink's edge, ready to crash at one nudge.",
+      "With only two weeks of savings left, the small bakery's finances were *precarious*.",
+      "Climbers inched along the *precarious* ledge, where one loose stone could send them tumbling."
+    ],
+    "hook": "PRECARIOUS → Latin 'precarius', obtained by prayer: you'd better pray it won't fall.",
+    "check": {
+      "right": "The ladder leaned at a *precarious* angle against the crumbling wall.",
+      "wrong": "The vault's *precarious* steel door kept the jewels perfectly safe for decades."
+    }
+  },
+  {
+    "word": "sporadic",
+    "pos": "adjective",
+    "definition": "happening occasionally, at scattered and irregular times",
+    "definitionEdited": true,
+    "synonyms": [
+      "occasional",
+      "intermittent",
+      "scattered",
+      "irregular"
+    ],
+    "antonyms": [
+      "constant",
+      "regular",
+      "continual"
+    ],
+    "sentences": [
+      "Cell service in the mountains was *sporadic*: a bar of signal would appear for a minute, then vanish for an hour.",
+      "Unlike last night's steady storm, this morning's rain was *sporadic*, just a few drops now and then.",
+      "His *sporadic* visits to the gym, maybe once a month, produced no real muscle."
+    ],
+    "hook": "SPORADIC → 'spore-adic': spores scattered randomly by the wind. (Greek 'to sow'.)",
+    "check": {
+      "right": "*Sporadic* cheers rose from the crowd, then faded to silence.",
+      "wrong": "The *sporadic* hum of the refrigerator never stopped all night."
+    }
+  },
+  {
+    "word": "eclectic",
+    "pos": "adjective",
+    "definition": "made up of a wide mix drawn from many different sources or styles",
+    "definitionEdited": true,
+    "synonyms": [
+      "diverse",
+      "varied",
+      "wide-ranging",
+      "mixed"
+    ],
+    "antonyms": [
+      "uniform",
+      "narrow",
+      "limited"
+    ],
+    "sentences": [
+      "Her *eclectic* playlist jumps from opera to hip-hop to bluegrass without a pause.",
+      "The cafe's *eclectic* decor mixes Persian rugs, neon signs, and a vintage tractor seat.",
+      "Unlike her brother, who reads only mysteries, Mia has *eclectic* tastes: poetry, comics, physics books, and cookbooks."
+    ],
+    "hook": "ECLECTIC → 'e-collect-ic': he collects a little of everything.",
+    "check": {
+      "right": "The museum's *eclectic* collection ranges from dinosaur bones to space suits.",
+      "wrong": "He wore the same gray shirt every day, a truly *eclectic* wardrobe."
+    }
+  },
+  {
+    "word": "mitigate",
+    "pos": "verb",
+    "definition": "make something bad less severe, harmful, or painful",
+    "definitionEdited": true,
+    "synonyms": [
+      "lessen",
+      "reduce",
+      "soften",
+      "alleviate"
+    ],
+    "antonyms": [
+      "worsen",
+      "aggravate",
+      "intensify"
+    ],
+    "sentences": [
+      "To *mitigate* flood damage, the town stacked sandbags along the riverbank.",
+      "A helmet cannot erase the risk of a fall, but it can *mitigate* the injury.",
+      "The coach tried to *mitigate* the sting of the loss by reminding the team how far they had come."
+    ],
+    "hook": "MITIGATE → 'mitt-igate': slip on a mitt to soften the blow.",
+    "check": {
+      "right": "Planting trees helps *mitigate* the heat of a city summer.",
+      "wrong": "His rude comment only served to *mitigate* the argument, turning a small spat into a shouting match."
+    }
+  },
+  {
+    "word": "preclude",
+    "pos": "verb",
+    "definition": "make something impossible by acting in advance",
+    "definitionEdited": true,
+    "synonyms": [
+      "prevent",
+      "rule out",
+      "bar",
+      "forestall"
+    ],
+    "antonyms": [
+      "allow",
+      "permit",
+      "enable"
+    ],
+    "sentences": [
+      "A broken ankle will *preclude* her from running in Saturday's race; she can't even stand.",
+      "Her strict work schedule would *preclude* any chance of a summer vacation.",
+      "The scholarship's terms *preclude* students from working more than ten hours a week."
+    ],
+    "hook": "PRECLUDE → 'pre-close': close the door beforehand so nothing can get in.",
+    "check": {
+      "right": "The lack of a passport will *preclude* her joining the trip abroad.",
+      "wrong": "The meal price will *preclude* drinks, so you get a free soda with every order."
+    }
+  },
+  {
+    "word": "dispel",
+    "pos": "verb",
+    "definition": "drive away or make vanish, especially a doubt, fear, or false belief",
+    "definitionEdited": true,
+    "synonyms": [
+      "banish",
+      "scatter",
+      "drive away",
+      "dismiss"
+    ],
+    "antonyms": [
+      "foster",
+      "kindle"
+    ],
+    "sentences": [
+      "The lab results *dispel* our fear that the water was unsafe: every test came back clean.",
+      "A bright morning sun helped *dispel* the fog that had hidden the valley.",
+      "To *dispel* the rumor that she'd quit, the singer posted a video from the recording studio."
+    ],
+    "hook": "DISPEL → 'dis' (away) + 'pel' (push, like propel): push it away.",
+    "check": {
+      "right": "A calm talk with the nurse helped *dispel* Ben's fear of shots.",
+      "wrong": "The mayor's speech helped *dispel* the rumor, spreading it faster across town."
+    }
+  },
+  {
+    "word": "relinquish",
+    "pos": "verb",
+    "definition": "give up a claim, right, or possession, often unwillingly",
+    "definitionEdited": true,
+    "synonyms": [
+      "surrender",
+      "yield",
+      "renounce",
+      "give up"
+    ],
+    "antonyms": [
+      "keep",
+      "retain",
+      "seize"
+    ],
+    "sentences": [
+      "After forty years, the founder agreed to *relinquish* control of the company to his daughter.",
+      "The toddler refused to *relinquish* the toy, clutching it even after we begged.",
+      "Defeated at last, the general had to *relinquish* the fortress he had held for years."
+    ],
+    "hook": "RELINQUISH → 'relax your clinch': open your fingers and let go.",
+    "check": {
+      "right": "He chose to *relinquish* his seat to an elderly passenger.",
+      "wrong": "The champion fought hard to *relinquish* her title for one more season."
+    }
+  },
+  {
+    "word": "circumvent",
+    "pos": "verb",
+    "definition": "get around a rule or obstacle, often cleverly or sneakily",
+    "definitionEdited": true,
+    "synonyms": [
+      "bypass",
+      "evade",
+      "sidestep",
+      "dodge"
+    ],
+    "antonyms": [
+      "obey",
+      "confront",
+      "face"
+    ],
+    "sentences": [
+      "To *circumvent* the school's website block, students used a proxy to reach the game site.",
+      "The trail lets hikers *circumvent* the swamp instead of wading through it.",
+      "Tax lawyers hunt for loopholes so wealthy clients can *circumvent* paying what the law intended."
+    ],
+    "hook": "CIRCUMVENT → 'circum' (around) + 'vent' (come, like 'event'): come around it.",
+    "check": {
+      "right": "The road crew built a detour to *circumvent* the collapsed bridge.",
+      "wrong": "Brave soldiers charged to *circumvent* the wall head-on and conquer the town."
+    }
+  },
+  {
+    "word": "discern",
+    "pos": "verb",
+    "definition": "see or recognize something faint or hard to detect",
+    "definitionEdited": true,
+    "synonyms": [
+      "perceive",
+      "detect",
+      "notice",
+      "make out"
+    ],
+    "antonyms": [
+      "overlook",
+      "miss"
+    ],
+    "sentences": [
+      "In the dim cave, she could barely *discern* the outline of a bat clinging to the ceiling.",
+      "It took a trained ear to *discern* the slightly flat note among two hundred choir voices.",
+      "Reading between the lines, a careful reader can *discern* the author's real attitude, though it is never stated."
+    ],
+    "hook": "DISCERN → Latin 'discernere': sift apart, like a sieve picking out tiny details.",
+    "check": {
+      "right": "Even from afar, I could *discern* my mom's red coat in the crowd.",
+      "wrong": "I chose to *discern* the rude comment and kept walking as if I hadn't heard it."
+    },
+    "altSenses": [
+      {
+        "definition": "to judge wisely, telling what is good or true from what is poor or false",
+        "sentence": "With her *discerning* eye for talent, the coach could tell which rookies were truly gifted and which were merely flashy.",
+        "avoid": [
+          "judicious",
+          "sagacious"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "hamper",
+    "pos": "verb",
+    "definition": "get in the way of something so it is slowed or made difficult",
+    "definitionEdited": true,
+    "synonyms": [
+      "hinder",
+      "impede",
+      "obstruct",
+      "restrict"
+    ],
+    "antonyms": [
+      "help",
+      "aid",
+      "facilitate"
+    ],
+    "sentences": [
+      "Thick mud began to *hamper* the cyclists, slowing them to a crawl.",
+      "A lack of funding can *hamper* even the most brilliant research.",
+      "Tight shoes will *hamper* any sprinter's speed, no matter how strong she is."
+    ],
+    "hook": "HAMPER → a picnic hamper stuffed so full it slows you down.",
+    "check": {
+      "right": "Constant interruptions *hamper* my ability to finish homework.",
+      "wrong": "Extra tutoring will *hamper* students' progress, helping them move ahead faster."
+    },
+    "altSenses": [
+      {
+        "definition": "a large lidded basket for carrying food or laundry",
+        "sentence": "They spread a blanket and opened the wicker *hamper*, unpacking sandwiches, cheese, and a thermos of lemonade.",
+        "pos": "noun",
+        "avoid": []
+      }
+    ]
+  },
+  {
+    "word": "allocate",
+    "pos": "verb",
+    "definition": "divide up a limited resource and set portions aside for particular uses",
+    "definitionEdited": true,
+    "synonyms": [
+      "assign",
+      "apportion",
+      "designate",
+      "earmark"
+    ],
+    "antonyms": [
+      "withhold",
+      "hoard"
+    ],
+    "sentences": [
+      "The student council voted to *allocate* two hundred dollars to the art club and three hundred to robotics.",
+      "Before launch, engineers must *allocate* limited fuel between the main engine and the landing thrusters.",
+      "Dad helped me *allocate* my allowance: half to savings, a quarter to gifts, and the rest to spend freely."
+    ],
+    "hook": "ALLOCATE → 'al-LOCATE': give each dollar its own location.",
+    "check": {
+      "right": "The principal will *allocate* one laptop to every two students.",
+      "wrong": "He tried to *allocate* the missing key by searching every drawer."
+    }
+  },
+  {
+    "word": "penchant",
+    "pos": "noun",
+    "definition": "a strong and lasting fondness for something",
+    "definitionEdited": true,
+    "synonyms": [
+      "predilection",
+      "taste",
+      "inclination",
+      "weakness"
+    ],
+    "antonyms": [
+      "aversion",
+      "dislike",
+      "distaste"
+    ],
+    "sentences": [
+      "Her *penchant* for mystery novels meant a stack of whodunits always sat on her nightstand.",
+      "With a *penchant* for dramatic entrances, the magician always arrived through a cloud of smoke.",
+      "Though his sister hated spicy food, Leo had a *penchant* for the hottest salsa on the menu."
+    ],
+    "hook": "PENCHANT → 'pen-chant': you'd chant about your favorite pens.",
+    "check": {
+      "right": "He has a *penchant* for wearing bright, mismatched socks.",
+      "wrong": "She felt a deep *penchant* for the loud noise and hurried away from it."
+    }
+  },
+  {
+    "word": "tenacity",
+    "pos": "noun",
+    "definition": "stubborn determination to hold on and not give up",
+    "definitionEdited": true,
+    "synonyms": [
+      "perseverance",
+      "persistence",
+      "determination",
+      "grit"
+    ],
+    "antonyms": [
+      "indecision",
+      "apathy"
+    ],
+    "sentences": [
+      "Thanks to her *tenacity*, she applied to forty internships and refused to stop until one said yes.",
+      "The bulldog's *tenacity* was legendary: once it grabbed the rope, nothing could make it let go.",
+      "It was the *tenacity* of the rescue crew, digging through the night, that finally freed the trapped hikers."
+    ],
+    "hook": "TENACITY → Latin 'tenere', to hold: holding on with all ten fingers.",
+    "check": {
+      "right": "With sheer *tenacity*, the team kept practicing despite losing twenty games in a row.",
+      "wrong": "The toddler's *tenacity* showed when she dropped the puzzle after one failed try."
+    }
+  },
+  {
+    "word": "epiphany",
+    "pos": "noun",
+    "definition": "a sudden moment of clear understanding or realization",
+    "definitionEdited": true,
+    "synonyms": [
+      "realization",
+      "revelation",
+      "insight",
+      "breakthrough"
+    ],
+    "antonyms": [
+      "confusion",
+      "misunderstanding"
+    ],
+    "sentences": [
+      "Staring at the ceiling at 3 a.m., I had an *epiphany*: the problem needed factoring, not the quadratic formula.",
+      "Archimedes' famous bath-time *epiphany*, which made him shout 'Eureka!', came when he saw the water rise.",
+      "After weeks of confusion, one comment from her teacher sparked an *epiphany*, and suddenly the whole poem made sense."
+    ],
+    "hook": "EPIPHANY → 'epic-fan-y': an epic 'AHA!' that makes you a fan of your own brain.",
+    "check": {
+      "right": "While washing dishes, she had an *epiphany* about how to end her story.",
+      "wrong": "Sweeping the porch each morning had become her daily *epiphany*, calm and predictable."
+    }
+  },
+  {
+    "word": "pretext",
+    "pos": "noun",
+    "definition": "a made-up reason offered to hide one's true purpose",
+    "definitionEdited": true,
+    "synonyms": [
+      "ruse",
+      "cover story",
+      "front",
+      "alibi"
+    ],
+    "antonyms": [
+      "truth",
+      "reality"
+    ],
+    "sentences": [
+      "He used a request to borrow a pencil as a *pretext* to talk to her, though he had a drawer full.",
+      "Invading armies often cite a border incident as a *pretext* for a war they had already planned.",
+      "Under the *pretext* of needing a charger, Jo wandered into her brother's room to read his diary."
+    ],
+    "hook": "PRETEXT → 'pre-text': a fake story woven in front (Latin) of the real reason.",
+    "check": {
+      "right": "Under the *pretext* of fixing the sink, the visitor snooped around the house.",
+      "wrong": "Her *pretext* for baking cookies was simply that she loved baking and said so."
+    }
+  },
+  {
+    "word": "epitome",
+    "pos": "noun",
+    "definition": "a perfect, typical example of a quality or type",
+    "definitionEdited": true,
+    "synonyms": [
+      "embodiment",
+      "model",
+      "personification",
+      "essence"
+    ],
+    "antonyms": [
+      "antithesis",
+      "exception"
+    ],
+    "sentences": [
+      "With her endless patience and calm voice, Ms. Ortiz is the *epitome* of a great kindergarten teacher.",
+      "To many fans, that sleek gold sports car is the *epitome* of luxury.",
+      "The Roman Colosseum remains the *epitome* of ancient engineering, still standing after two thousand years."
+    ],
+    "hook": "EPITOME → say 'eh-PIT-uh-mee': 'it's ME', the perfect example.",
+    "check": {
+      "right": "Her calm under pressure made her the *epitome* of a team captain.",
+      "wrong": "Cold and rude to every guest, the host was the *epitome* of hospitality."
+    }
+  },
+  {
+    "word": "deterrent",
+    "pos": "noun",
+    "definition": "something that discourages action, especially by threatening bad consequences",
+    "definitionEdited": true,
+    "synonyms": [
+      "disincentive",
+      "discouragement",
+      "obstacle"
+    ],
+    "antonyms": [
+      "incentive",
+      "encouragement",
+      "inducement"
+    ],
+    "sentences": [
+      "The sign warning of video cameras served as a *deterrent*, and shoplifting dropped at once.",
+      "Many nations argue that nuclear weapons are a *deterrent*, since no one would attack a country that can strike back.",
+      "The high price of tickets proved no *deterrent*; fans still camped out all night for the concert."
+    ],
+    "hook": "DETERRENT → hides 'terr' like 'terrify': a little scare that makes you back off.",
+    "check": {
+      "right": "The guard dog at the gate is a strong *deterrent* to trespassers.",
+      "wrong": "Free pizza was a *deterrent*, so the room filled up quickly."
+    }
+  },
+  {
+    "word": "rapport",
+    "pos": "noun",
+    "definition": "a close, harmonious connection in which people understand and trust each other",
+    "definitionEdited": true,
+    "synonyms": [
+      "bond",
+      "connection",
+      "understanding",
+      "harmony"
+    ],
+    "antonyms": [
+      "hostility",
+      "discord",
+      "estrangement"
+    ],
+    "sentences": [
+      "The new counselor quickly built *rapport* with the shy freshmen, who soon were joking and sharing worries.",
+      "A good interviewer builds *rapport* first, with small talk about hobbies, before asking the hard questions.",
+      "Years of playing together gave the duo a *rapport* so deep that they could finish each other's songs."
+    ],
+    "hook": "RAPPORT → 'rap-pour': you rap and pour out words with a friend who just gets it. (Silent T.)",
+    "check": {
+      "right": "After one season together, the coach and goalie had real *rapport*.",
+      "wrong": "Their constant *rapport* ended with shouting and slammed doors."
+    }
+  }
+]

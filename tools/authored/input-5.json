@@ -1,0 +1,425 @@
+[
+ {
+  "word": "pusillanimous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "lacking in courage and manly strength and resolution; contemptibly fearful",
+  "synonyms": [
+   "poor-spirited",
+   "unmanly",
+   "cowardly",
+   "fearful"
+  ],
+  "antonyms": [
+   "brave"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "recalcitrant",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "stubbornly resistant to authority or control",
+  "synonyms": [
+   "fractious",
+   "refractory",
+   "disobedient"
+  ],
+  "antonyms": [
+   "obedient"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "penurious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "not having enough money to pay for necessities",
+  "synonyms": [
+   "impecunious",
+   "penniless",
+   "pinched"
+  ],
+  "antonyms": [
+   "rich"
+  ],
+  "flags": []
+ },
+ {
+  "word": "dilatory",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "wasting time",
+  "synonyms": [
+   "laggard",
+   "poky",
+   "pokey",
+   "slow"
+  ],
+  "antonyms": [
+   "fast"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "ingenuous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "characterized by an inability to mask your feelings; not devious",
+  "synonyms": [
+   "artless",
+   "candid",
+   "open",
+   "undistorted"
+  ],
+  "antonyms": [
+   "disingenuous"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obdurate",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "stubbornly persistent in wrongdoing",
+  "synonyms": [
+   "cussed",
+   "obstinate",
+   "unrepentant",
+   "unregenerate"
+  ],
+  "antonyms": [
+   "regenerate"
+  ],
+  "flags": []
+ },
+ {
+  "word": "officious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "intrusive in a meddling or offensive manner",
+  "synonyms": [
+   "interfering",
+   "meddlesome",
+   "meddling",
+   "busy"
+  ],
+  "antonyms": [
+   "unintrusive"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "diffident",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "showing modest reserve",
+  "synonyms": [
+   "reserved"
+  ],
+  "antonyms": [
+   "unreserved"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "assiduous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "marked by care and persistent effort",
+  "synonyms": [
+   "sedulous",
+   "diligent"
+  ],
+  "antonyms": [
+   "negligent"
+  ],
+  "flags": []
+ },
+ {
+  "word": "churlish",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "rude and boorish",
+  "synonyms": [
+   "ungracious"
+  ],
+  "antonyms": [
+   "gracious"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "quixotic",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "not sensible about practical matters; idealistic and unrealistic",
+  "synonyms": [
+   "romantic",
+   "wild-eyed",
+   "impractical"
+  ],
+  "antonyms": [
+   "practical"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "venal",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "capable of being corrupted",
+  "synonyms": [
+   "corruptible",
+   "bribable",
+   "dishonest",
+   "purchasable"
+  ],
+  "antonyms": [
+   "incorrupt"
+  ],
+  "flags": []
+ },
+ {
+  "word": "obfuscate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "make obscure or unclear",
+  "synonyms": [],
+  "antonyms": [
+   "clarify"
+  ],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "efface",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "remove completely from recognition or memory",
+  "synonyms": [
+   "obliterate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "castigate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "censure severely",
+  "synonyms": [
+   "chastise",
+   "objurgate",
+   "chasten",
+   "correct"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "debilitate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "make weak",
+  "synonyms": [
+   "enfeeble",
+   "drain"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cajole",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "influence or urge by gentle urging, caressing, or flattering",
+  "synonyms": [
+   "wheedle",
+   "palaver",
+   "blarney",
+   "coax"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extol",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "praise, glorify, or honor",
+  "synonyms": [
+   "laud",
+   "exalt",
+   "glorify",
+   "proclaim"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "recant",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "formally reject or disavow a formerly held belief, usually under pressure",
+  "synonyms": [
+   "abjure",
+   "forswear",
+   "retract",
+   "resile"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "chide",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rebuke",
+   "rag",
+   "trounce",
+   "lecture"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as berate"
+  ]
+ },
+ {
+  "word": "sophistry",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a deliberately invalid argument displaying ingenuity in reasoning in the hope of deceiving someone",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "surfeit",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "the state of being more than full",
+  "synonyms": [
+   "excess",
+   "overabundance"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "torpor",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a state of motor and mental inactivity with a partial suspension of sensibility",
+  "synonyms": [
+   "torpidity"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "acrimony",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a rough and bitter manner",
+  "synonyms": [
+   "bitterness",
+   "acerbity",
+   "jaundice",
+   "tartness"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "neophyte",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a plant that is found in an area where it had not been recorded previously",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "pedant",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a person who pays more attention to formal rules and book learning than they merit",
+  "synonyms": [
+   "bookworm",
+   "scholastic"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "digression",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a message that departs from the main subject",
+  "synonyms": [
+   "aside",
+   "excursus",
+   "divagation",
+   "parenthesis"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ }
+]

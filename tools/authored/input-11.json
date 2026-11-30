@@ -1,0 +1,367 @@
+[
+ {
+  "word": "latent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "potentially existing but not presently evident or realized",
+  "synonyms": [
+   "potential",
+   "possible"
+  ],
+  "antonyms": [
+   "actual"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prolific",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "intellectually productive",
+  "synonyms": [
+   "fecund",
+   "fertile",
+   "productive"
+  ],
+  "antonyms": [
+   "unproductive"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "mediocre",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "moderate to inferior in quality",
+  "synonyms": [
+   "second-rate",
+   "inferior"
+  ],
+  "antonyms": [
+   "superior"
+  ],
+  "flags": []
+ },
+ {
+  "word": "mundane",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "found in the ordinary course of events",
+  "synonyms": [
+   "everyday",
+   "quotidian",
+   "routine",
+   "unremarkable"
+  ],
+  "antonyms": [
+   "extraordinary"
+  ],
+  "flags": []
+ },
+ {
+  "word": "exemplary",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "worthy of imitation",
+  "synonyms": [
+   "model",
+   "worthy"
+  ],
+  "antonyms": [
+   "unworthy"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "adept",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "having or showing knowledge and skill and aptitude",
+  "synonyms": [
+   "expert",
+   "good",
+   "practiced",
+   "proficient"
+  ],
+  "antonyms": [
+   "unskilled"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "apathy",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "an absence of emotion or enthusiasm",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "reciprocal",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "concerning each of two or more persons or things; especially given or done in return",
+  "synonyms": [
+   "mutual",
+   "bilateral",
+   "trilateral",
+   "correlative"
+  ],
+  "antonyms": [
+   "nonreciprocal"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "reiterate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "to say, state, or perform again",
+  "synonyms": [
+   "repeat",
+   "ingeminate",
+   "iterate",
+   "restate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "somber",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "lacking brightness or color; dull",
+  "synonyms": [
+   "drab",
+   "sober",
+   "sombre",
+   "colorless"
+  ],
+  "antonyms": [
+   "colorful"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "myriad",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "too numerous to be counted",
+  "synonyms": [
+   "countless",
+   "infinite",
+   "innumerable",
+   "innumerous"
+  ],
+  "antonyms": [
+   "calculable"
+  ],
+  "flags": []
+ },
+ {
+  "word": "ascetic",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "pertaining to or characteristic of an ascetic or the practice of rigorous self-discipline",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "allude",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "make a more or less disguised reference to",
+  "synonyms": [
+   "touch",
+   "advert"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "engender",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "call forth",
+  "synonyms": [
+   "breed",
+   "spawn"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "indomitable",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "impossible to subdue",
+  "synonyms": [
+   "never-say-die",
+   "unsubduable",
+   "unconquerable"
+  ],
+  "antonyms": [
+   "conquerable"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "cogent",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "powerfully persuasive",
+  "synonyms": [
+   "telling",
+   "weighty",
+   "persuasive"
+  ],
+  "antonyms": [
+   "dissuasive"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "unwitting",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "not done with purpose or intent",
+  "synonyms": [
+   "unintentional",
+   "unplanned",
+   "unintended"
+  ],
+  "antonyms": [
+   "intended"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "encroach",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "advance beyond the usual limit",
+  "synonyms": [
+   "infringe",
+   "impinge"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "redolent",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "serving to bring to mind",
+  "synonyms": [
+   "evocative",
+   "remindful",
+   "reminiscent",
+   "resonant"
+  ],
+  "antonyms": [
+   "unmindful"
+  ],
+  "flags": []
+ },
+ {
+  "word": "vicissitude",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a variation in circumstances or fortune at different times in your life or in the development of something",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "chicanery",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "the use of tricks to deceive someone (usually to extract money from them)",
+  "synonyms": [
+   "trickery",
+   "guile",
+   "wile"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "presage",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "indicate, as with a sign or an omen",
+  "synonyms": [
+   "bode",
+   "portend",
+   "auspicate",
+   "prognosticate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extemporaneous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "with little or no preparation or forethought",
+  "synonyms": [
+   "ad-lib",
+   "impromptu"
+  ],
+  "antonyms": [
+   "prepared"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ }
+]

@@ -1,0 +1,421 @@
+[
+ {
+  "word": "equivocal",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+  "synonyms": [
+   "ambiguous",
+   "double",
+   "forked",
+   "evasive"
+  ],
+  "antonyms": [
+   "unequivocal"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obsequious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "attempting to win favor from influential people by flattery",
+  "synonyms": [
+   "bootlicking",
+   "fawning",
+   "sycophantic",
+   "toadyish"
+  ],
+  "antonyms": [
+   "sincere"
+  ],
+  "flags": []
+ },
+ {
+  "word": "furtive",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "marked by quiet and caution and secrecy; taking pains to avoid being observed",
+  "synonyms": [
+   "sneak",
+   "sneaky",
+   "stealthy",
+   "surreptitious"
+  ],
+  "antonyms": [
+   "unconcealed"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vapid",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "lacking significance or liveliness or spirit or zest",
+  "synonyms": [
+   "unstimulating",
+   "unexciting"
+  ],
+  "antonyms": [
+   "stimulating"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "scrupulous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "having scruples; arising from a sense of right and wrong; principled",
+  "synonyms": [
+   "religious"
+  ],
+  "antonyms": [
+   "unscrupulous"
+  ],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "flippant",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "showing inappropriate levity",
+  "synonyms": [
+   "light-minded",
+   "frivolous"
+  ],
+  "antonyms": [
+   "serious"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "magnanimous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "noble and generous in spirit",
+  "synonyms": [
+   "greathearted",
+   "noble"
+  ],
+  "antonyms": [
+   "ignoble"
+  ],
+  "flags": []
+ },
+ {
+  "word": "strident",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "conspicuously and offensively loud; given to vehement outcry",
+  "synonyms": [
+   "blatant",
+   "clamant",
+   "clamorous",
+   "vociferous"
+  ],
+  "antonyms": [
+   "quiet"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "deleterious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "harmful to living things",
+  "synonyms": [
+   "hurtful",
+   "injurious",
+   "harmful"
+  ],
+  "antonyms": [
+   "harmless"
+  ],
+  "flags": []
+ },
+ {
+  "word": "erudite",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "having or showing profound knowledge",
+  "synonyms": [
+   "learned",
+   "scholarly"
+  ],
+  "antonyms": [
+   "unscholarly"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "capricious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "determined by chance or impulse or whim rather than by necessity or reason",
+  "synonyms": [
+   "impulsive",
+   "whimsical",
+   "arbitrary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "intransigent",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "impervious to pleas, persuasion, requests, reason",
+  "synonyms": [
+   "adamant",
+   "adamantine",
+   "inexorable",
+   "inflexible"
+  ],
+  "antonyms": [
+   "flexible"
+  ],
+  "flags": [
+   "same definition as adamant"
+  ]
+ },
+ {
+  "word": "repudiate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "reject as untrue, unfounded, or unjust",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "delineate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "show the form or outline of",
+  "synonyms": [
+   "define"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "denigrate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "charge falsely or with malicious intent; attack the good name and reputation of someone",
+  "synonyms": [
+   "defame",
+   "slander",
+   "smirch",
+   "asperse"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "assuage",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "provide physical relief, as from pain",
+  "synonyms": [
+   "relieve",
+   "alleviate",
+   "palliate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "elucidate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "make clear and (more) comprehensible",
+  "synonyms": [
+   "clarify"
+  ],
+  "antonyms": [
+   "obfuscate"
+  ],
+  "flags": []
+ },
+ {
+  "word": "placate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "cause to be more favorably inclined; gain the good will of",
+  "synonyms": [
+   "pacify",
+   "lenify",
+   "conciliate",
+   "assuage"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "corroborate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "establish or strengthen as with new evidence or facts",
+  "synonyms": [
+   "confirm",
+   "sustain",
+   "substantiate",
+   "support"
+  ],
+  "antonyms": [
+   "negate"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "divulge",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "make known to the public information that was previously known only to a few people or that was meant to be kept a secret",
+  "synonyms": [
+   "unwrap",
+   "disclose",
+   "reveal",
+   "discover"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 24 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rancor",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a feeling of deep and bitter anger and ill-will",
+  "synonyms": [
+   "resentment",
+   "bitterness",
+   "gall"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "paucity",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "an insufficient quantity or number",
+  "synonyms": [
+   "dearth"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "charlatan",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a flamboyant deceiver; one who attracts customers with tricks or jokes",
+  "synonyms": [
+   "mountebank"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "modicum",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a small or moderate or token amount",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "consternation",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "fear resulting from the awareness of danger",
+  "synonyms": [
+   "alarm",
+   "dismay"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "acumen",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "shrewdness shown by keen insight",
+  "synonyms": [
+   "insightfulness"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "hubris",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "overbearing pride or presumption",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ }
+]

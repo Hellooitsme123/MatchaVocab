@@ -1,0 +1,613 @@
+[
+ {
+  "word": "latent",
+  "pos": "adjective",
+  "definition": "present but not yet active, visible, or developed",
+  "definitionEdited": true,
+  "synonyms": [
+   "dormant",
+   "undeveloped",
+   "concealed"
+  ],
+  "antonyms": [
+   "apparent",
+   "obvious",
+   "manifest"
+  ],
+  "sentences": [
+   "Her *latent* talent for drawing stayed unnoticed until a substitute art teacher handed her a pencil and a blank page.",
+   "The virus can remain *latent* in the body for years, causing no symptoms until something weakens the immune system.",
+   "Beneath the calm of the town lay a *latent* anger that exploded when the factory announced layoffs."
+  ],
+  "hook": "LATENT → 'late-ent': it shows up late, after lying quietly out of sight.",
+  "check": {
+   "right": "Seeds buried in desert soil can stay *latent* for decades, then bloom after one rare rainstorm.",
+   "wrong": "The train was *latent*, arriving an hour after its scheduled time."
+  }
+ },
+ {
+  "word": "prolific",
+  "pos": "adjective",
+  "definition": "producing a great deal of work, offspring, or results",
+  "definitionEdited": true,
+  "synonyms": [
+   "productive",
+   "fertile",
+   "fruitful"
+  ],
+  "antonyms": [
+   "barren",
+   "sterile"
+  ],
+  "sentences": [
+   "Unlike her rival, who published one novel a decade, the *prolific* author released four books in a single year.",
+   "A *prolific* pair of rabbits can fill a meadow with dozens of offspring within months.",
+   "The *prolific* inventor filed over a thousand patents, nearly one every week of his career."
+  ],
+  "hook": "PROLIFIC → 'pro-life': it keeps giving life to new things, nonstop.",
+  "check": {
+   "right": "Even on vacation, the *prolific* painter finished a canvas every single day.",
+   "wrong": "Though he had written only one poem, the *prolific* poet was admired for how good it was."
+  }
+ },
+ {
+  "word": "mediocre",
+  "pos": "adjective",
+  "definition": "only average in quality; not good enough to impress",
+  "definitionEdited": true,
+  "synonyms": [
+   "average",
+   "middling",
+   "so-so"
+  ],
+  "antonyms": [
+   "excellent",
+   "outstanding"
+  ],
+  "sentences": [
+   "After a brilliant first album, the band's *mediocre* follow-up left fans shrugging and skipping tracks.",
+   "I expected a feast, but the *mediocre* cafeteria pasta was neither awful nor memorable.",
+   "Coasting through the season with a *mediocre* effort, the sprinter finished squarely in the middle of the pack."
+  ],
+  "hook": "MEDIOCRE → 'medi-ocre': stuck in the MEDIum, never climbing to the top of the mountain.",
+  "check": {
+   "right": "The movie wasn't terrible, just *mediocre*: forgettable from start to finish.",
+   "wrong": "She ordered a *mediocre* pizza, neither the small nor the large size."
+  }
+ },
+ {
+  "word": "mundane",
+  "pos": "adjective",
+  "definition": "dull and routine, tied to everyday life rather than anything exciting",
+  "definitionEdited": true,
+  "synonyms": [
+   "everyday",
+   "routine",
+   "humdrum",
+   "commonplace"
+  ],
+  "antonyms": [
+   "extraordinary",
+   "exciting",
+   "remarkable"
+  ],
+  "sentences": [
+   "Superheroes in comics fight villains, but between battles they face *mundane* chores like laundry and rent.",
+   "Archaeologists hoped the ancient scroll held a grand secret, but it held only *mundane* records of grain sales and taxes.",
+   "She left her *mundane* office job each evening and became, on stage, a fire-breathing circus star."
+  ],
+  "hook": "MUNDANE → 'Monday-ane': every Monday feels like the same old routine.",
+  "check": {
+   "right": "Dishes, emails, and traffic: the *mundane* parts of life fill most of our days.",
+   "wrong": "The *mundane* ceremony, with fireworks and a royal parade, drew record crowds."
+  },
+  "altSenses": [
+   {
+    "definition": "belonging to this earthly world rather than a heavenly one",
+    "sentence": "The monks set aside *mundane* concerns like money and fame to focus entirely on prayer and the life of the spirit.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "exemplary",
+  "pos": "adjective",
+  "definition": "so excellent that others should copy it",
+  "definitionEdited": true,
+  "synonyms": [
+   "model",
+   "ideal",
+   "admirable",
+   "commendable"
+  ],
+  "antonyms": [
+   "flawed",
+   "poor",
+   "shameful"
+  ],
+  "sentences": [
+   "Her *exemplary* behavior during the crisis, calm, honest, and generous, made the whole class want to follow her lead.",
+   "The principal praised the team's *exemplary* sportsmanship after they helped an injured opponent off the field.",
+   "The intern's *exemplary* report was so clear and thorough that the manager pinned it up for new hires to study."
+  ],
+  "hook": "EXEMPLARY → 'example-ary': a perfect example everyone should follow.",
+  "check": {
+   "right": "The nurse's *exemplary* care became the standard the other staff tried to match.",
+   "wrong": "The *exemplary* student copied every answer from a classmate's test."
+  }
+ },
+ {
+  "word": "adept",
+  "pos": "adjective",
+  "definition": "very skilled at something, usually from practice",
+  "definitionEdited": true,
+  "synonyms": [
+   "skilled",
+   "proficient",
+   "deft",
+   "expert"
+  ],
+  "antonyms": [
+   "inept",
+   "clumsy",
+   "unskilled"
+  ],
+  "sentences": [
+   "After years of practice, the pianist grew *adept* at sight-reading, playing unfamiliar pieces almost flawlessly on the first try.",
+   "Unlike her clumsy brother, Mia was *adept* with a soldering iron and fixed the broken circuit board in minutes.",
+   "A good negotiator must be *adept* at reading faces, noticing a nervous twitch before the other side speaks."
+  ],
+  "hook": "ADEPT → 'a-DEPTH': someone with great depth of skill.",
+  "check": {
+   "right": "The *adept* barista made six drinks at once without spilling a drop.",
+   "wrong": "The orphan was *adept* by a loving family when she was three."
+  }
+ },
+ {
+  "word": "apathy",
+  "pos": "noun",
+  "definition": "a lack of interest, enthusiasm, or concern",
+  "definitionEdited": true,
+  "synonyms": [
+   "indifference",
+   "unconcern",
+   "listlessness"
+  ],
+  "antonyms": [
+   "enthusiasm",
+   "passion",
+   "concern"
+  ],
+  "sentences": [
+   "Voter *apathy* was so high that fewer than one in five students bothered to cast a ballot for class president.",
+   "Months of failing grades had drained his drive; where eagerness once lived, only *apathy* remained.",
+   "The mayor warned that public *apathy* about the crumbling bridge, with no one attending meetings or writing letters, would let it collapse."
+  ],
+  "hook": "APATHY → 'a-PATHy': a- means without, pathos means feeling. Without feeling.",
+  "check": {
+   "right": "The crowd's *apathy* showed in their yawns and constant glances at their phones.",
+   "wrong": "Her deep *apathy* for the animals led her to spend every weekend at the shelter."
+  }
+ },
+ {
+  "word": "reciprocal",
+  "pos": "adjective",
+  "definition": "felt, done, or given by each side toward the other",
+  "definitionEdited": true,
+  "synonyms": [
+   "mutual",
+   "shared",
+   "two-way"
+  ],
+  "antonyms": [
+   "one-sided",
+   "unilateral"
+  ],
+  "sentences": [
+   "Their friendship was *reciprocal*: she drove him to practice, and he tutored her in chemistry every week.",
+   "The two countries signed a *reciprocal* trade deal, each lowering tariffs on the other's goods.",
+   "My cousin's gym offers a *reciprocal* membership: our card works at his club, and his works at ours."
+  ],
+  "hook": "RECIPROCAL → 're-pro': back and forth, like a ping-pong rally.",
+  "check": {
+   "right": "Because the favor was *reciprocal*, each neighbor took a turn watering the other's garden.",
+   "wrong": "Her *reciprocal* opinion was the exact opposite of his, and they argued all night."
+  }
+ },
+ {
+  "word": "reiterate",
+  "pos": "verb",
+  "definition": "to say or do again, usually for emphasis or clarity",
+  "definitionEdited": true,
+  "synonyms": [
+   "repeat",
+   "restate",
+   "echo"
+  ],
+  "antonyms": [
+   "omit",
+   "drop"
+  ],
+  "sentences": [
+   "Before the exam, the teacher chose to *reiterate* the rules one last time, slowly, so nobody could claim confusion.",
+   "The coach had to *reiterate* his warning about the icy track, since half the team had ignored it the first time.",
+   "To make her position unmistakable, the senator's spokesperson planned to *reiterate* it in every interview that week."
+  ],
+  "hook": "REITERATE → 're-ITER-ate': say it again, and again, and again.",
+  "check": {
+   "right": "Let me *reiterate* my main point: the deadline will not move.",
+   "wrong": "The scientist chose to *reiterate* a brand-new theory that nobody had ever heard."
+  }
+ },
+ {
+  "word": "somber",
+  "pos": "adjective",
+  "definition": "serious and gloomy in mood or tone",
+  "definitionEdited": true,
+  "synonyms": [
+   "grave",
+   "solemn",
+   "gloomy"
+  ],
+  "antonyms": [
+   "cheerful",
+   "lighthearted",
+   "jovial"
+  ],
+  "sentences": [
+   "The mood at the funeral was *somber*; no one spoke above a whisper.",
+   "After news of the flood, the usually jokey radio host read the report in a *somber* voice.",
+   "Unlike the festive parade the day before, Memorial Day began with a *somber* ceremony and a long moment of silence."
+  ],
+  "hook": "SOMBER → 'sombrero': a wide hat that casts a gloomy shadow over your face.",
+  "check": {
+   "right": "The principal's *somber* tone told us the news was bad.",
+   "wrong": "Everyone laughed and danced at the *somber* birthday party."
+  }
+ },
+ {
+  "word": "myriad",
+  "pos": "adjective",
+  "definition": "too numerous to be counted",
+  "definitionEdited": false,
+  "synonyms": [
+   "countless",
+   "innumerable",
+   "endless"
+  ],
+  "antonyms": [
+   "few",
+   "scarce"
+  ],
+  "sentences": [
+   "On a clear night in the desert, *myriad* stars spread across the sky, far more than anyone could tally.",
+   "The rainforest shelters *myriad* species of insects, many still unnamed by scientists.",
+   "Faced with *myriad* choices on the streaming menu, we spent an hour scrolling and watched nothing."
+  ],
+  "hook": "MYRIAD → 'MY-READ': my to-read pile is so huge I'll never finish it.",
+  "check": {
+   "right": "*Myriad* fireflies blinked across the field, far too many for anyone to count.",
+   "wrong": "The tiny village had a *myriad* population of just twelve people."
+  }
+ },
+ {
+  "word": "ascetic",
+  "pos": "adjective",
+  "definition": "living very simply and denying oneself comforts, often for spiritual reasons",
+  "definitionEdited": true,
+  "synonyms": [
+   "austere",
+   "spartan",
+   "abstemious"
+  ],
+  "antonyms": [
+   "indulgent",
+   "self-indulgent",
+   "luxurious"
+  ],
+  "sentences": [
+   "The monk's *ascetic* life meant a bare cell, one meal a day, and no comforts of any kind.",
+   "Despite his great wealth, the CEO led an *ascetic* existence, sleeping on a mat and eating plain rice.",
+   "Unlike her roommates, who loved late-night snacks and soft blankets, Dara followed an *ascetic* routine of cold showers and plain toast."
+  ],
+  "hook": "ASCETIC → 'a-SKIP-tic': skips every treat and comfort.",
+  "check": {
+   "right": "The hermit's *ascetic* habits included fasting and sleeping on bare stone.",
+   "wrong": "He had an *ascetic* taste for silk robes and gourmet dinners."
+  },
+  "altSenses": [
+   {
+    "pos": "noun",
+    "definition": "a person who gives up comforts and pleasures, often for religious reasons",
+    "sentence": "The desert *ascetic* lived in a cave for twenty years, eating only bread and dates and sleeping on bare stone.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "allude",
+  "pos": "verb",
+  "definition": "to refer to something indirectly, without naming it outright",
+  "definitionEdited": true,
+  "synonyms": [
+   "hint",
+   "imply",
+   "suggest"
+  ],
+  "antonyms": [
+   "state",
+   "declare",
+   "specify"
+  ],
+  "sentences": [
+   "She never named her ex, but she did *allude* to him when she sang about 'someone who forgot my birthday.'",
+   "In her speech, the senator would *allude* to the old scandal with a quick joke, never saying the word outright.",
+   "Poets often *allude* to myths, so a line about 'a boy who flew too near the sun' calls Icarus to mind."
+  ],
+  "hook": "ALLUDE → 'a-LIGHT-nudge': you give a light nudge instead of spelling it out.",
+  "check": {
+   "right": "The teacher didn't name the cheater, but she did *allude* to 'someone in this room.'",
+   "wrong": "The fox managed to *allude* the hunters and escaped through the woods."
+  }
+ },
+ {
+  "word": "engender",
+  "pos": "verb",
+  "definition": "to cause a feeling, situation, or condition to come into being",
+  "definitionEdited": true,
+  "synonyms": [
+   "cause",
+   "produce",
+   "generate"
+  ],
+  "antonyms": [
+   "stifle",
+   "prevent",
+   "end"
+  ],
+  "sentences": [
+   "Constant lies will *engender* distrust, and soon no one believes a word you say.",
+   "The teacher hoped the group project would *engender* a spirit of teamwork among students who rarely spoke to each other.",
+   "Historians argue that harsh peace terms helped *engender* the bitter anger that fueled the next war."
+  ],
+  "hook": "ENGENDER → 'en-GEN': GEN means birth, so it gives birth to new feelings.",
+  "check": {
+   "right": "Fair rules and honest referees *engender* trust among the players.",
+   "wrong": "Speeding will *engender* the lives of everyone on the road."
+  }
+ },
+ {
+  "word": "indomitable",
+  "pos": "adjective",
+  "definition": "impossible to defeat or discourage",
+  "definitionEdited": true,
+  "synonyms": [
+   "unconquerable",
+   "invincible",
+   "unbeatable"
+  ],
+  "antonyms": [
+   "weak",
+   "timid"
+  ],
+  "sentences": [
+   "Even after losing his job, his home, and his savings, his *indomitable* spirit kept him applying for work every morning.",
+   "The underdog team, down by thirty at halftime, showed an *indomitable* will and fought on until the final buzzer.",
+   "The *indomitable* old oak survived the lightning, the flood, and two attempts by bulldozers."
+  ],
+  "hook": "INDOMITABLE → 'in-DOME-it-able': can't be tamed, like a dome you can't crack.",
+  "check": {
+   "right": "The *indomitable* sailor kept rowing through the storm and never gave up.",
+   "wrong": "The *indomitable* kitten was so tiny and fragile that everyone rushed to protect it."
+  }
+ },
+ {
+  "word": "cogent",
+  "pos": "adjective",
+  "definition": "clear, logical, and convincing",
+  "definitionEdited": true,
+  "synonyms": [
+   "convincing",
+   "compelling",
+   "persuasive",
+   "sound"
+  ],
+  "antonyms": [
+   "weak",
+   "unconvincing",
+   "flimsy"
+  ],
+  "sentences": [
+   "The lawyer's *cogent* argument, built on three clear facts, changed the jury's mind.",
+   "Her *cogent* essay won over even the skeptics because every claim was backed by data.",
+   "Rambling and full of holes, his proposal was nothing like the *cogent* plan his partner presented the week before."
+  ],
+  "hook": "COGENT → 'COG-ent': every part of the argument fits like cogs in a machine.",
+  "check": {
+   "right": "A *cogent* speaker lays out the facts so clearly that even opponents nod along.",
+   "wrong": "The *cogent* speech was loud and angry, but it contained no actual reasons."
+  }
+ },
+ {
+  "word": "unwitting",
+  "pos": "adjective",
+  "definition": "not aware of what is really going on",
+  "definitionEdited": true,
+  "synonyms": [
+   "unaware",
+   "unknowing",
+   "unintentional"
+  ],
+  "antonyms": [
+   "deliberate",
+   "intentional",
+   "knowing"
+  ],
+  "sentences": [
+   "By sharing the fake article, she became an *unwitting* helper in spreading a hoax.",
+   "The courier was an *unwitting* carrier of stolen jewels; he thought the box held books.",
+   "Hikers can become *unwitting* trespassers when a storm has knocked down the boundary sign."
+  ],
+  "hook": "UNWITTING → 'un-WIT-ting': WIT once meant know, so un-wit-ting is not knowing.",
+  "check": {
+   "right": "He was an *unwitting* star of the prank, never suspecting the hidden cameras.",
+   "wrong": "The *unwitting* thief planned the heist for months, studying every guard's schedule."
+  }
+ },
+ {
+  "word": "encroach",
+  "pos": "verb",
+  "definition": "to gradually intrude on someone else's territory, rights, or space",
+  "definitionEdited": true,
+  "synonyms": [
+   "intrude",
+   "trespass",
+   "infringe",
+   "invade"
+  ],
+  "antonyms": [
+   "retreat",
+   "withdraw",
+   "recede"
+  ],
+  "sentences": [
+   "Each year the desert's sand creeps closer, threatening to *encroach* on the farmland at the edge of town.",
+   "My little brother's toys *encroach* across the invisible line in our shared bedroom until half my floor is covered.",
+   "Critics said the new law would *encroach* on citizens' privacy, slowly stealing rights they had always enjoyed."
+  ],
+  "hook": "ENCROACH → 'en-CROAK-ch': a frog hopping, bit by bit, into your yard.",
+  "check": {
+   "right": "Tree roots slowly *encroach* on the neighbor's driveway, cracking the pavement.",
+   "wrong": "As the river began to *encroach*, it pulled back from the farmland and left it dry."
+  }
+ },
+ {
+  "word": "redolent",
+  "pos": "adjective",
+  "definition": "strongly suggesting or carrying the memory of something, especially through smell",
+  "definitionEdited": true,
+  "synonyms": [
+   "reminiscent",
+   "suggestive",
+   "fragrant"
+  ],
+  "antonyms": [
+   "odorless",
+   "scentless"
+  ],
+  "sentences": [
+   "The attic was *redolent* of mothballs and old paper, and one sniff sent me straight back to Grandma's house.",
+   "The kitchen, *redolent* of cinnamon and baked apples, made everyone forget the cold outside.",
+   "The old hotel lobby, with its velvet chairs and brass fixtures, was *redolent* of an elegant era long gone."
+  ],
+  "hook": "REDOLENT → 'red-SCENT': a smell that sparks a memory.",
+  "check": {
+   "right": "The village was *redolent* of woodsmoke and pine.",
+   "wrong": "The *redolent* soup tasted bland and had no smell at all."
+  }
+ },
+ {
+  "word": "vicissitude",
+  "pos": "noun",
+  "definition": "a sudden or unpredictable change of fortune, as in life's ups and downs",
+  "definitionEdited": true,
+  "synonyms": [
+   "upheaval",
+   "twist",
+   "fluctuation"
+  ],
+  "antonyms": [
+   "stability",
+   "constancy"
+  ],
+  "sentences": [
+   "Through every *vicissitude* of her career, from sudden fame to sudden bankruptcy, she kept her sense of humor.",
+   "Farmers accept the *vicissitude* of weather: a bountiful year may be followed by a brutal drought.",
+   "The old sailor said the sea had taught him that every *vicissitude* eventually passes, with calm days following storms."
+  ],
+  "hook": "VICISSITUDE → 'vicious attitude': fortune with a vicious attitude flips your life up and down.",
+  "check": {
+   "right": "The family endured one *vicissitude* after another: a move, a layoff, then a lucky break.",
+   "wrong": "The *vicissitude* of her morning routine never changed; she did every step the same way each day."
+  }
+ },
+ {
+  "word": "chicanery",
+  "pos": "noun",
+  "definition": "clever trickery used to cheat or deceive people",
+  "definitionEdited": true,
+  "synonyms": [
+   "trickery",
+   "deceit",
+   "fraud",
+   "guile"
+  ],
+  "antonyms": [
+   "honesty",
+   "sincerity"
+  ],
+  "sentences": [
+   "The contractor used legal *chicanery* to avoid paying the workers, hiding behind tiny print in the contract.",
+   "Through online *chicanery*, the scammer posted fake reviews to lure customers into buying a worthless gadget.",
+   "Political *chicanery* flourished when officials redrew the voting districts to keep themselves in power."
+  ],
+  "hook": "CHICANERY → 'chic-can-airy': so smooth and stylish, he can cheat you without you noticing.",
+  "check": {
+   "right": "The used-car dealer's *chicanery* included rolling back the odometer.",
+   "wrong": "Her *chicanery* showed in her stylish outfit and perfect taste."
+  }
+ },
+ {
+  "word": "presage",
+  "pos": "verb",
+  "definition": "to be a sign that something, usually bad, is about to happen",
+  "definitionEdited": true,
+  "synonyms": [
+   "foreshadow",
+   "foretell",
+   "herald",
+   "signal"
+  ],
+  "antonyms": [
+   "follow",
+   "confirm"
+  ],
+  "sentences": [
+   "Dark clouds massing on the horizon seemed to *presage* a violent storm before nightfall.",
+   "Historians say the endless quarrels among the empire's generals did *presage* its collapse decades later.",
+   "A sudden drop in the stock market can *presage* a recession months before it begins."
+  ],
+  "hook": "PRESAGE → 'pre-SAGE': a wise sage who sees what's coming before it arrives.",
+  "check": {
+   "right": "Birds flying inland may *presage* an approaching hurricane.",
+   "wrong": "The coach chose to *presage* last season's defeat by reviewing the game film."
+  }
+ },
+ {
+  "word": "extemporaneous",
+  "pos": "adjective",
+  "definition": "done or spoken on the spot, without a script or rehearsal",
+  "definitionEdited": true,
+  "synonyms": [
+   "impromptu",
+   "improvised",
+   "unrehearsed",
+   "ad-lib"
+  ],
+  "antonyms": [
+   "prepared",
+   "rehearsed",
+   "scripted"
+  ],
+  "sentences": [
+   "Having lost her note cards, Priya gave an *extemporaneous* toast, speaking from the heart with no script.",
+   "The debate coach drilled students in *extemporaneous* speaking by handing them random topics and starting a timer.",
+   "His *extemporaneous* joke, invented on the spot when the microphone failed, got the biggest laugh of the night."
+  ],
+  "hook": "EXTEMPORANEOUS → 'ex-TEMPO': out of time, so there's no time to prepare.",
+  "check": {
+   "right": "The mayor's *extemporaneous* remarks came without notes after a surprise question.",
+   "wrong": "The *extemporaneous* shelter lasted only one night before being replaced."
+  }
+ }
+]

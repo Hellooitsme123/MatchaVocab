@@ -1,0 +1,433 @@
+[
+ {
+  "word": "perfunctory",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "hasty and without attention to detail; not thorough",
+  "synonyms": [
+   "casual",
+   "cursory",
+   "passing",
+   "superficial"
+  ],
+  "antonyms": [
+   "careful"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "disputatious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "inclined or showing an inclination to dispute or disagree, even to engage in law suits",
+  "synonyms": [
+   "contentious",
+   "combative",
+   "litigious"
+  ],
+  "antonyms": [
+   "unargumentative"
+  ],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "punctilious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "marked by precise accordance with details",
+  "synonyms": [
+   "meticulous",
+   "precise"
+  ],
+  "antonyms": [
+   "imprecise"
+  ],
+  "flags": []
+ },
+ {
+  "word": "peevish",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "easily irritated or annoyed",
+  "synonyms": [
+   "cranky",
+   "fractious",
+   "irritable",
+   "nettlesome"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "supercilious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "having or showing arrogant superiority to and disdain of those one views as unworthy",
+  "synonyms": [
+   "disdainful",
+   "haughty",
+   "imperious",
+   "lordly"
+  ],
+  "antonyms": [
+   "humble"
+  ],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "truculent",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "defiantly aggressive",
+  "synonyms": [
+   "aggressive"
+  ],
+  "antonyms": [
+   "unaggressive"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "solicitous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "full of anxiety and concern",
+  "synonyms": [
+   "concerned"
+  ],
+  "antonyms": [
+   "unconcerned"
+  ],
+  "flags": []
+ },
+ {
+  "word": "abstruse",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge",
+  "synonyms": [
+   "deep",
+   "recondite",
+   "esoteric"
+  ],
+  "antonyms": [
+   "exoteric"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ebullient",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "joyously unrestrained",
+  "synonyms": [
+   "exuberant",
+   "high-spirited",
+   "spirited"
+  ],
+  "antonyms": [
+   "spiritless"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "lackadaisical",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "lacking spirit or liveliness",
+  "synonyms": [
+   "dreamy",
+   "languid",
+   "languorous",
+   "lethargic"
+  ],
+  "antonyms": [
+   "energetic"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ignominious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "(used of conduct or character) deserving or bringing disgrace or shame",
+  "synonyms": [
+   "black",
+   "disgraceful",
+   "inglorious",
+   "opprobrious"
+  ],
+  "antonyms": [
+   "honorable"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "maudlin",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "effusively or insincerely emotional",
+  "synonyms": [
+   "bathetic",
+   "drippy",
+   "hokey",
+   "mawkish"
+  ],
+  "antonyms": [
+   "unemotional"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "palliate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "lessen or to try to lessen the seriousness or extent of",
+  "synonyms": [
+   "extenuate",
+   "mitigate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as mitigate"
+  ]
+ },
+ {
+  "word": "burgeon",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "grow and flourish",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "deprecate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "express strong disapproval of; deplore",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "inundate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "fill quickly beyond capacity; as with a liquid",
+  "synonyms": [
+   "deluge",
+   "flood",
+   "swamp"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "exhort",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "spur on or encourage especially by cheers and shouts",
+  "synonyms": [
+   "cheer",
+   "inspire",
+   "urge",
+   "barrack"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "deride",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "treat or speak of with contempt",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "berate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rebuke",
+   "rag",
+   "trounce",
+   "lecture"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as chide"
+  ]
+ },
+ {
+  "word": "embroil",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "force into some kind of situation, condition, or course of action",
+  "synonyms": [
+   "tangle",
+   "sweep",
+   "drag"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "temerity",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "fearless daring",
+  "synonyms": [
+   "audacity",
+   "audaciousness"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "alacrity",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "liveliness and eagerness",
+  "synonyms": [
+   "briskness",
+   "smartness"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "equanimity",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "steadiness of mind under stress",
+  "synonyms": [
+   "composure",
+   "calm",
+   "calmness"
+  ],
+  "antonyms": [
+   "discomposure"
+  ],
+  "flags": []
+ },
+ {
+  "word": "credulity",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "tendency to believe readily",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "sycophant",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a person who tries to please someone in order to gain a personal advantage",
+  "synonyms": [
+   "toady",
+   "crawler",
+   "lackey",
+   "ass-kisser"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "impudence",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "an impudent statement",
+  "synonyms": [
+   "cheek",
+   "impertinence"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition shares the word's root",
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "encumbrance",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "an onerous or difficult concern",
+  "synonyms": [
+   "burden",
+   "load",
+   "incumbrance",
+   "onus"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ }
+]

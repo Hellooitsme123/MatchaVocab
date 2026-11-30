@@ -1,0 +1,518 @@
+[
+ {
+  "word": "iconoclast",
+  "rarity": 2.15,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a destroyer of images used in religious worship",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "idiosyncratic",
+  "rarity": 2.94,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "peculiar to the individual",
+  "synonyms": [
+   "individual",
+   "single"
+  ],
+  "antonyms": [
+   "common"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "impetuous",
+  "rarity": 2.6,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "characterized by undue haste and lack of thought or deliberation",
+  "synonyms": [
+   "hotheaded",
+   "impulsive",
+   "madcap",
+   "tearaway"
+  ],
+  "antonyms": [
+   "cautious"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "implacable",
+  "rarity": 2.61,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "incapable of being placated",
+  "synonyms": [
+   "grim",
+   "inexorable",
+   "unmitigable"
+  ],
+  "antonyms": [
+   "placable"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "indignant",
+  "rarity": 2.86,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "angered at something unjust or wrong",
+  "synonyms": [
+   "incensed",
+   "outraged",
+   "umbrageous",
+   "angry"
+  ],
+  "antonyms": [
+   "unangry"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "insular",
+  "rarity": 3.03,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "relating to or characteristic of or situated on an island",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Main sense: narrow-minded, cut off from outside ideas.",
+  "altSense": "of or on an island (literal)"
+ },
+ {
+  "word": "lethargic",
+  "rarity": 2.78,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "deficient in alertness or activity",
+  "synonyms": [
+   "unenergetic",
+   "dazed",
+   "foggy",
+   "dreamy"
+  ],
+  "antonyms": [
+   "energetic"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "mollify",
+  "rarity": 2.04,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "cause to be more favorably inclined; gain the good will of",
+  "synonyms": [
+   "pacify",
+   "lenify",
+   "conciliate",
+   "assuage"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as placate"
+  ],
+  "note": "Sense: soften someone's anger. Distinguish from placate and assuage."
+ },
+ {
+  "word": "morose",
+  "rarity": 2.44,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "showing a brooding ill humor",
+  "synonyms": [
+   "dark",
+   "dour",
+   "glowering",
+   "glum"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [],
+  "note": "Sense: sullen and gloomy."
+ },
+ {
+  "word": "myopic",
+  "rarity": 2.64,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "unable to see distant objects clearly",
+  "synonyms": [
+   "nearsighted",
+   "shortsighted"
+  ],
+  "antonyms": [
+   "farsighted"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [],
+  "note": "Main sense: short-sighted in thinking, ignoring the long term.",
+  "altSense": "nearsighted, unable to see far things clearly (literal)"
+ },
+ {
+  "word": "opulent",
+  "rarity": 2.91,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "ostentatiously rich and superior in quality",
+  "synonyms": [
+   "deluxe",
+   "gilded",
+   "grand",
+   "luxurious"
+  ],
+  "antonyms": [
+   "poor"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "partisan",
+  "rarity": 3.81,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "devoted to a cause or party",
+  "synonyms": [
+   "party-spirited",
+   "tendentious",
+   "tendencious"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "altSense": "NOUN: an armed resistance fighter in occupied territory (history passages)"
+ },
+ {
+  "word": "pernicious",
+  "rarity": 2.87,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "exceedingly harmful",
+  "synonyms": [
+   "baneful",
+   "deadly",
+   "pestilent",
+   "noxious"
+  ],
+  "antonyms": [
+   "innocuous"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "precocious",
+  "rarity": 2.86,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "characterized by or characteristic of exceptionally early development or maturity (especially in mental aptitude)",
+  "synonyms": [
+   "advanced"
+  ],
+  "antonyms": [
+   "retarded"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prodigal",
+  "rarity": 2.92,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "recklessly wasteful",
+  "synonyms": [
+   "extravagant",
+   "profligate",
+   "spendthrift",
+   "wasteful"
+  ],
+  "antonyms": [
+   "thrifty"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "propriety",
+  "rarity": 2.79,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "correct or appropriate behavior",
+  "synonyms": [
+   "properness",
+   "correctitude"
+  ],
+  "antonyms": [
+   "impropriety"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "provincial",
+  "rarity": 4.08,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "of or associated with a province",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Main sense: narrow and unsophisticated in outlook.",
+  "altSense": "relating to a province or region (literal)"
+ },
+ {
+  "word": "querulous",
+  "rarity": 1.61,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "habitually complaining",
+  "synonyms": [
+   "fretful",
+   "whiney",
+   "whiny",
+   "complaining"
+  ],
+  "antonyms": [
+   "uncomplaining"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "reprehensible",
+  "rarity": 2.97,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "bringing or deserving severe rebuke or censure",
+  "synonyms": [
+   "condemnable",
+   "criminal",
+   "deplorable",
+   "vicious"
+  ],
+  "antonyms": [
+   "right"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): censure, rebuke",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "rebuke",
+  "rarity": 3.1,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rag",
+   "trounce",
+   "lecture",
+   "reprimand"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as berate",
+   "same definition as chide"
+  ]
+ },
+ {
+  "word": "stoic",
+  "rarity": 3.15,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "a member of the ancient Greek school of philosophy founded by Zeno",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Use the ADJECTIVE: enduring pain or hardship calmly without complaining."
+ },
+ {
+  "word": "redundant",
+  "rarity": 3.59,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "more than is needed, desired, or required",
+  "synonyms": [
+   "excess",
+   "extra",
+   "spare",
+   "supererogatory"
+  ],
+  "antonyms": [
+   "necessary"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: unnecessary because it repeats something."
+ },
+ {
+  "word": "tacit",
+  "rarity": 2.94,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "implied by or inferred from actions or statements",
+  "synonyms": [
+   "silent",
+   "understood",
+   "implicit",
+   "inexplicit"
+  ],
+  "antonyms": [
+   "explicit"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: understood without being stated out loud."
+ },
+ {
+  "word": "tangential",
+  "rarity": 2.73,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "of superficial relevance if any",
+  "synonyms": [
+   "digressive",
+   "irrelevant"
+  ],
+  "antonyms": [
+   "relevant"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "tirade",
+  "rarity": 2.87,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "a speech of violent denunciation",
+  "synonyms": [
+   "philippic",
+   "broadside"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ],
+  "note": "Sense: a long angry speech. Distinguish from diatribe, invective, harangue."
+ }
+]

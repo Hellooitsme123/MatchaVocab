@@ -1,0 +1,633 @@
+[
+ {
+  "word": "grandiloquent",
+  "pos": "adjective",
+  "definition": "speaking or writing in a pompous, overly lofty style meant to impress",
+  "definitionEdited": true,
+  "synonyms": [
+   "pompous",
+   "bombastic",
+   "flowery"
+  ],
+  "antonyms": [
+   "plain",
+   "simple"
+  ],
+  "sentences": [
+   "Instead of just saying the bake sale raised money, the principal gave a *grandiloquent* speech about 'the triumphant crescendo of our community's generosity.'",
+   "Her essay was so *grandiloquent*, packed with towering phrases for simple ideas, that the teacher wrote 'Say it plainly!' in the margin.",
+   "The candidate's *grandiloquent* rhetoric about 'sacred destiny' sounded impressive until voters noticed he never mentioned a single plan."
+  ],
+  "hook": "GRANDILOQUENT → 'grand eloquent': so grand and fancy with words that it's too much.",
+  "check": {
+   "right": "The *grandiloquent* toast, full of thundering metaphors about a simple birthday cake, made everyone giggle.",
+   "wrong": "Known for his *grandiloquent* style, the author wrote short, blunt sentences without any decoration."
+  }
+ },
+ {
+  "word": "harangue",
+  "pos": "verb",
+  "definition": "to lecture someone loudly and at length, usually in a forceful, critical way",
+  "definitionEdited": true,
+  "synonyms": [
+   "lecture",
+   "hector",
+   "preach at"
+  ],
+  "antonyms": [
+   "praise"
+  ],
+  "sentences": [
+   "The coach would *harangue* the team for twenty straight minutes after every loss, his voice echoing down the hallway.",
+   "Rather than listen quietly, the customer began to *harangue* the cashier about the price of lettuce while the line grew behind him.",
+   "At the rally, a stranger stood on a bench to *harangue* passersby about recycling, shouting until he was hoarse."
+  ],
+  "hook": "HARANGUE → 'hair-rang': the shouting rang so loud it made your hair stand up.",
+  "check": {
+   "right": "My uncle will *harangue* anyone who sits near him at dinner about the evils of cheap coffee.",
+   "wrong": "The stray cat liked to *harangue* near the bakery door every morning, waiting quietly for scraps."
+  }
+ },
+ {
+  "word": "inchoate",
+  "pos": "adjective",
+  "definition": "just beginning to form and still vague, unclear or unorganized",
+  "definitionEdited": true,
+  "synonyms": [
+   "rudimentary",
+   "unformed",
+   "vague"
+  ],
+  "antonyms": [
+   "developed",
+   "complete"
+  ],
+  "sentences": [
+   "Her plan for the novel was still *inchoate*: a few scattered images and a title, with no characters or plot yet.",
+   "Before the final draft, his argument was *inchoate*, a pile of half-sentences that hinted at an idea but never stated it.",
+   "The band's first practice was *inchoate* noise, with everyone playing a different song until the sounds slowly started to line up."
+  ],
+  "hook": "INCHOATE → 'in-CO-ate': like an idea still in its egg, not yet hatched.",
+  "check": {
+   "right": "Her *inchoate* idea for a startup was only a sketch on a napkin.",
+   "wrong": "The *inchoate* masterpiece, polished over ten years, was praised for being fully complete."
+  }
+ },
+ {
+  "word": "inveterate",
+  "pos": "adjective",
+  "definition": "deeply settled in a habit or attitude over a long time and unlikely to change",
+  "definitionEdited": true,
+  "synonyms": [
+   "chronic",
+   "habitual",
+   "confirmed"
+  ],
+  "antonyms": [
+   "occasional",
+   "reformed"
+  ],
+  "sentences": [
+   "An *inveterate* gambler, he had bought a lottery ticket every Friday for thirty years and refused to stop.",
+   "Despite three speeding fines, the *inveterate* latecomer still strolled into class ten minutes after the bell each morning.",
+   "My aunt is an *inveterate* collector of teapots, and no amount of crowded shelves has ever slowed her down."
+  ],
+  "hook": "INVETERATE → 'in-VET': like a very old vet who's been at it for ages and never quits.",
+  "check": {
+   "right": "As an *inveterate* doodler, she had covered every textbook margin with sketches since fourth grade.",
+   "wrong": "He was an *inveterate* beginner who had tried skateboarding for the very first time yesterday."
+  }
+ },
+ {
+  "word": "invective",
+  "pos": "noun",
+  "definition": "harsh, insulting language used to attack or abuse someone",
+  "definitionEdited": true,
+  "synonyms": [
+   "abuse",
+   "vitriol",
+   "insults"
+  ],
+  "antonyms": [
+   "praise",
+   "flattery"
+  ],
+  "sentences": [
+   "The comment section filled with *invective*, one angry stranger after another calling the author names.",
+   "When the referee missed the call, a stream of *invective* poured down from the stands, much of it unrepeatable.",
+   "Her speech avoided cheap *invective*; instead of calling opponents names, she calmly listed where their facts went wrong."
+  ],
+  "hook": "INVECTIVE → 'in-VEC-tive': words that go IN like a VEnomous sting.",
+  "check": {
+   "right": "The politician's *invective* against his rival included names no reporter would print.",
+   "wrong": "The speaker's *invective* consisted of warm thanks and gentle praise for the volunteers."
+  }
+ },
+ {
+  "word": "loquacious",
+  "pos": "adjective",
+  "definition": "very talkative, always ready to chat at length",
+  "definitionEdited": true,
+  "synonyms": [
+   "talkative",
+   "chatty",
+   "wordy"
+  ],
+  "antonyms": [
+   "quiet",
+   "reserved"
+  ],
+  "sentences": [
+   "Unlike his quiet brother, Marco was *loquacious*, happily chatting with the bus driver, the barista and a stranger on the train.",
+   "The *loquacious* new neighbor stayed on our porch for an hour, talking about her garden, her cat and her trip to Peru.",
+   "Normally silent in class, Dana turned *loquacious* once the topic was her favorite video game, and she went on for ten minutes."
+  ],
+  "hook": "LOQUACIOUS → 'LO-kwa-shus': 'loco' for talking, like a mouth that won't stop.",
+  "check": {
+   "right": "The *loquacious* tour guide kept up a cheerful stream of stories for the entire three-hour walk.",
+   "wrong": "The *loquacious* witness answered only 'yes' and 'no' and refused to say another word."
+  }
+ },
+ {
+  "word": "lugubrious",
+  "pos": "adjective",
+  "definition": "looking or sounding gloomy and mournful in an exaggerated way",
+  "definitionEdited": true,
+  "synonyms": [
+   "doleful",
+   "gloomy",
+   "woeful"
+  ],
+  "antonyms": [
+   "cheerful",
+   "jolly"
+  ],
+  "sentences": [
+   "The funeral director spoke in a *lugubrious* voice so slow and heavy that even the weather report sounded like a tragedy.",
+   "After losing the game, the coach wore a *lugubrious* expression, shoulders drooping as though the whole world had ended.",
+   "The hound's *lugubrious* eyes and long, sagging face made him look like he was mourning every dropped crumb."
+  ],
+  "hook": "LUGUBRIOUS → 'lug a brew-ious': lugging a heavy, sad cloud around.",
+  "check": {
+   "right": "The *lugubrious* clown's long, drooping face made the audience laugh more than any joke.",
+   "wrong": "The *lugubrious* crowd cheered and danced when their team won the title."
+  }
+ },
+ {
+  "word": "mendacious",
+  "pos": "adjective",
+  "definition": "lying often; dishonest and not telling the truth",
+  "definitionEdited": true,
+  "synonyms": [
+   "lying",
+   "dishonest",
+   "untruthful"
+  ],
+  "antonyms": [
+   "honest",
+   "truthful"
+  ],
+  "sentences": [
+   "After the third *mendacious* excuse about a 'dead phone,' his friends stopped believing anything he said.",
+   "The fact-checkers found the *mendacious* article to be false from its headline to its last paragraph.",
+   "The *mendacious* salesman swore the used car had never been in an accident, though the dented bumper told another story."
+  ],
+  "hook": "MENDACIOUS → 'mend-ACE-ious': he has to keep MENDing his stories because they're lies.",
+  "check": {
+   "right": "The *mendacious* witness changed his story three times in a single afternoon.",
+   "wrong": "The *mendacious* child was praised for being scrupulously honest about the broken lamp."
+  }
+ },
+ {
+  "word": "misanthrope",
+  "pos": "noun",
+  "definition": "a person who dislikes and distrusts other people in general",
+  "definitionEdited": true,
+  "synonyms": [
+   "cynic",
+   "recluse",
+   "hater of people"
+  ],
+  "antonyms": [
+   "humanitarian",
+   "philanthropist"
+  ],
+  "sentences": [
+   "A true *misanthrope*, he moved to a cabin ninety miles from town so he would never have to meet his neighbors.",
+   "Though she claimed to be a *misanthrope* who hated crowds and chatter, she smiled at every stranger who passed her booth.",
+   "The novel's hero is a *misanthrope* who sneers at parties, avoids friends and believes that humanity is mostly rotten."
+  ],
+  "hook": "MISANTHROPE → 'miss-ANTHRO-pe': he MISSes people (anthropos = human): wants to be away from them.",
+  "check": {
+   "right": "The *misanthrope* turned down every invitation, saying he preferred the company of his books to people.",
+   "wrong": "The town's best-loved *misanthrope* gave to every charity and hosted a party for everyone each week."
+  }
+ },
+ {
+  "word": "munificent",
+  "pos": "adjective",
+  "definition": "extremely generous, especially in giving gifts or money",
+  "definitionEdited": true,
+  "synonyms": [
+   "lavish",
+   "bountiful",
+   "openhanded"
+  ],
+  "antonyms": [
+   "stingy",
+   "miserly"
+  ],
+  "sentences": [
+   "The *munificent* donor gave ten million dollars to the library and then quietly asked for no plaque.",
+   "Our *munificent* grandmother handed each grandchild a thick envelope of cash and a new bike on their birthdays.",
+   "The *munificent* host covered the bill for all forty guests and tipped the waiters double."
+  ],
+  "hook": "MUNIFICENT → 'MONEY-ficent': magnificent with money.",
+  "check": {
+   "right": "The *munificent* businesswoman paid for the whole school's new gym.",
+   "wrong": "The *munificent* shopkeeper refused to give anyone a discount or even a free sample."
+  }
+ },
+ {
+  "word": "nascent",
+  "pos": "adjective",
+  "definition": "just coming into existence and beginning to develop",
+  "definitionEdited": true,
+  "synonyms": [
+   "emerging",
+   "budding",
+   "developing"
+  ],
+  "antonyms": [
+   "established",
+   "mature"
+  ],
+  "sentences": [
+   "The *nascent* friendship between the two new students began with a shared joke about the cafeteria pizza.",
+   "Scientists studying the *nascent* volcano watched as the first small cone of rock rose from the ocean floor.",
+   "In the *nascent* days of the internet, few homes had a connection, and fewer knew what to do with one."
+  ],
+  "hook": "NASCENT → Latin \"nasci\", to be born (as in natal and Renaissance, rebirth): something just being born.",
+  "check": {
+   "right": "The *nascent* company had only three employees and a borrowed garage.",
+   "wrong": "The *nascent* empire, nearly a thousand years old, was fading into ruin."
+  }
+ },
+ {
+  "word": "opprobrium",
+  "pos": "noun",
+  "definition": "public disgrace and harsh criticism that follows shameful behavior",
+  "definitionEdited": true,
+  "synonyms": [
+   "disgrace",
+   "scorn",
+   "infamy"
+  ],
+  "antonyms": [
+   "honor",
+   "acclaim"
+  ],
+  "sentences": [
+   "After the cheating scandal, the team faced public *opprobrium*, with fans, reporters and former players all condemning them.",
+   "The senator's racist joke drew nationwide *opprobrium*, and within a week he had resigned in shame.",
+   "Rather than expect applause for telling the truth, the whistleblower braced for *opprobrium* from her angry coworkers."
+  ],
+  "hook": "OPPROBRIUM → 'oppo-BROW-bree-um': the whole crowd raises its brow and boos you.",
+  "check": {
+   "right": "The company's dumping of toxic waste brought it years of public *opprobrium*.",
+   "wrong": "The hero's rescue earned her the town's warmest *opprobrium* and a parade."
+  }
+ },
+ {
+  "word": "parsimonious",
+  "pos": "adjective",
+  "definition": "extremely unwilling to spend money, to the point of being stingy",
+  "definitionEdited": true,
+  "synonyms": [
+   "stingy",
+   "miserly",
+   "tightfisted"
+  ],
+  "antonyms": [
+   "generous",
+   "lavish"
+  ],
+  "sentences": [
+   "The *parsimonious* landlord refused to replace the broken heater, even as his tenants shivered through January.",
+   "Though he was rich, his *parsimonious* habits included reusing tea bags and measuring out each spoonful of sugar.",
+   "Our *parsimonious* uncle gave us a single dollar each for the holidays and counted out the change twice."
+  ],
+  "hook": "PARSIMONIOUS → 'PARSley-money-ous': he'd only pay for a sprig of parsley, and no more.",
+  "check": {
+   "right": "The *parsimonious* manager argued over every penny on the office-supply receipts.",
+   "wrong": "The *parsimonious* donor gave away most of her fortune to dozens of causes."
+  }
+ },
+ {
+  "word": "perfidious",
+  "pos": "adjective",
+  "definition": "deliberately betraying trust; disloyal and treacherous",
+  "definitionEdited": true,
+  "synonyms": [
+   "treacherous",
+   "disloyal",
+   "faithless"
+  ],
+  "antonyms": [
+   "loyal",
+   "faithful"
+  ],
+  "sentences": [
+   "The *perfidious* general secretly sold his army's battle plans to the enemy after swearing loyalty to the king.",
+   "She felt crushed to learn her *perfidious* best friend had been sharing her secrets with the whole class.",
+   "In the play, the *perfidious* advisor smiles at the queen by day and plots to overthrow her by night."
+  ],
+  "hook": "PERFIDIOUS → 'perfect-Fido-us': a dog who guarded you, but turned on you.",
+  "check": {
+   "right": "The *perfidious* ally abandoned his friends at the moment they needed him most.",
+   "wrong": "The *perfidious* soldier was awarded a medal for his steadfast loyalty."
+  }
+ },
+ {
+  "word": "phlegmatic",
+  "pos": "adjective",
+  "definition": "calm and slow to show excitement, by nature",
+  "definitionEdited": true,
+  "synonyms": [
+   "calm",
+   "unflappable",
+   "placid"
+  ],
+  "antonyms": [
+   "excitable",
+   "passionate"
+  ],
+  "sentences": [
+   "While everyone else screamed on the roller coaster, the *phlegmatic* passenger just yawned and checked his watch.",
+   "Her *phlegmatic* temperament meant that even a flat tire in the rain barely made her frown.",
+   "Unlike his fiery, dramatic sister, Ben was *phlegmatic*, greeting winning the lottery with a shrug and a cup of tea."
+  ],
+  "hook": "PHLEGMATIC → 'phlegm': thick, slow-moving stuff, like a mood that doesn't move.",
+  "check": {
+   "right": "The *phlegmatic* pilot calmly announced the engine problem as if reading a weather report.",
+   "wrong": "The *phlegmatic* fan leapt up screaming and cried loudly when the goal went in."
+  }
+ },
+ {
+  "word": "polemic",
+  "pos": "noun",
+  "definition": "a strongly worded written or spoken attack on a belief, policy or person",
+  "definitionEdited": true,
+  "synonyms": [
+   "diatribe",
+   "attack",
+   "argument"
+  ],
+  "antonyms": [
+   "compliment",
+   "praise"
+  ],
+  "sentences": [
+   "Her fiery *polemic* against school uniforms ran six pages and left no doubt where she stood.",
+   "The magazine published a bitter *polemic* that accused the mayor of ignoring the city's crumbling bridges.",
+   "Instead of a balanced report, the author wrote a one-sided *polemic* that mocked every opposing view."
+  ],
+  "hook": "POLEMIC → 'pole-EM-ic': swinging a pole at an argument you want to knock down.",
+  "check": {
+   "right": "His *polemic* against fast fashion was fierce, one-sided and impossible to ignore.",
+   "wrong": "The *polemic* was a calm, balanced report that politely weighed both sides."
+  }
+ },
+ {
+  "word": "prevaricate",
+  "pos": "verb",
+  "definition": "to avoid giving a direct answer, often to hide the truth",
+  "definitionEdited": true,
+  "synonyms": [
+   "equivocate",
+   "hedge",
+   "dodge"
+  ],
+  "antonyms": [
+   "confess",
+   "level"
+  ],
+  "sentences": [
+   "When asked where the missing cookies had gone, my brother began to *prevaricate*, talking about crumbs and ghosts instead of giving a straight answer.",
+   "The witness continued to *prevaricate* when questioned, answering each question with another question.",
+   "If you *prevaricate* in a job interview about why you left your last job, the hiring manager will likely notice."
+  ],
+  "hook": "PREVARICATE → 'pre-VARY-cate': he varies his story to dodge the question.",
+  "check": {
+   "right": "Asked directly about the missing money, the treasurer chose to *prevaricate* instead of answering.",
+   "wrong": "The honest candidate was praised for the way she would *prevaricate* about nothing and answer plainly."
+  }
+ },
+ {
+  "word": "probity",
+  "pos": "noun",
+  "definition": "strong moral character shown by always being honest and doing what is right",
+  "definitionEdited": true,
+  "synonyms": [
+   "honesty",
+   "uprightness",
+   "decency"
+  ],
+  "antonyms": [
+   "dishonesty",
+   "corruption"
+  ],
+  "sentences": [
+   "The judge's *probity* was so well known that even people she ruled against never questioned her fairness.",
+   "Voters trusted the treasurer for her *probity*, since she had once returned a lost envelope containing thousands of dollars.",
+   "A job at the bank demands *probity*: a clerk who can't be trusted with the vault has no future there."
+  ],
+  "hook": "PROBITY → 'PROBE-ity': you can probe it all you want and find nothing crooked.",
+  "check": {
+   "right": "The mayor's *probity* was never in doubt, since she always refused gifts.",
+   "wrong": "The weather app showed a seventy percent *probity* of rain, so we moved the picnic indoors."
+  }
+ },
+ {
+  "word": "proclivity",
+  "pos": "noun",
+  "definition": "a natural tendency or leaning toward doing something, often something not ideal",
+  "definitionEdited": true,
+  "synonyms": [
+   "tendency",
+   "inclination",
+   "bent"
+  ],
+  "antonyms": [
+   "aversion",
+   "dislike"
+  ],
+  "sentences": [
+   "He has a *proclivity* for procrastination, and somehow always begins his projects at midnight the day before they're due.",
+   "Her *proclivity* for trouble began early: by age five she had already climbed onto the roof twice.",
+   "The cat's *proclivity* for knocking cups off tables made every coffee break a risky event."
+  ],
+  "hook": "PROCLIVITY → Latin \"clivus\" = slope: a downhill lean you naturally slide toward.",
+  "check": {
+   "right": "Her *proclivity* for interrupting others often got her in trouble in class.",
+   "wrong": "His *proclivity* to avoid sweets was a strong dislike that he fought with all his strength."
+  }
+ },
+ {
+  "word": "propitious",
+  "pos": "adjective",
+  "definition": "offering favorable conditions for success or a good result",
+  "definitionEdited": true,
+  "synonyms": [
+   "favorable",
+   "promising",
+   "fortunate"
+  ],
+  "antonyms": [
+   "unfavorable",
+   "hostile"
+  ],
+  "sentences": [
+   "With clear skies and a steady breeze, it was a *propitious* day for the sailboat race.",
+   "The company waited for a *propitious* moment to launch, when the market was strong and rivals were distracted.",
+   "Rainy, freezing weather was hardly *propitious* for a picnic, so we moved the party inside."
+  ],
+  "hook": "PROPITIOUS → 'pro-PITCH-us': the pitch is perfect, everything lines up for you.",
+  "check": {
+   "right": "The sunny forecast made it a *propitious* weekend for the school's outdoor fair.",
+   "wrong": "The storm, flooding and power cuts made it a *propitious* time for a beach picnic."
+  }
+ },
+ {
+  "word": "puerile",
+  "pos": "adjective",
+  "definition": "silly and immature, in a way that is unsuited to an adult",
+  "definitionEdited": true,
+  "synonyms": [
+   "childish",
+   "immature",
+   "silly"
+  ],
+  "antonyms": [
+   "mature",
+   "grown-up"
+  ],
+  "sentences": [
+   "The senators' *puerile* name-calling, complete with tongue-sticking and finger-pointing, embarrassed everyone watching the debate.",
+   "For a professional comedian, his jokes were disappointingly *puerile*, never rising above burps and fart noises.",
+   "Dad rolled his eyes at my *puerile* prank of putting a rubber duck in every drawer, a joke worthy of a six-year-old."
+  ],
+  "hook": "PUERILE → 'pure-ILE': pure kid stuff, from puer = boy in Latin.",
+  "check": {
+   "right": "Her *puerile* sense of humor made even the simplest joke into a kindergarten routine.",
+   "wrong": "The professor's *puerile* analysis was admired for its deep, thoughtful insight."
+  }
+ },
+ {
+  "word": "rapacious",
+  "pos": "adjective",
+  "definition": "aggressively greedy and eager to grab money or possessions",
+  "definitionEdited": true,
+  "synonyms": [
+   "greedy",
+   "grasping",
+   "predatory"
+  ],
+  "antonyms": [
+   "generous",
+   "giving"
+  ],
+  "sentences": [
+   "The *rapacious* landlord raised the rent every month and kept his tenants' deposits, grabbing every dollar he could.",
+   "Some *rapacious* executives took huge bonuses even as the company collapsed and workers lost their jobs.",
+   "The *rapacious* pirate was never satisfied: after seizing the gold, he demanded the ship, the crew's boots and the cook's spoons."
+  ],
+  "hook": "RAPACIOUS → Latin \"rapere\", to seize (same root as raptor): grabbing everything in reach.",
+  "check": {
+   "right": "The *rapacious* developer bought every house on the block and drove out the families.",
+   "wrong": "The *rapacious* volunteer gave away his earnings to everyone in need."
+  },
+  "altSenses": [
+   {
+    "definition": "living by hunting and killing other animals for food",
+    "sentence": "The *rapacious* hawk circled over the field, then dropped suddenly to seize a field mouse in its talons.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "sardonic",
+  "pos": "adjective",
+  "definition": "mocking in a bitter, scornful way, often with dark humor",
+  "definitionEdited": true,
+  "synonyms": [
+   "mocking",
+   "scornful",
+   "cynical"
+  ],
+  "antonyms": [
+   "sincere",
+   "earnest"
+  ],
+  "sentences": [
+   "When the flight was canceled for the third time, he gave a *sardonic* smile and said, 'What a relaxing vacation.'",
+   "Her *sardonic* reply to the principal's promise of 'an exciting assembly' was a long, slow clap.",
+   "The comedian's *sardonic* humor poked cruel fun at everything from politics to his own failures."
+  ],
+  "hook": "SARDONIC → 'sar-DON-ic': like a Don mocking you with a cold smirk.",
+  "check": {
+   "right": "His *sardonic* grin and dry remark, 'Great plan,' showed that he thought it was a disaster.",
+   "wrong": "She gave a warm, *sardonic* hug and sincerely thanked her friends for the gift."
+  }
+ },
+ {
+  "word": "specious",
+  "pos": "adjective",
+  "definition": "seeming sound or logical at first glance but actually false",
+  "definitionEdited": true,
+  "synonyms": [
+   "misleading",
+   "fallacious",
+   "deceptive"
+  ],
+  "antonyms": [
+   "valid",
+   "genuine"
+  ],
+  "sentences": [
+   "His *specious* argument, that homework is pointless because 'the sun is hot,' sounded clever for a moment until we noticed it made no sense.",
+   "The ad's *specious* claim that nine out of ten doctors 'might' like the product fooled many shoppers, though it proved nothing.",
+   "The lawyer exposed the *specious* logic in his opponent's case: it sounded convincing but did not hold up to a single fact."
+  ],
+  "hook": "SPECIOUS → 'SPEC-ious': looks good on the SPECs, but is false underneath.",
+  "check": {
+   "right": "The *specious* reasoning sounded convincing until she pointed out the missing facts.",
+   "wrong": "The *specious* painting was authenticated as a genuine antique by the museum."
+  }
+ },
+ {
+  "word": "vacillate",
+  "pos": "verb",
+  "definition": "to keep changing your mind, swinging back and forth between choices",
+  "definitionEdited": true,
+  "synonyms": [
+   "waver",
+   "hesitate",
+   "dither"
+  ],
+  "antonyms": [
+   "decide",
+   "commit"
+  ],
+  "sentences": [
+   "I *vacillate* between the two colleges every morning, picking one at breakfast and the other by lunch.",
+   "Instead of choosing a menu item, she began to *vacillate*, flipping between pasta and salad until the waiter walked away.",
+   "The coach would *vacillate* over the lineup, trading players in and out until game time."
+  ],
+  "hook": "VACILLATE → 'VAS-ill-ate': like a swinging vase, back and forth.",
+  "check": {
+   "right": "If you *vacillate* too long over which shoes to buy, the store may close.",
+   "wrong": "The school nurse will *vacillate* every student against the flu before winter break begins."
+  }
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "word": "aloof",
+  "rarity": 2.99,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "remote in manner",
+  "synonyms": [
+   "distant",
+   "upstage",
+   "reserved"
+  ],
+  "antonyms": [
+   "unreserved"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "apprehensive",
+  "rarity": 3.03,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "quick to understand",
+  "synonyms": [
+   "discerning",
+   "perceptive"
+  ],
+  "antonyms": [
+   "unperceptive"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "archaic",
+  "rarity": 3.36,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "so extremely old as seeming to belong to an earlier period",
+  "synonyms": [
+   "antediluvian",
+   "antiquated",
+   "old"
+  ],
+  "antonyms": [
+   "new"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "arduous",
+  "rarity": 3.18,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "characterized by effort to the point of exhaustion; especially physical effort",
+  "synonyms": [
+   "backbreaking",
+   "grueling",
+   "gruelling",
+   "hard"
+  ],
+  "antonyms": [
+   "effortless"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "astute",
+  "rarity": 3.1,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "marked by practical hardheaded intelligence",
+  "synonyms": [
+   "sharp",
+   "shrewd",
+   "smart"
+  ],
+  "antonyms": [
+   "stupid"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "same definition as shrewd"
+  ]
+ },
+ {
+  "word": "audacious",
+  "rarity": 2.95,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "invulnerable to fear or intimidation",
+  "synonyms": [
+   "brave",
+   "dauntless",
+   "fearless",
+   "hardy"
+  ],
+  "antonyms": [
+   "timid"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as intrepid"
+  ]
+ },
+ {
+  "word": "austere",
+  "rarity": 3.0,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "severely simple",
+  "synonyms": [
+   "severe",
+   "stark",
+   "stern",
+   "plain"
+  ],
+  "antonyms": [
+   "fancy"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ],
+  "altSense": "stern and strict in manner (if main is \"plain, without decoration or comfort\")"
+ },
+ {
+  "word": "banal",
+  "rarity": 2.88,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "commonplace",
+   "hackneyed",
+   "old-hat",
+   "shopworn"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as trite"
+  ]
+ },
+ {
+  "word": "censure",
+  "rarity": 2.94,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "harsh criticism or disapproval",
+  "synonyms": [
+   "animadversion"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ],
+  "note": "NOUN: formal, official strong disapproval. Distinguish from rebuke (verb, sharp scolding) and castigate."
+ },
+ {
+  "word": "petulant",
+  "rarity": 2.73,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "easily irritated or annoyed",
+  "synonyms": [
+   "cranky",
+   "fractious",
+   "irritable",
+   "nettlesome"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as peevish"
+  ]
+ },
+ {
+  "word": "coalesce",
+  "rarity": 2.63,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "mix together different elements",
+  "synonyms": [
+   "blend",
+   "flux",
+   "mix",
+   "conflate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conjecture",
+  "rarity": 3.35,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "to believe especially on uncertain or tentative grounds",
+  "synonyms": [
+   "speculate",
+   "theorize",
+   "theorise",
+   "hypothesize"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as speculate"
+  ],
+  "note": "NOUN: an opinion or guess formed without full evidence. Distinguish from surmise and posit."
+ },
+ {
+  "word": "contrite",
+  "rarity": 2.48,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "feeling or expressing pain or sorrow for sins or offenses",
+  "synonyms": [
+   "remorseful",
+   "rueful",
+   "ruthful",
+   "penitent"
+  ],
+  "antonyms": [
+   "impenitent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "convoluted",
+  "rarity": 3.05,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "rolled longitudinally upon itself",
+  "synonyms": [
+   "coiled"
+  ],
+  "antonyms": [
+   "uncoiled"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "cursory",
+  "rarity": 2.92,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "hasty and without attention to detail; not thorough",
+  "synonyms": [
+   "casual",
+   "passing",
+   "perfunctory",
+   "superficial"
+  ],
+  "antonyms": [
+   "careful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as perfunctory"
+  ]
+ },
+ {
+  "word": "decorum",
+  "rarity": 2.87,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "propriety in manners and conduct",
+  "synonyms": [],
+  "antonyms": [
+   "indecorum"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): propriety",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "demagogue",
+  "rarity": 2.48,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a political leader who seeks support by appealing to popular passions and prejudices",
+  "synonyms": [
+   "rabble-rouser"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "derogatory",
+  "rarity": 3.24,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "expressive of low opinion",
+  "synonyms": [
+   "disparaging",
+   "uncomplimentary"
+  ],
+  "antonyms": [
+   "complimentary"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "duplicity",
+  "rarity": 2.51,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a fraudulent or duplicitous representation",
+  "synonyms": [
+   "fraudulence"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "eminent",
+  "rarity": 3.56,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "standing above others in quality or position",
+  "synonyms": [
+   "high",
+   "superior"
+  ],
+  "antonyms": [
+   "inferior"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: famous and respected within a field (not imminent)."
+ },
+ {
+  "word": "enmity",
+  "rarity": 3.01,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a state of deep-seated ill-will",
+  "synonyms": [
+   "hostility",
+   "antagonism"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "exonerate",
+  "rarity": 2.61,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "pronounce not guilty of criminal charges",
+  "synonyms": [
+   "acquit",
+   "assoil",
+   "clear",
+   "discharge"
+  ],
+  "antonyms": [
+   "convict"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "same definition as exculpate"
+  ],
+  "note": "Sense: officially clear of blame or a charge. Distinguish from exculpate and vindicate."
+ },
+ {
+  "word": "garrulous",
+  "rarity": 2.11,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "full of trivial conversation",
+  "synonyms": [
+   "chatty",
+   "gabby",
+   "loquacious",
+   "talkative"
+  ],
+  "antonyms": [
+   "taciturn"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "same definition as loquacious"
+  ],
+  "note": "Sense: talking too much, rambling about trivial things. Distinguish from loquacious (very talkative, often neutral) and verbose (wordy)."
+ },
+ {
+  "word": "hackneyed",
+  "rarity": 2.4,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "banal",
+   "commonplace",
+   "old-hat",
+   "shopworn"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as trite"
+  ]
+ },
+ {
+  "word": "hegemony",
+  "rarity": 3.13,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "the dominance or leadership of one social group or nation over others",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ }
+]

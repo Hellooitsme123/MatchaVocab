@@ -1,0 +1,10821 @@
+[
+ {
+  "word": "ambivalent",
+  "rarity": 3.01,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "uncertain or unable to decide about what course to follow",
+  "synonyms": [
+   "uncertain",
+   "unsure"
+  ],
+  "antonyms": [
+   "certain"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "pragmatic",
+  "rarity": 3.49,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "concerned with practical matters",
+  "synonyms": [
+   "matter-of-fact",
+   "practical"
+  ],
+  "antonyms": [
+   "impractical"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "candid",
+  "rarity": 3.45,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by directness in manner or speech; without subtlety or evasion",
+  "synonyms": [
+   "blunt",
+   "forthright",
+   "frank",
+   "free-spoken"
+  ],
+  "antonyms": [
+   "indirect"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "disingenuous",
+  "rarity": 2.95,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not straightforward or candid; giving a false appearance of frankness",
+  "synonyms": [
+   "artful",
+   "distorted",
+   "misrepresented"
+  ],
+  "antonyms": [
+   "ingenuous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): candid",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "spurious",
+  "rarity": 2.96,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "ostensibly valid, but not actually valid",
+  "synonyms": [
+   "invalid"
+  ],
+  "antonyms": [
+   "valid"
+  ],
+  "senses": 4,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "caustic",
+  "rarity": 2.97,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "harsh or corrosive in tone",
+  "synonyms": [
+   "acerb",
+   "acerbic",
+   "acid",
+   "acrid"
+  ],
+  "antonyms": [
+   "pleasant"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "nefarious",
+  "rarity": 3.0,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "extremely wicked",
+  "synonyms": [
+   "villainous",
+   "wicked"
+  ],
+  "antonyms": [
+   "virtuous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "exorbitant",
+  "rarity": 3.01,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "greatly exceeding bounds of reason or moderation",
+  "synonyms": [
+   "extortionate",
+   "outrageous",
+   "steep",
+   "unconscionable"
+  ],
+  "antonyms": [
+   "moderate"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "tenuous",
+  "rarity": 3.02,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "lacking substance or significance",
+  "synonyms": [
+   "flimsy",
+   "fragile",
+   "slight",
+   "thin"
+  ],
+  "antonyms": [
+   "significant"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "belligerent",
+  "rarity": 3.04,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characteristic of an enemy or one eager to fight",
+  "synonyms": [
+   "aggressive",
+   "hostile"
+  ],
+  "antonyms": [
+   "amicable"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "intrepid",
+  "rarity": 3.04,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "invulnerable to fear or intimidation",
+  "synonyms": [
+   "audacious",
+   "brave",
+   "dauntless",
+   "fearless"
+  ],
+  "antonyms": [
+   "timid"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as audacious"
+  ]
+ },
+ {
+  "word": "innocuous",
+  "rarity": 3.06,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not injurious to physical or mental health",
+  "synonyms": [
+   "innoxious"
+  ],
+  "antonyms": [
+   "noxious"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "callous",
+  "rarity": 3.07,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "emotionally hardened",
+  "synonyms": [
+   "indurate",
+   "pachydermatous",
+   "insensitive"
+  ],
+  "antonyms": [
+   "sensitive"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "auspicious",
+  "rarity": 3.09,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "auguring favorable circumstances and good luck",
+  "synonyms": [
+   "bright",
+   "hopeful",
+   "fortunate",
+   "rosy"
+  ],
+  "antonyms": [
+   "inauspicious"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "copious",
+  "rarity": 3.1,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "large in number or quantity (especially of discourse)",
+  "synonyms": [
+   "voluminous",
+   "abundant"
+  ],
+  "antonyms": [
+   "scarce"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "enigmatic",
+  "rarity": 3.11,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not clear to the understanding",
+  "synonyms": [
+   "puzzling",
+   "incomprehensible",
+   "uncomprehensible"
+  ],
+  "antonyms": [
+   "comprehensible"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "frugal",
+  "rarity": 3.11,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "avoiding waste",
+  "synonyms": [
+   "economical",
+   "scotch",
+   "sparing",
+   "stinting"
+  ],
+  "antonyms": [
+   "wasteful"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "complacent",
+  "rarity": 3.19,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "contented to a fault with oneself or one's actions",
+  "synonyms": [
+   "self-satisfied",
+   "self-complacent",
+   "contented",
+   "content"
+  ],
+  "antonyms": [
+   "discontented"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "clandestine",
+  "rarity": 3.21,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "conducted with or marked by hidden aims or methods",
+  "synonyms": [
+   "cloak-and-dagger",
+   "hole-and-corner",
+   "hugger-mugger",
+   "hush-hush"
+  ],
+  "antonyms": [
+   "overt"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "precarious",
+  "rarity": 3.27,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not secure; beset with difficulties",
+  "synonyms": [
+   "shaky",
+   "insecure",
+   "unsafe"
+  ],
+  "antonyms": [
+   "secure"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "adamant",
+  "rarity": 3.28,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "impervious to pleas, persuasion, requests, reason",
+  "synonyms": [
+   "inexorable",
+   "intransigent",
+   "inflexible"
+  ],
+  "antonyms": [
+   "flexible"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "same definition as intransigent"
+  ]
+ },
+ {
+  "word": "sporadic",
+  "rarity": 3.29,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "recurring in scattered and irregular or unpredictable instances",
+  "synonyms": [
+   "fitful",
+   "spasmodic",
+   "intermittent",
+   "periodic"
+  ],
+  "antonyms": [
+   "continual"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ubiquitous",
+  "rarity": 3.42,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "being present everywhere at once",
+  "synonyms": [
+   "omnipresent",
+   "present"
+  ],
+  "antonyms": [
+   "absent"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "eclectic",
+  "rarity": 3.37,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "selecting what seems best of various styles or ideas",
+  "synonyms": [
+   "discriminating"
+  ],
+  "antonyms": [
+   "undiscriminating"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "scrutinize",
+  "rarity": 2.76,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "to look at critically or searchingly, or in minute detail",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "mitigate",
+  "rarity": 3.54,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "lessen or to try to lessen the seriousness or extent of",
+  "synonyms": [
+   "extenuate",
+   "palliate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as palliate"
+  ]
+ },
+ {
+  "word": "disseminate",
+  "rarity": 3.03,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "cause to become widely known",
+  "synonyms": [
+   "circulate",
+   "circularize",
+   "circularise",
+   "distribute"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "preclude",
+  "rarity": 3.03,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "keep from happening or arising; make impossible",
+  "synonyms": [
+   "prevent",
+   "forestall",
+   "foreclose",
+   "forbid"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "quell",
+  "rarity": 3.0,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "suppress or crush completely",
+  "synonyms": [
+   "squelch",
+   "quench"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dispel",
+  "rarity": 3.1,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "force to go away; used both with concrete and metaphoric meanings",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "elicit",
+  "rarity": 3.1,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "call forth (emotions, feelings, and responses)",
+  "synonyms": [
+   "arouse",
+   "enkindle",
+   "kindle",
+   "evoke"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "no antonyms",
+   "same definition as evoke"
+  ]
+ },
+ {
+  "word": "relinquish",
+  "rarity": 3.12,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "part with a possession or right",
+  "synonyms": [
+   "release",
+   "resign",
+   "free"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "refute",
+  "rarity": 3.14,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "overthrow by argument, evidence, or proof",
+  "synonyms": [
+   "rebut"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "circumvent",
+  "rarity": 3.15,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "surround so as to force to give up",
+  "synonyms": [
+   "besiege",
+   "beleaguer",
+   "surround"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rectify",
+  "rarity": 3.17,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "math: determine the length of",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 6,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "discern",
+  "rarity": 3.23,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "detect with the senses",
+  "synonyms": [
+   "spot",
+   "recognize",
+   "recognise",
+   "distinguish"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "bolster",
+  "rarity": 3.31,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "support and strengthen",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "hamper",
+  "rarity": 3.26,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "prevent the progress or free movement of",
+  "synonyms": [
+   "halter",
+   "cramp",
+   "strangle"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "evoke",
+  "rarity": 3.27,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "call forth (emotions, feelings, and responses)",
+  "synonyms": [
+   "arouse",
+   "elicit",
+   "enkindle",
+   "kindle"
+  ],
+  "antonyms": [],
+  "senses": 5,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "no antonyms",
+   "same definition as elicit"
+  ]
+ },
+ {
+  "word": "allocate",
+  "rarity": 3.31,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "distribute according to a plan or set apart for a special purpose",
+  "synonyms": [
+   "apportion"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "aberration",
+  "rarity": 2.98,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a state or condition markedly different from the norm",
+  "synonyms": [
+   "deviance"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "penchant",
+  "rarity": 3.07,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a strong liking",
+  "synonyms": [
+   "preference",
+   "predilection",
+   "taste"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "nuance",
+  "rarity": 3.09,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a subtle difference in meaning or opinion or attitude",
+  "synonyms": [
+   "nicety",
+   "shade",
+   "subtlety",
+   "refinement"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tenacity",
+  "rarity": 3.11,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "persistent determination",
+  "synonyms": [
+   "doggedness",
+   "perseverance",
+   "persistence",
+   "persistency"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "propensity",
+  "rarity": 3.16,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "an inclination to do something",
+  "synonyms": [
+   "leaning",
+   "tendency"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "epiphany",
+  "rarity": 3.16,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "a divine manifestation",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "plethora",
+  "rarity": 3.24,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "extreme excess",
+  "synonyms": [
+   "overplus",
+   "superfluity",
+   "embarrassment"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "pretext",
+  "rarity": 3.27,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "something serving to conceal plans; a fictitious reason that is concocted in order to conceal the real reason",
+  "synonyms": [
+   "stalking-horse"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "solace",
+  "rarity": 3.28,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "comfort in disappointment or misery",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "epitome",
+  "rarity": 3.28,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a standard or typical example",
+  "synonyms": [
+   "prototype",
+   "paradigm",
+   "image"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "folly",
+  "rarity": 3.34,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "the trait of acting stupidly or rashly",
+  "synonyms": [
+   "foolishness",
+   "unwiseness"
+  ],
+  "antonyms": [
+   "wisdom"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "deterrent",
+  "rarity": 3.33,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "something immaterial that interferes with or delays action or progress",
+  "synonyms": [
+   "hindrance",
+   "hinderance",
+   "impediment",
+   "balk"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fortitude",
+  "rarity": 3.15,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "strength of mind that enables one to endure adversity with courage",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): adversity",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rapport",
+  "rarity": 3.17,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a relationship of mutual understanding or trust and agreement between people",
+  "synonyms": [
+   "resonance"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "devoid",
+  "rarity": 3.42,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "completely wanting or lacking",
+  "synonyms": [
+   "barren",
+   "destitute",
+   "free",
+   "innocent"
+  ],
+  "antonyms": [
+   "existent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "cosmopolitan",
+  "rarity": 3.36,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "growing or occurring in many parts of the world",
+  "synonyms": [],
+  "antonyms": [
+   "endemic"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "benevolent",
+  "rarity": 3.34,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "intending or showing kindness",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "inhibit",
+  "rarity": 3.34,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "prohibit, forbid, or prevent from doing something",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "latent",
+  "rarity": 3.27,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "potentially existing but not presently evident or realized",
+  "synonyms": [
+   "potential",
+   "possible"
+  ],
+  "antonyms": [
+   "actual"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "venerable",
+  "rarity": 3.27,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "impressive by reason of age",
+  "synonyms": [
+   "old"
+  ],
+  "antonyms": [
+   "young"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "esoteric",
+  "rarity": 3.17,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "confined to and understandable by only an enlightened inner circle",
+  "synonyms": [
+   "abstruse",
+   "deep",
+   "arcane",
+   "cabalistic"
+  ],
+  "antonyms": [
+   "exoteric"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "deference",
+  "rarity": 2.96,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a courteous expression (by word or deed) of esteem or regard",
+  "synonyms": [
+   "respect"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "amenable",
+  "rarity": 2.89,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "disposed or willing to conform",
+  "synonyms": [
+   "conformable",
+   "compliant"
+  ],
+  "antonyms": [
+   "defiant"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "culpable",
+  "rarity": 2.89,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "deserving blame or censure as being wrong or evil or injurious",
+  "synonyms": [
+   "blameworthy",
+   "blamable",
+   "blameable",
+   "blameful"
+  ],
+  "antonyms": [
+   "innocent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prolific",
+  "rarity": 3.6,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "intellectually productive",
+  "synonyms": [
+   "fecund",
+   "fertile",
+   "productive"
+  ],
+  "antonyms": [
+   "unproductive"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "cynical",
+  "rarity": 3.59,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "believing the worst of human nature and motives; having a sneering disbelief in e.g. selflessness of others",
+  "synonyms": [
+   "misanthropic",
+   "misanthropical",
+   "distrustful"
+  ],
+  "antonyms": [
+   "trustful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ambiguous",
+  "rarity": 3.57,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+  "synonyms": [
+   "equivocal",
+   "double",
+   "forked",
+   "evasive"
+  ],
+  "antonyms": [
+   "unequivocal"
+  ],
+  "senses": 3,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as equivocal"
+  ]
+ },
+ {
+  "word": "induce",
+  "rarity": 3.56,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "cause to arise",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 5,
+  "tagged": 4,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "lucrative",
+  "rarity": 3.56,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "producing a sizeable profit",
+  "synonyms": [
+   "moneymaking",
+   "remunerative",
+   "profitable"
+  ],
+  "antonyms": [
+   "unprofitable"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "rampant",
+  "rarity": 3.55,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "unrestrained and violent",
+  "synonyms": [
+   "uncontrolled"
+  ],
+  "antonyms": [
+   "controlled"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "mediocre",
+  "rarity": 3.52,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "moderate to inferior in quality",
+  "synonyms": [
+   "second-rate",
+   "inferior"
+  ],
+  "antonyms": [
+   "superior"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "resilient",
+  "rarity": 3.5,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "recovering readily from adversity, depression, or the like",
+  "synonyms": [
+   "spirited"
+  ],
+  "antonyms": [
+   "spiritless"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): adversity",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "concede",
+  "rarity": 3.48,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "admit (to a wrongdoing)",
+  "synonyms": [
+   "profess",
+   "confess"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "innate",
+  "rarity": 3.48,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not established by conditioning or learning",
+  "synonyms": [
+   "unconditioned",
+   "unlearned",
+   "naive"
+  ],
+  "antonyms": [
+   "conditioned"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "aspire",
+  "rarity": 3.47,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "have an ambitious plan or a lofty goal",
+  "synonyms": [
+   "aim"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "elusive",
+  "rarity": 3.47,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "difficult to describe",
+  "synonyms": [
+   "unidentifiable"
+  ],
+  "antonyms": [
+   "identifiable"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "mundane",
+  "rarity": 3.43,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "found in the ordinary course of events",
+  "synonyms": [
+   "everyday",
+   "quotidian",
+   "routine",
+   "unremarkable"
+  ],
+  "antonyms": [
+   "extraordinary"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "stringent",
+  "rarity": 3.43,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "demanding strict attention to rules and procedures",
+  "synonyms": [
+   "rigorous",
+   "tight",
+   "demanding"
+  ],
+  "antonyms": [
+   "undemanding"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "lavish",
+  "rarity": 3.42,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "very generous",
+  "synonyms": [
+   "munificent",
+   "overgenerous",
+   "too-generous",
+   "unsparing"
+  ],
+  "antonyms": [
+   "stingy"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "same definition as munificent"
+  ]
+ },
+ {
+  "word": "futile",
+  "rarity": 3.39,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "producing no result or effect",
+  "synonyms": [
+   "ineffectual",
+   "otiose",
+   "unavailing",
+   "meaningless"
+  ],
+  "antonyms": [
+   "useful"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "adversity",
+  "rarity": 3.38,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a state of misfortune or affliction",
+  "synonyms": [
+   "hardship"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "divergent",
+  "rarity": 3.38,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "diverging from another or from a standard",
+  "synonyms": [
+   "different"
+  ],
+  "antonyms": [
+   "same"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "exemplary",
+  "rarity": 3.38,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "worthy of imitation",
+  "synonyms": [
+   "model",
+   "worthy"
+  ],
+  "antonyms": [
+   "unworthy"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "affluent",
+  "rarity": 3.37,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "having an abundant supply of money or possessions of value",
+  "synonyms": [
+   "flush",
+   "loaded",
+   "moneyed",
+   "wealthy"
+  ],
+  "antonyms": [
+   "poor"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "arid",
+  "rarity": 3.37,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "lacking sufficient water or rainfall",
+  "synonyms": [
+   "waterless",
+   "dry"
+  ],
+  "antonyms": [
+   "wet"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "transient",
+  "rarity": 3.37,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "of a mental act; causing effects outside the mind",
+  "synonyms": [],
+  "antonyms": [
+   "immanent"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "equitable",
+  "rarity": 3.36,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "fair to all parties as dictated by reason and conscience",
+  "synonyms": [
+   "just",
+   "honest",
+   "fair",
+   "evenhanded"
+  ],
+  "antonyms": [
+   "inequitable"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "erratic",
+  "rarity": 3.34,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "liable to sudden unpredictable change",
+  "synonyms": [
+   "fickle",
+   "mercurial",
+   "quicksilver",
+   "changeable"
+  ],
+  "antonyms": [
+   "unchangeable"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "same definition as mercurial"
+  ]
+ },
+ {
+  "word": "adept",
+  "rarity": 3.33,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "having or showing knowledge and skill and aptitude",
+  "synonyms": [
+   "expert",
+   "good",
+   "practiced",
+   "proficient"
+  ],
+  "antonyms": [
+   "unskilled"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "invoke",
+  "rarity": 3.33,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "summon into action or bring into existence, often as if by magic",
+  "synonyms": [
+   "raise",
+   "conjure",
+   "evoke",
+   "stir"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "oblivious",
+  "rarity": 3.31,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "(followed by `to' or `of') lacking conscious awareness of",
+  "synonyms": [
+   "unmindful",
+   "unaware",
+   "incognizant"
+  ],
+  "antonyms": [
+   "aware"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "stagnant",
+  "rarity": 3.31,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not circulating or flowing",
+  "synonyms": [
+   "dead",
+   "standing"
+  ],
+  "antonyms": [
+   "running"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "encompass",
+  "rarity": 3.27,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "include in scope; include as part of something broader; have as one's sphere or territory",
+  "synonyms": [
+   "embrace",
+   "comprehend",
+   "cover"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "lucid",
+  "rarity": 3.27,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "(of language) transparently clear; easily understandable",
+  "synonyms": [
+   "limpid",
+   "luculent",
+   "pellucid",
+   "perspicuous"
+  ],
+  "antonyms": [
+   "unclear"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "apathy",
+  "rarity": 3.26,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "an absence of emotion or enthusiasm",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fathom",
+  "rarity": 3.25,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "come to understand",
+  "synonyms": [
+   "penetrate",
+   "bottom"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conscientious",
+  "rarity": 3.24,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by extreme care and great effort",
+  "synonyms": [
+   "painstaking",
+   "scrupulous",
+   "careful"
+  ],
+  "antonyms": [
+   "careless"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "denounce",
+  "rarity": 3.24,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "speak out against",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "meticulous",
+  "rarity": 3.24,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by precise accordance with details",
+  "synonyms": [
+   "punctilious",
+   "precise"
+  ],
+  "antonyms": [
+   "imprecise"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "same definition as punctilious"
+  ]
+ },
+ {
+  "word": "cryptic",
+  "rarity": 3.23,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "of an obscure nature",
+  "synonyms": [
+   "deep",
+   "inscrutable",
+   "mysterious"
+  ],
+  "antonyms": [
+   "explicable"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): obscure",
+   "same definition as inscrutable"
+  ]
+ },
+ {
+  "word": "reciprocal",
+  "rarity": 3.22,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "concerning each of two or more persons or things; especially given or done in return",
+  "synonyms": [
+   "mutual",
+   "bilateral",
+   "trilateral",
+   "correlative"
+  ],
+  "antonyms": [
+   "nonreciprocal"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "augment",
+  "rarity": 3.19,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "enlarge or increase",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rudimentary",
+  "rarity": 3.17,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "being or involving basic facts or principles",
+  "synonyms": [
+   "fundamental",
+   "underlying",
+   "basic"
+  ],
+  "antonyms": [
+   "incidental"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "procure",
+  "rarity": 3.16,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "get by special effort",
+  "synonyms": [
+   "secure"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "proponent",
+  "rarity": 3.15,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a person who pleads for a cause or propounds an idea",
+  "synonyms": [
+   "advocate",
+   "advocator",
+   "exponent"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tranquil",
+  "rarity": 3.14,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "(of a body of water) free from disturbance by heavy waves",
+  "synonyms": [
+   "placid",
+   "quiet",
+   "still",
+   "smooth"
+  ],
+  "antonyms": [
+   "stormy"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "reiterate",
+  "rarity": 3.13,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "to say, state, or perform again",
+  "synonyms": [
+   "repeat",
+   "ingeminate",
+   "iterate",
+   "restate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "shrewd",
+  "rarity": 3.11,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by practical hardheaded intelligence",
+  "synonyms": [
+   "astute",
+   "sharp",
+   "smart"
+  ],
+  "antonyms": [
+   "stupid"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "same definition as astute"
+  ]
+ },
+ {
+  "word": "inert",
+  "rarity": 3.09,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "unable to move or resist motion",
+  "synonyms": [
+   "nonmoving",
+   "unmoving"
+  ],
+  "antonyms": [
+   "moving"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "credence",
+  "rarity": 3.08,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "the mental attitude that something is believable and should be accepted as true",
+  "synonyms": [
+   "acceptance"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "egalitarian",
+  "rarity": 3.06,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "favoring social equality",
+  "synonyms": [
+   "classless",
+   "democratic"
+  ],
+  "antonyms": [
+   "undemocratic"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "flamboyant",
+  "rarity": 3.06,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by ostentation but often tasteless",
+  "synonyms": [
+   "showy",
+   "splashy",
+   "ostentatious",
+   "pretentious"
+  ],
+  "antonyms": [
+   "unostentatious"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "somber",
+  "rarity": 3.05,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "lacking brightness or color; dull",
+  "synonyms": [
+   "drab",
+   "sober",
+   "sombre",
+   "colorless"
+  ],
+  "antonyms": [
+   "colorful"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "utilitarian",
+  "rarity": 3.05,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "having a useful function",
+  "synonyms": [
+   "useful",
+   "functional"
+  ],
+  "antonyms": [
+   "nonfunctional"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "insatiable",
+  "rarity": 3.04,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "impossible to satisfy",
+  "synonyms": [
+   "unsatiable",
+   "quenchless",
+   "unquenchable"
+  ],
+  "antonyms": [
+   "satiate"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "alienate",
+  "rarity": 3.03,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "arouse hostility or indifference in where there had formerly been love, affection, or friendliness",
+  "synonyms": [
+   "estrange",
+   "disaffect"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tenet",
+  "rarity": 3.0,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a religious doctrine that is proclaimed as true without proof",
+  "synonyms": [
+   "dogma"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fluctuate",
+  "rarity": 2.99,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "cause to fluctuate or move in a wavelike pattern",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "myriad",
+  "rarity": 3.49,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "too numerous to be counted",
+  "synonyms": [
+   "countless",
+   "infinite",
+   "innumerable",
+   "innumerous"
+  ],
+  "antonyms": [
+   "calculable"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "deluge",
+  "rarity": 3.05,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "an overwhelming number or amount",
+  "synonyms": [
+   "flood",
+   "inundation",
+   "torrent"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "advocate",
+  "rarity": 4.21,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "push for something",
+  "synonyms": [
+   "recommend",
+   "urge"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "anomaly",
+  "rarity": 3.47,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "deviation from the normal or common order or form or rule",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "arbitrary",
+  "rarity": 3.85,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "based on or subject to individual discretion or preference or sometimes impulse or caprice",
+  "synonyms": [
+   "absolute",
+   "capricious",
+   "impulsive",
+   "discretionary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "benign",
+  "rarity": 3.51,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not dangerous to health; not recurrent or progressive (especially of a tumor)",
+  "synonyms": [],
+  "antonyms": [
+   "malignant"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "coherent",
+  "rarity": 3.63,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "marked by an orderly, logical, and aesthetically consistent relation of parts",
+  "synonyms": [
+   "consistent",
+   "logical",
+   "ordered",
+   "seamless"
+  ],
+  "antonyms": [
+   "incoherent"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "compelling",
+  "rarity": 3.98,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "driving or forcing",
+  "synonyms": [
+   "powerful"
+  ],
+  "antonyms": [
+   "powerless"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "succinct",
+  "rarity": 2.9,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "briefly giving the gist of something",
+  "synonyms": [
+   "compendious",
+   "compact",
+   "summary",
+   "concise"
+  ],
+  "antonyms": [
+   "prolix"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "consensus",
+  "rarity": 4.1,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "agreement in the judgment or opinion reached by a group as a whole",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conventional",
+  "rarity": 4.25,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "following accepted customs and proprieties",
+  "synonyms": [
+   "received",
+   "customary",
+   "formulaic",
+   "stodgy"
+  ],
+  "antonyms": [
+   "unconventional"
+  ],
+  "senses": 7,
+  "tagged": 6,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "pervasive",
+  "rarity": 3.39,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "spreading or spread throughout",
+  "synonyms": [
+   "permeant",
+   "permeating",
+   "permeative",
+   "distributive"
+  ],
+  "antonyms": [
+   "collective"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "depict",
+  "rarity": 3.41,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "show in, or as in, a picture",
+  "synonyms": [
+   "picture",
+   "render",
+   "show"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "diligent",
+  "rarity": 3.23,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "quietly and steadily persevering especially in detail or exactness",
+  "synonyms": [
+   "persevering",
+   "patient"
+  ],
+  "antonyms": [
+   "impatient"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "diminish",
+  "rarity": 3.46,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "decrease in size, extent, or range",
+  "synonyms": [
+   "decrease",
+   "lessen",
+   "fall"
+  ],
+  "antonyms": [
+   "increase"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "discrepancy",
+  "rarity": 3.29,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "a difference between conflicting facts or claims or opinions",
+  "synonyms": [
+   "disagreement",
+   "divergence",
+   "variance"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "contentious",
+  "rarity": 3.31,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "inclined or showing an inclination to dispute or disagree, even to engage in law suits",
+  "synonyms": [
+   "combative",
+   "disputatious",
+   "disputative",
+   "litigious"
+  ],
+  "antonyms": [
+   "unargumentative"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as disputatious"
+  ]
+ },
+ {
+  "word": "dogmatic",
+  "rarity": 2.93,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by assertion of unproved or unprovable principles",
+  "synonyms": [
+   "narrow-minded",
+   "narrow"
+  ],
+  "antonyms": [
+   "broad-minded"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "dubious",
+  "rarity": 3.49,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "fraught with uncertainty or doubt",
+  "synonyms": [
+   "doubtful",
+   "uncertain",
+   "unsure"
+  ],
+  "antonyms": [
+   "certain"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "empirical",
+  "rarity": 3.62,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "derived from experiment and observation rather than theory",
+  "synonyms": [
+   "confirmable",
+   "verifiable"
+  ],
+  "antonyms": [
+   "theoretical"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "endorse",
+  "rarity": 3.63,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "be behind; approve of",
+  "synonyms": [
+   "back",
+   "indorse",
+   "support"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "explicit",
+  "rarity": 3.96,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "precisely and clearly expressed or readily observable; leaving nothing to implication",
+  "synonyms": [
+   "expressed",
+   "declared",
+   "stated",
+   "definitive"
+  ],
+  "antonyms": [
+   "implicit"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "implicit",
+  "rarity": 3.45,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "implied though not directly expressed; inherent in the nature of something",
+  "synonyms": [
+   "inexplicit",
+   "inherent",
+   "silent",
+   "tacit"
+  ],
+  "antonyms": [
+   "explicit"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition shares the word's root",
+   "definition contains bank word(s): inherent",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "facilitate",
+  "rarity": 3.99,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "make easier",
+  "synonyms": [
+   "ease",
+   "alleviate"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "feasible",
+  "rarity": 3.72,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "capable of being done with means at hand and circumstances as they are",
+  "synonyms": [
+   "executable",
+   "practicable",
+   "viable",
+   "workable"
+  ],
+  "antonyms": [
+   "impossible"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "fervent",
+  "rarity": 3.04,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by intense emotion",
+  "synonyms": [
+   "ardent",
+   "fervid",
+   "fiery",
+   "impassioned"
+  ],
+  "antonyms": [
+   "passionless"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "hypothetical",
+  "rarity": 3.61,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "based primarily on surmise rather than adequate evidence",
+  "synonyms": [
+   "conjectural",
+   "divinatory",
+   "supposed"
+  ],
+  "antonyms": [
+   "empirical"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): surmise"
+  ]
+ },
+ {
+  "word": "impartial",
+  "rarity": 3.38,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing lack of favoritism",
+  "synonyms": [
+   "disinterested",
+   "dispassionate",
+   "cold-eyed",
+   "indifferent"
+  ],
+  "antonyms": [
+   "partial"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "inevitable",
+  "rarity": 4.08,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "incapable of being avoided or prevented",
+  "synonyms": [
+   "fatal",
+   "fateful",
+   "ineluctable",
+   "inescapable"
+  ],
+  "antonyms": [
+   "evitable"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "integrity",
+  "rarity": 4.22,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "an undivided or unbroken completeness or totality with nothing wanting",
+  "synonyms": [
+   "unity",
+   "wholeness"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "intricate",
+  "rarity": 3.55,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "having many complexly arranged elements; elaborate",
+  "synonyms": [
+   "complex"
+  ],
+  "antonyms": [
+   "simple"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "inherent",
+  "rarity": 3.83,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "existing as an essential constituent or characteristic",
+  "synonyms": [
+   "built-in",
+   "constitutional",
+   "inbuilt",
+   "integral"
+  ],
+  "antonyms": [
+   "extrinsic"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "lament",
+  "rarity": 3.25,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "express grief verbally",
+  "synonyms": [
+   "keen"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "meager",
+  "rarity": 3.05,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "deficient in amount or quality or extent",
+  "synonyms": [
+   "meagre",
+   "stingy",
+   "scrimpy"
+  ],
+  "antonyms": [
+   "ample"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obscure",
+  "rarity": 3.85,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "make less visible or unclear",
+  "synonyms": [
+   "befog",
+   "becloud",
+   "obnubilate",
+   "fog"
+  ],
+  "antonyms": [],
+  "senses": 5,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "obsolete",
+  "rarity": 3.65,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "no longer in use",
+  "synonyms": [
+   "disused",
+   "noncurrent"
+  ],
+  "antonyms": [
+   "current"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "paradox",
+  "rarity": 3.63,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "(logic) a statement that contradicts itself",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "plausible",
+  "rarity": 3.64,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "apparently reasonable and credible, and therefore convincing",
+  "synonyms": [
+   "arguable",
+   "glib",
+   "pat"
+  ],
+  "antonyms": [
+   "implausible"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "conspicuous",
+  "rarity": 3.35,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "obvious to the eye or mind",
+  "synonyms": [
+   "attention-getting",
+   "eye-catching",
+   "big",
+   "large"
+  ],
+  "antonyms": [
+   "inconspicuous"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "profound",
+  "rarity": 3.94,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "showing intellectual penetration or emotional depth",
+  "synonyms": [
+   "deep",
+   "thoughtful"
+  ],
+  "antonyms": [
+   "superficial"
+  ],
+  "senses": 6,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prudent",
+  "rarity": 3.41,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "careful and sensible; marked by sound judgment",
+  "synonyms": [
+   "circumspect",
+   "discreet",
+   "judicious",
+   "wise"
+  ],
+  "antonyms": [
+   "imprudent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "reluctant",
+  "rarity": 3.81,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "unwillingness to do something contrary to your custom",
+  "synonyms": [
+   "loath",
+   "loth",
+   "unwilling"
+  ],
+  "antonyms": [
+   "willing"
+  ],
+  "senses": 3,
+  "tagged": 3,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "resolute",
+  "rarity": 3.12,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "firm in purpose or belief; characterized by firmness and determination",
+  "synonyms": [
+   "bent",
+   "determined",
+   "desperate",
+   "do-or-die"
+  ],
+  "antonyms": [
+   "irresolute"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "skeptical",
+  "rarity": 3.68,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "denying or questioning the tenets of especially a religion",
+  "synonyms": [
+   "disbelieving",
+   "sceptical",
+   "unbelieving",
+   "incredulous"
+  ],
+  "antonyms": [
+   "credulous"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "speculate",
+  "rarity": 3.48,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "to believe especially on uncertain or tentative grounds",
+  "synonyms": [
+   "theorize",
+   "theorise",
+   "conjecture",
+   "hypothesize"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as conjecture"
+  ]
+ },
+ {
+  "word": "tedious",
+  "rarity": 3.5,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "so lacking in interest as to cause mental weariness",
+  "synonyms": [
+   "boring",
+   "deadening",
+   "dull",
+   "ho-hum"
+  ],
+  "antonyms": [
+   "interesting"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "undermine",
+  "rarity": 3.65,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "destroy property or hinder normal operations",
+  "synonyms": [
+   "sabotage",
+   "countermine",
+   "counteract",
+   "subvert"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "versatile",
+  "rarity": 3.66,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "having great diversity or variety",
+  "synonyms": [
+   "various",
+   "varied"
+  ],
+  "antonyms": [
+   "unvaried"
+  ],
+  "senses": 4,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vindicate",
+  "rarity": 2.54,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "show to be right by providing justification or proof",
+  "synonyms": [
+   "justify"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "volatile",
+  "rarity": 3.72,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "evaporating readily at normal temperatures and pressures",
+  "synonyms": [
+   "evaporable",
+   "vaporific"
+  ],
+  "antonyms": [
+   "nonvolatile"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "wary",
+  "rarity": 3.57,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by keen caution and watchful prudence",
+  "synonyms": [
+   "shy"
+  ],
+  "antonyms": [
+   "unwary"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "exacerbate",
+  "rarity": 2.92,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "make worse",
+  "synonyms": [
+   "worsen",
+   "aggravate",
+   "exasperate"
+  ],
+  "antonyms": [
+   "better"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "laconic",
+  "rarity": 2.39,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "brief and to the point; effectively cut short",
+  "synonyms": [
+   "crisp",
+   "curt",
+   "terse",
+   "concise"
+  ],
+  "antonyms": [
+   "prolix"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "equivocal",
+  "rarity": 2.37,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+  "synonyms": [
+   "ambiguous",
+   "double",
+   "forked",
+   "evasive"
+  ],
+  "antonyms": [
+   "unequivocal"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as ambiguous"
+  ]
+ },
+ {
+  "word": "ephemeral",
+  "rarity": 2.99,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "lasting a very short time",
+  "synonyms": [
+   "passing",
+   "short-lived",
+   "transient",
+   "transitory"
+  ],
+  "antonyms": [
+   "permanent"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "obsequious",
+  "rarity": 2.14,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "attempting to win favor from influential people by flattery",
+  "synonyms": [
+   "bootlicking",
+   "fawning",
+   "sycophantic",
+   "toadyish"
+  ],
+  "antonyms": [
+   "sincere"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "urbane",
+  "rarity": 2.46,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing a high degree of refinement and the assurance that comes from wide social experience",
+  "synonyms": [
+   "polished",
+   "refined",
+   "sophisticated"
+  ],
+  "antonyms": [
+   "naive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "furtive",
+  "rarity": 2.49,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by quiet and caution and secrecy; taking pains to avoid being observed",
+  "synonyms": [
+   "sneak",
+   "sneaky",
+   "stealthy",
+   "surreptitious"
+  ],
+  "antonyms": [
+   "unconcealed"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ostensible",
+  "rarity": 2.5,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "appearing as such but not necessarily so",
+  "synonyms": [
+   "apparent",
+   "seeming",
+   "superficial"
+  ],
+  "antonyms": [
+   "profound"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "vapid",
+  "rarity": 2.5,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "lacking significance or liveliness or spirit or zest",
+  "synonyms": [
+   "unstimulating",
+   "unexciting"
+  ],
+  "antonyms": [
+   "stimulating"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "inscrutable",
+  "rarity": 2.56,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "of an obscure nature",
+  "synonyms": [
+   "cryptic",
+   "cryptical",
+   "deep",
+   "mysterious"
+  ],
+  "antonyms": [
+   "explicable"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): obscure",
+   "same definition as cryptic"
+  ]
+ },
+ {
+  "word": "scrupulous",
+  "rarity": 2.57,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "having scruples; arising from a sense of right and wrong; principled",
+  "synonyms": [
+   "religious"
+  ],
+  "antonyms": [
+   "unscrupulous"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "sanctimonious",
+  "rarity": 2.58,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "excessively or hypocritically pious",
+  "synonyms": [
+   "holier-than-thou",
+   "pietistic",
+   "pietistical",
+   "pharisaic"
+  ],
+  "antonyms": [
+   "impious"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "flippant",
+  "rarity": 2.59,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing inappropriate levity",
+  "synonyms": [
+   "light-minded",
+   "frivolous"
+  ],
+  "antonyms": [
+   "serious"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "vicarious",
+  "rarity": 2.6,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "experienced at secondhand",
+  "synonyms": [
+   "secondary"
+  ],
+  "antonyms": [
+   "primary"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "magnanimous",
+  "rarity": 2.61,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "noble and generous in spirit",
+  "synonyms": [
+   "greathearted",
+   "noble"
+  ],
+  "antonyms": [
+   "ignoble"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "fastidious",
+  "rarity": 2.64,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "giving careful attention to detail; hard to please; excessively concerned with cleanliness",
+  "synonyms": [
+   "choosy",
+   "choosey",
+   "dainty",
+   "nice"
+  ],
+  "antonyms": [
+   "unfastidious"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "strident",
+  "rarity": 2.66,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "adjective",
+  "definition": "conspicuously and offensively loud; given to vehement outcry",
+  "synonyms": [
+   "blatant",
+   "clamant",
+   "clamorous",
+   "vociferous"
+  ],
+  "antonyms": [
+   "quiet"
+  ],
+  "senses": 4,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): vehement",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "fortuitous",
+  "rarity": 2.68,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "occurring by happy chance",
+  "synonyms": [],
+  "antonyms": [
+   "unfortunate"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "deleterious",
+  "rarity": 2.72,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "harmful to living things",
+  "synonyms": [
+   "hurtful",
+   "injurious",
+   "harmful"
+  ],
+  "antonyms": [
+   "harmless"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "sanguine",
+  "rarity": 2.74,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "confidently optimistic and cheerful",
+  "synonyms": [
+   "optimistic"
+  ],
+  "antonyms": [
+   "pessimistic"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "erudite",
+  "rarity": 2.75,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "having or showing profound knowledge",
+  "synonyms": [
+   "learned",
+   "scholarly"
+  ],
+  "antonyms": [
+   "unscholarly"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): profound",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "nebulous",
+  "rarity": 2.75,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "lacking definite form or limits",
+  "synonyms": [
+   "cloudy",
+   "indistinct"
+  ],
+  "antonyms": [
+   "distinct"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "capricious",
+  "rarity": 2.79,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "determined by chance or impulse or whim rather than by necessity or reason",
+  "synonyms": [
+   "impulsive",
+   "whimsical",
+   "arbitrary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as whimsical"
+  ]
+ },
+ {
+  "word": "mercurial",
+  "rarity": 2.82,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "liable to sudden unpredictable change",
+  "synonyms": [
+   "erratic",
+   "fickle",
+   "quicksilver",
+   "changeable"
+  ],
+  "antonyms": [
+   "unchangeable"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "same definition as erratic"
+  ]
+ },
+ {
+  "word": "intransigent",
+  "rarity": 2.29,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "impervious to pleas, persuasion, requests, reason",
+  "synonyms": [
+   "adamant",
+   "adamantine",
+   "inexorable",
+   "inflexible"
+  ],
+  "antonyms": [
+   "flexible"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "same definition as adamant"
+  ]
+ },
+ {
+  "word": "belie",
+  "rarity": 2.45,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "be in contradiction with",
+  "synonyms": [
+   "contradict",
+   "negate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "repudiate",
+  "rarity": 2.45,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "reject as untrue, unfounded, or unjust",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "relegate",
+  "rarity": 2.47,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "assign to a lower position; reduce in rank",
+  "synonyms": [
+   "demote",
+   "bump",
+   "break"
+  ],
+  "antonyms": [
+   "promote"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "delineate",
+  "rarity": 2.56,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "show the form or outline of",
+  "synonyms": [
+   "define"
+  ],
+  "antonyms": [],
+  "senses": 5,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "supplant",
+  "rarity": 2.56,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "take the place or move into the position of",
+  "synonyms": [
+   "replace",
+   "supersede"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "denigrate",
+  "rarity": 2.59,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "charge falsely or with malicious intent; attack the good name and reputation of someone",
+  "synonyms": [
+   "defame",
+   "slander",
+   "smirch",
+   "asperse"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extricate",
+  "rarity": 2.59,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "release from entanglement of difficulty",
+  "synonyms": [
+   "untangle",
+   "disentangle",
+   "disencumber"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "assuage",
+  "rarity": 2.63,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "provide physical relief, as from pain",
+  "synonyms": [
+   "relieve",
+   "alleviate",
+   "palliate"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "abate",
+  "rarity": 2.68,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "make less active or intense",
+  "synonyms": [
+   "slake",
+   "slack"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "elucidate",
+  "rarity": 2.7,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "make clear and (more) comprehensible",
+  "synonyms": [
+   "clarify"
+  ],
+  "antonyms": [
+   "obfuscate"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "usurp",
+  "rarity": 2.7,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "seize and take control without authority and possibly with force; take as one's right or possession",
+  "synonyms": [
+   "assume",
+   "seize",
+   "arrogate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "placate",
+  "rarity": 2.77,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "cause to be more favorably inclined; gain the good will of",
+  "synonyms": [
+   "pacify",
+   "lenify",
+   "conciliate",
+   "assuage"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as mollify"
+  ]
+ },
+ {
+  "word": "instigate",
+  "rarity": 2.76,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "provoke or stir up",
+  "synonyms": [
+   "incite"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "corroborate",
+  "rarity": 2.92,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "establish or strengthen as with new evidence or facts",
+  "synonyms": [
+   "confirm",
+   "sustain",
+   "substantiate",
+   "support"
+  ],
+  "antonyms": [
+   "negate"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as substantiate"
+  ]
+ },
+ {
+  "word": "rescind",
+  "rarity": 2.87,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "cancel officially",
+  "synonyms": [
+   "revoke",
+   "annul",
+   "lift",
+   "countermand"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "divulge",
+  "rarity": 2.93,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "make known to the public information that was previously known only to a few people or that was meant to be kept a secret",
+  "synonyms": [
+   "unwrap",
+   "disclose",
+   "reveal",
+   "discover"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 24 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "avarice",
+  "rarity": 2.5,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "reprehensible acquisitiveness; insatiable desire for wealth (personified as one of the deadly sins)",
+  "synonyms": [
+   "greed",
+   "covetousness",
+   "rapacity"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): insatiable, reprehensible",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rancor",
+  "rarity": 2.51,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a feeling of deep and bitter anger and ill-will",
+  "synonyms": [
+   "resentment",
+   "bitterness",
+   "gall"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "zealot",
+  "rarity": 2.51,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a fervent and even militant proponent of something",
+  "synonyms": [
+   "partisan",
+   "drumbeater"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): fervent, proponent"
+  ]
+ },
+ {
+  "word": "paucity",
+  "rarity": 2.61,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "an insufficient quantity or number",
+  "synonyms": [
+   "dearth"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "reticence",
+  "rarity": 2.6,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "the trait of being uncommunicative; not volunteering anything more than necessary",
+  "synonyms": [
+   "reserve",
+   "taciturnity"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "charlatan",
+  "rarity": 2.63,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a flamboyant deceiver; one who attracts customers with tricks or jokes",
+  "synonyms": [
+   "mountebank"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): flamboyant",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "antipathy",
+  "rarity": 2.7,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a feeling of intense dislike",
+  "synonyms": [
+   "aversion",
+   "distaste"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "modicum",
+  "rarity": 2.71,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a small or moderate or token amount",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "trepidation",
+  "rarity": 2.72,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a feeling of alarm or dread",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "consternation",
+  "rarity": 2.81,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl"
+  ],
+  "pos": "noun",
+  "definition": "fear resulting from the awareness of danger",
+  "synonyms": [
+   "alarm",
+   "dismay"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "chagrin",
+  "rarity": 2.86,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "strong feelings of embarrassment",
+  "synonyms": [
+   "humiliation",
+   "mortification"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "acumen",
+  "rarity": 2.91,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "shrewdness shown by keen insight",
+  "synonyms": [
+   "insightfulness"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dearth",
+  "rarity": 2.92,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "an acute insufficiency",
+  "synonyms": [
+   "famine",
+   "shortage"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "hubris",
+  "rarity": 2.94,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "overbearing pride or presumption",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "expedient",
+  "rarity": 2.83,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "serving to promote your interest",
+  "synonyms": [
+   "advantageous",
+   "opportunist",
+   "opportunistic",
+   "carpetbag"
+  ],
+  "antonyms": [
+   "inexpedient"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "substantiate",
+  "rarity": 2.83,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "establish or strengthen as with new evidence or facts",
+  "synonyms": [
+   "confirm",
+   "corroborate",
+   "sustain",
+   "support"
+  ],
+  "antonyms": [
+   "negate"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as corroborate"
+  ]
+ },
+ {
+  "word": "irreverent",
+  "rarity": 2.82,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "showing lack of due respect or veneration",
+  "synonyms": [
+   "blasphemous",
+   "profane",
+   "aweless",
+   "awless"
+  ],
+  "antonyms": [
+   "reverent"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "malleable",
+  "rarity": 2.82,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "easily influenced",
+  "synonyms": [
+   "ductile",
+   "tractable",
+   "manipulable"
+  ],
+  "antonyms": [
+   "intractable"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "ascetic",
+  "rarity": 2.81,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "pertaining to or characteristic of an ascetic or the practice of rigorous self-discipline",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "incredulous",
+  "rarity": 2.81,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not disposed or willing to believe; unbelieving",
+  "synonyms": [
+   "disbelieving",
+   "skeptical"
+  ],
+  "antonyms": [
+   "credulous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "didactic",
+  "rarity": 2.74,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "instructive (especially excessively)",
+  "synonyms": [
+   "instructive",
+   "informative"
+  ],
+  "antonyms": [
+   "uninstructive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "nonchalant",
+  "rarity": 2.74,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by blithe unconcern",
+  "synonyms": [
+   "casual",
+   "insouciant",
+   "unconcerned"
+  ],
+  "antonyms": [
+   "concerned"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "squander",
+  "rarity": 2.74,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "spend thoughtlessly; throw away",
+  "synonyms": [
+   "waste",
+   "blow"
+  ],
+  "antonyms": [
+   "conserve"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "gregarious",
+  "rarity": 2.71,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "(of animals) tending to form a group with others of the same species",
+  "synonyms": [
+   "social"
+  ],
+  "antonyms": [
+   "ungregarious"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "allude",
+  "rarity": 2.7,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "make a more or less disguised reference to",
+  "synonyms": [
+   "touch",
+   "advert"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "incongruous",
+  "rarity": 2.69,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "lacking in harmony or compatibility or appropriateness",
+  "synonyms": [
+   "discrepant",
+   "inappropriate",
+   "incompatible"
+  ],
+  "antonyms": [
+   "congruous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "despondent",
+  "rarity": 2.68,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "without or almost without hope",
+  "synonyms": [
+   "heartsick",
+   "hopeless"
+  ],
+  "antonyms": [
+   "hopeful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "judicious",
+  "rarity": 2.68,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by the exercise of good judgment or common sense in practical matters",
+  "synonyms": [
+   "wise",
+   "heady",
+   "prudent"
+  ],
+  "antonyms": [
+   "imprudent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "deplete",
+  "rarity": 2.65,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "use up (resources or materials)",
+  "synonyms": [
+   "consume",
+   "eat",
+   "exhaust"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fallacious",
+  "rarity": 2.64,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "containing or based on a fallacy",
+  "synonyms": [
+   "unsound",
+   "invalid"
+  ],
+  "antonyms": [
+   "valid"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "engender",
+  "rarity": 2.63,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "call forth",
+  "synonyms": [
+   "breed",
+   "spawn"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "prosaic",
+  "rarity": 2.6,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "not fanciful or imaginative",
+  "synonyms": [
+   "matter-of-fact",
+   "unrhetorical"
+  ],
+  "antonyms": [
+   "rhetorical"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ponderous",
+  "rarity": 2.47,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "slow and laborious because of weight",
+  "synonyms": [
+   "heavy",
+   "lumbering",
+   "heavy-footed"
+  ],
+  "antonyms": [
+   "light-footed"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "trite",
+  "rarity": 2.8,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "banal",
+   "commonplace",
+   "hackneyed",
+   "old-hat"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as banal",
+   "same definition as hackneyed"
+  ]
+ },
+ {
+  "word": "extraneous",
+  "rarity": 2.79,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not pertinent to the matter under consideration",
+  "synonyms": [
+   "immaterial",
+   "impertinent",
+   "orthogonal",
+   "irrelevant"
+  ],
+  "antonyms": [
+   "relevant"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "panacea",
+  "rarity": 2.78,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "(Greek mythology) the goddess of healing; daughter of Aesculapius and sister of Hygeia",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "indomitable",
+  "rarity": 2.77,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "impossible to subdue",
+  "synonyms": [
+   "never-say-die",
+   "unsubduable",
+   "unconquerable"
+  ],
+  "antonyms": [
+   "conquerable"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "bulwark",
+  "rarity": 2.76,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "defend with a bulwark",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conciliatory",
+  "rarity": 2.76,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "making or willing to make concessions",
+  "synonyms": [
+   "compromising",
+   "flexible",
+   "yielding"
+  ],
+  "antonyms": [
+   "uncompromising"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "incisive",
+  "rarity": 2.76,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "having or demonstrating ability to recognize or draw fine distinctions",
+  "synonyms": [
+   "acute",
+   "discriminating",
+   "keen",
+   "knifelike"
+  ],
+  "antonyms": [
+   "unperceptive"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ascribe",
+  "rarity": 2.75,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "attribute or credit to",
+  "synonyms": [
+   "impute",
+   "assign",
+   "attribute"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "obstinate",
+  "rarity": 2.73,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "tenaciously unwilling or marked by tenacious unwillingness to yield",
+  "synonyms": [
+   "stubborn",
+   "unregenerate",
+   "bloody-minded",
+   "cantankerous"
+  ],
+  "antonyms": [
+   "docile"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "cogent",
+  "rarity": 2.71,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "powerfully persuasive",
+  "synonyms": [
+   "telling",
+   "weighty",
+   "persuasive"
+  ],
+  "antonyms": [
+   "dissuasive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "debunk",
+  "rarity": 2.68,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "expose while ridiculing; especially of pretentious or false claims and ideas",
+  "synonyms": [
+   "expose"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "espouse",
+  "rarity": 2.68,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "choose and follow; as of theories, ideas, policies, strategies or plans",
+  "synonyms": [
+   "adopt",
+   "follow"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "laudable",
+  "rarity": 2.68,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "worthy of high praise",
+  "synonyms": [
+   "applaudable",
+   "commendable",
+   "praiseworthy",
+   "worthy"
+  ],
+  "antonyms": [
+   "unworthy"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "surmise",
+  "rarity": 2.67,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "infer from incomplete evidence",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "abdicate",
+  "rarity": 2.66,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "give up, such as power, as of monarchs and emperors, or duties and obligations",
+  "synonyms": [
+   "renounce"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "unwitting",
+  "rarity": 2.65,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not done with purpose or intent",
+  "synonyms": [
+   "unintentional",
+   "unplanned",
+   "unintended"
+  ],
+  "antonyms": [
+   "intended"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "eschew",
+  "rarity": 2.57,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "avoid and stay away from deliberately; stay clear of",
+  "synonyms": [
+   "shun"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "ameliorate",
+  "rarity": 2.56,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "to make better",
+  "synonyms": [
+   "better",
+   "improve",
+   "amend",
+   "meliorate"
+  ],
+  "antonyms": [
+   "worsen"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "vestige",
+  "rarity": 2.54,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "an indication that something has been present",
+  "synonyms": [
+   "trace",
+   "tincture",
+   "shadow"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "anachronism",
+  "rarity": 2.53,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "something located at a time when it could not have existed or occurred",
+  "synonyms": [
+   "mistiming",
+   "misdating"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dispassionate",
+  "rarity": 2.53,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "unaffected by strong emotion or prejudice",
+  "synonyms": [
+   "cold-eyed",
+   "impartial"
+  ],
+  "antonyms": [
+   "partial"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "encroach",
+  "rarity": 2.49,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "advance beyond the usual limit",
+  "synonyms": [
+   "infringe",
+   "impinge"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "acquiesce",
+  "rarity": 2.48,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "to agree or express agreement",
+  "synonyms": [
+   "assent",
+   "accede"
+  ],
+  "antonyms": [
+   "dissent"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "pecuniary",
+  "rarity": 2.48,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "relating to or involving money",
+  "synonyms": [
+   "monetary"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "posit",
+  "rarity": 2.76,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "put (something somewhere) firmly",
+  "synonyms": [
+   "situate",
+   "fix",
+   "deposit"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "verbose",
+  "rarity": 2.44,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "using or containing too many words",
+  "synonyms": [
+   "long-winded",
+   "tedious",
+   "windy",
+   "wordy"
+  ],
+  "antonyms": [
+   "concise"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "attenuate",
+  "rarity": 2.35,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "reduced in strength",
+  "synonyms": [
+   "faded",
+   "weakened",
+   "decreased"
+  ],
+  "antonyms": [
+   "increased"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "aloof",
+  "rarity": 2.99,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "remote in manner",
+  "synonyms": [
+   "distant",
+   "upstage",
+   "reserved"
+  ],
+  "antonyms": [
+   "unreserved"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "apprehensive",
+  "rarity": 3.03,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "quick to understand",
+  "synonyms": [
+   "discerning",
+   "perceptive"
+  ],
+  "antonyms": [
+   "unperceptive"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "archaic",
+  "rarity": 3.36,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "so extremely old as seeming to belong to an earlier period",
+  "synonyms": [
+   "antediluvian",
+   "antiquated",
+   "old"
+  ],
+  "antonyms": [
+   "new"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "arduous",
+  "rarity": 3.18,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by effort to the point of exhaustion; especially physical effort",
+  "synonyms": [
+   "backbreaking",
+   "grueling",
+   "gruelling",
+   "hard"
+  ],
+  "antonyms": [
+   "effortless"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "astute",
+  "rarity": 3.1,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "marked by practical hardheaded intelligence",
+  "synonyms": [
+   "sharp",
+   "shrewd",
+   "smart"
+  ],
+  "antonyms": [
+   "stupid"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "same definition as shrewd"
+  ]
+ },
+ {
+  "word": "audacious",
+  "rarity": 2.95,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "invulnerable to fear or intimidation",
+  "synonyms": [
+   "brave",
+   "dauntless",
+   "fearless",
+   "hardy"
+  ],
+  "antonyms": [
+   "timid"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as intrepid"
+  ]
+ },
+ {
+  "word": "austere",
+  "rarity": 3.0,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "severely simple",
+  "synonyms": [
+   "severe",
+   "stark",
+   "stern",
+   "plain"
+  ],
+  "antonyms": [
+   "fancy"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "banal",
+  "rarity": 2.88,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "commonplace",
+   "hackneyed",
+   "old-hat",
+   "shopworn"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as trite"
+  ]
+ },
+ {
+  "word": "censure",
+  "rarity": 2.94,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "harsh criticism or disapproval",
+  "synonyms": [
+   "animadversion"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "petulant",
+  "rarity": 2.73,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "easily irritated or annoyed",
+  "synonyms": [
+   "cranky",
+   "fractious",
+   "irritable",
+   "nettlesome"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as peevish"
+  ]
+ },
+ {
+  "word": "coalesce",
+  "rarity": 2.63,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "mix together different elements",
+  "synonyms": [
+   "blend",
+   "flux",
+   "mix",
+   "conflate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conjecture",
+  "rarity": 3.35,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "to believe especially on uncertain or tentative grounds",
+  "synonyms": [
+   "speculate",
+   "theorize",
+   "theorise",
+   "hypothesize"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as speculate"
+  ]
+ },
+ {
+  "word": "contrite",
+  "rarity": 2.48,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "feeling or expressing pain or sorrow for sins or offenses",
+  "synonyms": [
+   "remorseful",
+   "rueful",
+   "ruthful",
+   "penitent"
+  ],
+  "antonyms": [
+   "impenitent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "convoluted",
+  "rarity": 3.05,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "rolled longitudinally upon itself",
+  "synonyms": [
+   "coiled"
+  ],
+  "antonyms": [
+   "uncoiled"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "cursory",
+  "rarity": 2.92,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "hasty and without attention to detail; not thorough",
+  "synonyms": [
+   "casual",
+   "passing",
+   "perfunctory",
+   "superficial"
+  ],
+  "antonyms": [
+   "careful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as perfunctory"
+  ]
+ },
+ {
+  "word": "decorum",
+  "rarity": 2.87,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "propriety in manners and conduct",
+  "synonyms": [],
+  "antonyms": [
+   "indecorum"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): propriety",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "demagogue",
+  "rarity": 2.48,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "a political leader who seeks support by appealing to popular passions and prejudices",
+  "synonyms": [
+   "rabble-rouser"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "derogatory",
+  "rarity": 3.24,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "adjective",
+  "definition": "expressive of low opinion",
+  "synonyms": [
+   "disparaging",
+   "uncomplimentary"
+  ],
+  "antonyms": [
+   "complimentary"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "duplicity",
+  "rarity": 2.51,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "a fraudulent or duplicitous representation",
+  "synonyms": [
+   "fraudulence"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "eminent",
+  "rarity": 3.56,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "standing above others in quality or position",
+  "synonyms": [
+   "high",
+   "superior"
+  ],
+  "antonyms": [
+   "inferior"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "enmity",
+  "rarity": 3.01,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a state of deep-seated ill-will",
+  "synonyms": [
+   "hostility",
+   "antagonism"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "exonerate",
+  "rarity": 2.61,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "pronounce not guilty of criminal charges",
+  "synonyms": [
+   "acquit",
+   "assoil",
+   "clear",
+   "discharge"
+  ],
+  "antonyms": [
+   "convict"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "same definition as exculpate"
+  ]
+ },
+ {
+  "word": "garrulous",
+  "rarity": 2.11,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "full of trivial conversation",
+  "synonyms": [
+   "chatty",
+   "gabby",
+   "loquacious",
+   "talkative"
+  ],
+  "antonyms": [
+   "taciturn"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "same definition as loquacious"
+  ]
+ },
+ {
+  "word": "hackneyed",
+  "rarity": 2.4,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "banal",
+   "commonplace",
+   "old-hat",
+   "shopworn"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as trite"
+  ]
+ },
+ {
+  "word": "hegemony",
+  "rarity": 3.13,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "the dominance or leadership of one social group or nation over others",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "iconoclast",
+  "rarity": 2.15,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a destroyer of images used in religious worship",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "idiosyncratic",
+  "rarity": 2.94,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "adjective",
+  "definition": "peculiar to the individual",
+  "synonyms": [
+   "individual",
+   "single"
+  ],
+  "antonyms": [
+   "common"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "impetuous",
+  "rarity": 2.6,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by undue haste and lack of thought or deliberation",
+  "synonyms": [
+   "hotheaded",
+   "impulsive",
+   "madcap",
+   "tearaway"
+  ],
+  "antonyms": [
+   "cautious"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "implacable",
+  "rarity": 2.61,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "incapable of being placated",
+  "synonyms": [
+   "grim",
+   "inexorable",
+   "unmitigable"
+  ],
+  "antonyms": [
+   "placable"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "indignant",
+  "rarity": 2.86,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "angered at something unjust or wrong",
+  "synonyms": [
+   "incensed",
+   "outraged",
+   "umbrageous",
+   "angry"
+  ],
+  "antonyms": [
+   "unangry"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "insular",
+  "rarity": 3.03,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "relating to or characteristic of or situated on an island",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "lethargic",
+  "rarity": 2.78,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "deficient in alertness or activity",
+  "synonyms": [
+   "unenergetic",
+   "dazed",
+   "foggy",
+   "dreamy"
+  ],
+  "antonyms": [
+   "energetic"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "mollify",
+  "rarity": 2.04,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "cause to be more favorably inclined; gain the good will of",
+  "synonyms": [
+   "pacify",
+   "lenify",
+   "conciliate",
+   "assuage"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as placate"
+  ]
+ },
+ {
+  "word": "morose",
+  "rarity": 2.44,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing a brooding ill humor",
+  "synonyms": [
+   "dark",
+   "dour",
+   "glowering",
+   "glum"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "myopic",
+  "rarity": 2.64,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "unable to see distant objects clearly",
+  "synonyms": [
+   "nearsighted",
+   "shortsighted"
+  ],
+  "antonyms": [
+   "farsighted"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "opulent",
+  "rarity": 2.91,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "ostentatiously rich and superior in quality",
+  "synonyms": [
+   "deluxe",
+   "gilded",
+   "grand",
+   "luxurious"
+  ],
+  "antonyms": [
+   "poor"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "partisan",
+  "rarity": 3.81,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "devoted to a cause or party",
+  "synonyms": [
+   "party-spirited",
+   "tendentious",
+   "tendencious"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "pernicious",
+  "rarity": 2.87,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "exceedingly harmful",
+  "synonyms": [
+   "baneful",
+   "deadly",
+   "pestilent",
+   "noxious"
+  ],
+  "antonyms": [
+   "innocuous"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "precocious",
+  "rarity": 2.86,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by or characteristic of exceptionally early development or maturity (especially in mental aptitude)",
+  "synonyms": [
+   "advanced"
+  ],
+  "antonyms": [
+   "retarded"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prodigal",
+  "rarity": 2.92,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "recklessly wasteful",
+  "synonyms": [
+   "extravagant",
+   "profligate",
+   "spendthrift",
+   "wasteful"
+  ],
+  "antonyms": [
+   "thrifty"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "propriety",
+  "rarity": 2.79,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "correct or appropriate behavior",
+  "synonyms": [
+   "properness",
+   "correctitude"
+  ],
+  "antonyms": [
+   "impropriety"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "provincial",
+  "rarity": 4.08,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "of or associated with a province",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "querulous",
+  "rarity": 1.61,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "habitually complaining",
+  "synonyms": [
+   "fretful",
+   "whiney",
+   "whiny",
+   "complaining"
+  ],
+  "antonyms": [
+   "uncomplaining"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "reprehensible",
+  "rarity": 2.97,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "bringing or deserving severe rebuke or censure",
+  "synonyms": [
+   "condemnable",
+   "criminal",
+   "deplorable",
+   "vicious"
+  ],
+  "antonyms": [
+   "right"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): censure, rebuke",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "rebuke",
+  "rarity": 3.1,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rag",
+   "trounce",
+   "lecture",
+   "reprimand"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as berate",
+   "same definition as chide"
+  ]
+ },
+ {
+  "word": "stoic",
+  "rarity": 3.15,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a member of the ancient Greek school of philosophy founded by Zeno",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 2,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "redundant",
+  "rarity": 3.59,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "more than is needed, desired, or required",
+  "synonyms": [
+   "excess",
+   "extra",
+   "spare",
+   "supererogatory"
+  ],
+  "antonyms": [
+   "necessary"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "tacit",
+  "rarity": 2.94,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "implied by or inferred from actions or statements",
+  "synonyms": [
+   "silent",
+   "understood",
+   "implicit",
+   "inexplicit"
+  ],
+  "antonyms": [
+   "explicit"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "tangential",
+  "rarity": 2.73,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "of superficial relevance if any",
+  "synonyms": [
+   "digressive",
+   "irrelevant"
+  ],
+  "antonyms": [
+   "relevant"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": []
+ },
+ {
+  "word": "tirade",
+  "rarity": 2.87,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a speech of violent denunciation",
+  "synonyms": [
+   "philippic",
+   "broadside"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "unprecedented",
+  "rarity": 3.82,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "having no precedent; novel",
+  "synonyms": [
+   "new",
+   "unexampled"
+  ],
+  "antonyms": [
+   "precedented"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vehement",
+  "rarity": 2.62,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by extreme intensity of emotions or convictions; inclined to react violently; fervid",
+  "synonyms": [
+   "fierce",
+   "tearing",
+   "violent",
+   "trigger-happy"
+  ],
+  "antonyms": [
+   "mild"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vilify",
+  "rarity": 2.44,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "spread negative information about",
+  "synonyms": [
+   "revile",
+   "vituperate",
+   "rail"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "whimsical",
+  "rarity": 3.1,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "determined by chance or impulse or whim rather than by necessity or reason",
+  "synonyms": [
+   "capricious",
+   "impulsive",
+   "arbitrary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as capricious"
+  ]
+ },
+ {
+  "word": "zenith",
+  "rarity": 3.15,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected",
+  "synonyms": [],
+  "antonyms": [
+   "nadir"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 23 words (want 4-20)",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "pusillanimous",
+  "rarity": 1.78,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "lacking in courage and manly strength and resolution; contemptibly fearful",
+  "synonyms": [
+   "poor-spirited",
+   "unmanly",
+   "cowardly",
+   "fearful"
+  ],
+  "antonyms": [
+   "brave"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "perfunctory",
+  "rarity": 2.45,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "hasty and without attention to detail; not thorough",
+  "synonyms": [
+   "casual",
+   "cursory",
+   "passing",
+   "superficial"
+  ],
+  "antonyms": [
+   "careful"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as cursory"
+  ]
+ },
+ {
+  "word": "recalcitrant",
+  "rarity": 2.55,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "stubbornly resistant to authority or control",
+  "synonyms": [
+   "fractious",
+   "refractory",
+   "disobedient"
+  ],
+  "antonyms": [
+   "obedient"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "disputatious",
+  "rarity": 1.4,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "adjective",
+  "definition": "inclined or showing an inclination to dispute or disagree, even to engage in law suits",
+  "synonyms": [
+   "contentious",
+   "combative",
+   "litigious"
+  ],
+  "antonyms": [
+   "unargumentative"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "same definition as contentious"
+  ]
+ },
+ {
+  "word": "penurious",
+  "rarity": 1.43,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not having enough money to pay for necessities",
+  "synonyms": [
+   "impecunious",
+   "penniless",
+   "pinched"
+  ],
+  "antonyms": [
+   "rich"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "punctilious",
+  "rarity": 1.76,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by precise accordance with details",
+  "synonyms": [
+   "meticulous",
+   "precise"
+  ],
+  "antonyms": [
+   "imprecise"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "same definition as meticulous"
+  ]
+ },
+ {
+  "word": "dilatory",
+  "rarity": 1.83,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "wasting time",
+  "synonyms": [
+   "laggard",
+   "poky",
+   "pokey",
+   "slow"
+  ],
+  "antonyms": [
+   "fast"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "peevish",
+  "rarity": 1.91,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "easily irritated or annoyed",
+  "synonyms": [
+   "cranky",
+   "fractious",
+   "irritable",
+   "nettlesome"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as petulant"
+  ]
+ },
+ {
+  "word": "ingenuous",
+  "rarity": 1.92,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by an inability to mask your feelings; not devious",
+  "synonyms": [
+   "artless",
+   "candid",
+   "open",
+   "undistorted"
+  ],
+  "antonyms": [
+   "disingenuous"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "supercilious",
+  "rarity": 1.94,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "having or showing arrogant superiority to and disdain of those one views as unworthy",
+  "synonyms": [
+   "disdainful",
+   "haughty",
+   "imperious",
+   "lordly"
+  ],
+  "antonyms": [
+   "humble"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obdurate",
+  "rarity": 2.01,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "stubbornly persistent in wrongdoing",
+  "synonyms": [
+   "cussed",
+   "obstinate",
+   "unrepentant",
+   "unregenerate"
+  ],
+  "antonyms": [
+   "regenerate"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "truculent",
+  "rarity": 2.01,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "defiantly aggressive",
+  "synonyms": [
+   "aggressive"
+  ],
+  "antonyms": [
+   "unaggressive"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "officious",
+  "rarity": 2.08,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "intrusive in a meddling or offensive manner",
+  "synonyms": [
+   "interfering",
+   "meddlesome",
+   "meddling",
+   "busy"
+  ],
+  "antonyms": [
+   "unintrusive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "solicitous",
+  "rarity": 2.09,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "full of anxiety and concern",
+  "synonyms": [
+   "concerned"
+  ],
+  "antonyms": [
+   "unconcerned"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "diffident",
+  "rarity": 2.1,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing modest reserve",
+  "synonyms": [
+   "reserved"
+  ],
+  "antonyms": [
+   "unreserved"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "abstruse",
+  "rarity": 2.13,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge",
+  "synonyms": [
+   "deep",
+   "recondite",
+   "esoteric"
+  ],
+  "antonyms": [
+   "exoteric"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "assiduous",
+  "rarity": 2.15,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by care and persistent effort",
+  "synonyms": [
+   "sedulous",
+   "diligent"
+  ],
+  "antonyms": [
+   "negligent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "ebullient",
+  "rarity": 2.17,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "joyously unrestrained",
+  "synonyms": [
+   "exuberant",
+   "high-spirited",
+   "spirited"
+  ],
+  "antonyms": [
+   "spiritless"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "churlish",
+  "rarity": 2.19,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "rude and boorish",
+  "synonyms": [
+   "ungracious"
+  ],
+  "antonyms": [
+   "gracious"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "lackadaisical",
+  "rarity": 2.22,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "lacking spirit or liveliness",
+  "synonyms": [
+   "dreamy",
+   "languid",
+   "languorous",
+   "lethargic"
+  ],
+  "antonyms": [
+   "energetic"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "quixotic",
+  "rarity": 2.33,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "not sensible about practical matters; idealistic and unrealistic",
+  "synonyms": [
+   "romantic",
+   "wild-eyed",
+   "impractical"
+  ],
+  "antonyms": [
+   "practical"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ignominious",
+  "rarity": 2.34,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "(used of conduct or character) deserving or bringing disgrace or shame",
+  "synonyms": [
+   "black",
+   "disgraceful",
+   "inglorious",
+   "opprobrious"
+  ],
+  "antonyms": [
+   "honorable"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "venal",
+  "rarity": 2.34,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "capable of being corrupted",
+  "synonyms": [
+   "corruptible",
+   "bribable",
+   "dishonest",
+   "purchasable"
+  ],
+  "antonyms": [
+   "incorrupt"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "maudlin",
+  "rarity": 2.39,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "effusively or insincerely emotional",
+  "synonyms": [
+   "bathetic",
+   "drippy",
+   "hokey",
+   "mawkish"
+  ],
+  "antonyms": [
+   "unemotional"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obfuscate",
+  "rarity": 2.28,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "make obscure or unclear",
+  "synonyms": [],
+  "antonyms": [
+   "clarify"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): obscure",
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "palliate",
+  "rarity": 1.33,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "lessen or to try to lessen the seriousness or extent of",
+  "synonyms": [
+   "extenuate",
+   "mitigate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as mitigate"
+  ]
+ },
+ {
+  "word": "efface",
+  "rarity": 1.55,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "remove completely from recognition or memory",
+  "synonyms": [
+   "obliterate"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "burgeon",
+  "rarity": 1.65,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "grow and flourish",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "castigate",
+  "rarity": 1.92,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "censure severely",
+  "synonyms": [
+   "chastise",
+   "objurgate",
+   "chasten",
+   "correct"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "deprecate",
+  "rarity": 1.88,
+  "importance": 4,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "express strong disapproval of; deplore",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "debilitate",
+  "rarity": 1.7,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "make weak",
+  "synonyms": [
+   "enfeeble",
+   "drain"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "inundate",
+  "rarity": 2.07,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "fill quickly beyond capacity; as with a liquid",
+  "synonyms": [
+   "deluge",
+   "flood",
+   "swamp"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cajole",
+  "rarity": 2.19,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "influence or urge by gentle urging, caressing, or flattering",
+  "synonyms": [
+   "wheedle",
+   "palaver",
+   "blarney",
+   "coax"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "exhort",
+  "rarity": 2.23,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "spur on or encourage especially by cheers and shouts",
+  "synonyms": [
+   "cheer",
+   "inspire",
+   "urge",
+   "barrack"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extol",
+  "rarity": 2.3,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "praise, glorify, or honor",
+  "synonyms": [
+   "laud",
+   "exalt",
+   "glorify",
+   "proclaim"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "deride",
+  "rarity": 2.4,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "treat or speak of with contempt",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "recant",
+  "rarity": 2.42,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "formally reject or disavow a formerly held belief, usually under pressure",
+  "synonyms": [
+   "abjure",
+   "forswear",
+   "retract",
+   "resile"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as abjure"
+  ]
+ },
+ {
+  "word": "berate",
+  "rarity": 2.44,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rebuke",
+   "rag",
+   "trounce",
+   "lecture"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as rebuke"
+  ]
+ },
+ {
+  "word": "chide",
+  "rarity": 2.18,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "verb",
+  "definition": "censure severely or angrily",
+  "synonyms": [
+   "rebuke",
+   "rag",
+   "trounce",
+   "lecture"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as rebuke"
+  ]
+ },
+ {
+  "word": "embroil",
+  "rarity": 1.72,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "force into some kind of situation, condition, or course of action",
+  "synonyms": [
+   "tangle",
+   "sweep",
+   "drag"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "sophistry",
+  "rarity": 2.15,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "a deliberately invalid argument displaying ingenuity in reasoning in the hope of deceiving someone",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "temerity",
+  "rarity": 2.42,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "fearless daring",
+  "synonyms": [
+   "audacity",
+   "audaciousness"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "surfeit",
+  "rarity": 2.22,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "the state of being more than full",
+  "synonyms": [
+   "excess",
+   "overabundance"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "alacrity",
+  "rarity": 2.36,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "liveliness and eagerness",
+  "synonyms": [
+   "briskness",
+   "smartness"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "torpor",
+  "rarity": 2.37,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a state of motor and mental inactivity with a partial suspension of sensibility",
+  "synonyms": [
+   "torpidity"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "equanimity",
+  "rarity": 2.4,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "steadiness of mind under stress",
+  "synonyms": [
+   "composure",
+   "calm",
+   "calmness"
+  ],
+  "antonyms": [
+   "discomposure"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "acrimony",
+  "rarity": 2.34,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a rough and bitter manner",
+  "synonyms": [
+   "bitterness",
+   "acerbity",
+   "jaundice",
+   "tartness"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "credulity",
+  "rarity": 2.33,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "tendency to believe readily",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "neophyte",
+  "rarity": 2.32,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a plant that is found in an area where it had not been recorded previously",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "sycophant",
+  "rarity": 2.2,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a person who tries to please someone in order to gain a personal advantage",
+  "synonyms": [
+   "toady",
+   "crawler",
+   "lackey",
+   "ass-kisser"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "pedant",
+  "rarity": 2.13,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a person who pays more attention to formal rules and book learning than they merit",
+  "synonyms": [
+   "bookworm",
+   "scholastic"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "impudence",
+  "rarity": 2.32,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "an impudent statement",
+  "synonyms": [
+   "cheek",
+   "impertinence"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "digression",
+  "rarity": 2.25,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a message that departs from the main subject",
+  "synonyms": [
+   "aside",
+   "excursus",
+   "divagation",
+   "parenthesis"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "encumbrance",
+  "rarity": 2.18,
+  "importance": 1,
+  "sources": [
+   "testwords-sat"
+  ],
+  "pos": "noun",
+  "definition": "an onerous or difficult concern",
+  "synonyms": [
+   "burden",
+   "load",
+   "incumbrance",
+   "onus"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "redolent",
+  "rarity": 2.29,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "serving to bring to mind",
+  "synonyms": [
+   "evocative",
+   "remindful",
+   "reminiscent",
+   "resonant"
+  ],
+  "antonyms": [
+   "unmindful"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "indolent",
+  "rarity": 2.26,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "disinclined to work or exertion",
+  "synonyms": [
+   "faineant",
+   "lazy",
+   "otiose",
+   "slothful"
+  ],
+  "antonyms": [
+   "busy"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "platitude",
+  "rarity": 2.17,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a trite or obvious remark",
+  "synonyms": [
+   "cliche",
+   "banality",
+   "commonplace",
+   "bromide"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): trite",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "peremptory",
+  "rarity": 2.08,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "offensively self-assured or given to exercising usually unwarranted power",
+  "synonyms": [
+   "autocratic",
+   "bossy",
+   "dominating",
+   "high-and-mighty"
+  ],
+  "antonyms": [
+   "submissive"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "cacophonous",
+  "rarity": 1.94,
+  "importance": 3,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "having an unpleasant sound",
+  "synonyms": [
+   "cackly",
+   "squawky",
+   "croaky"
+  ],
+  "antonyms": [
+   "euphonious"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "ostracize",
+  "rarity": 1.79,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "expel from a community or group",
+  "synonyms": [
+   "banish",
+   "ban",
+   "shun"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "vicissitude",
+  "rarity": 1.34,
+  "importance": 3,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a variation in circumstances or fortune at different times in your life or in the development of something",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "admonish",
+  "rarity": 2.29,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "advise or counsel in terms of someone's behavior",
+  "synonyms": [
+   "warn",
+   "discourage",
+   "monish"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "histrionic",
+  "rarity": 2.29,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "testwords-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "characteristic of acting or a stage performance; often affected",
+  "synonyms": [
+   "melodramatic",
+   "theatrical"
+  ],
+  "antonyms": [
+   "untheatrical"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "irascible",
+  "rarity": 2.29,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "quickly aroused to anger",
+  "synonyms": [
+   "choleric",
+   "hotheaded",
+   "hot-tempered",
+   "quick-tempered"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "promulgate",
+  "rarity": 2.29,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "state or announce",
+  "synonyms": [
+   "proclaim",
+   "exclaim"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dilettante",
+  "rarity": 2.28,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing frivolous or superficial interest; amateurish",
+  "synonyms": [
+   "sciolistic",
+   "superficial"
+  ],
+  "antonyms": [
+   "profound"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "chicanery",
+  "rarity": 2.24,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "the use of tricks to deceive someone (usually to extract money from them)",
+  "synonyms": [
+   "trickery",
+   "guile",
+   "wile"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fatuous",
+  "rarity": 2.23,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "extremely silly or stupid",
+  "synonyms": [
+   "asinine",
+   "inane",
+   "stupid"
+  ],
+  "antonyms": [
+   "smart"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ingratiate",
+  "rarity": 2.24,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "gain favor with somebody by deliberate efforts",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "jocular",
+  "rarity": 2.21,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "characterized by jokes and good humor",
+  "synonyms": [
+   "jesting",
+   "jocose",
+   "joking",
+   "humorous"
+  ],
+  "antonyms": [
+   "humorless"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "tractable",
+  "rarity": 2.21,
+  "importance": 2,
+  "sources": [
+   "testwords-sat",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "easily managed (controlled or taught or molded)",
+  "synonyms": [
+   "manipulable",
+   "ductile",
+   "malleable",
+   "docile"
+  ],
+  "antonyms": [
+   "intractable"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "compunction",
+  "rarity": 2.19,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a feeling of deep regret (usually for some misdeed)",
+  "synonyms": [
+   "remorse",
+   "self-reproach"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "presage",
+  "rarity": 2.19,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "indicate, as with a sign or an omen",
+  "synonyms": [
+   "bode",
+   "portend",
+   "auspicate",
+   "prognosticate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "ruminate",
+  "rarity": 2.17,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "verb",
+  "definition": "chew the cuds",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "impugn",
+  "rarity": 2.11,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "attack as false or wrong",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "obviate",
+  "rarity": 2.11,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "do away with",
+  "synonyms": [
+   "eliminate"
+  ],
+  "antonyms": [
+   "necessitate"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "soporific",
+  "rarity": 2.1,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "sleep inducing",
+  "synonyms": [
+   "somniferous",
+   "somnific",
+   "hypnogogic"
+  ],
+  "antonyms": [
+   "stimulative"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "abrogate",
+  "rarity": 2.08,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "revoke formally",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extemporaneous",
+  "rarity": 2.01,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "with little or no preparation or forethought",
+  "synonyms": [
+   "ad-lib",
+   "impromptu"
+  ],
+  "antonyms": [
+   "prepared"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "sagacious",
+  "rarity": 1.8,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "acutely insightful and wise",
+  "synonyms": [
+   "perspicacious",
+   "sapient",
+   "wise"
+  ],
+  "antonyms": [
+   "foolish"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "abjure",
+  "rarity": 1.82,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "formally reject or disavow a formerly held belief, usually under pressure",
+  "synonyms": [
+   "recant",
+   "forswear",
+   "retract",
+   "resile"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as recant"
+  ]
+ },
+ {
+  "word": "anathema",
+  "rarity": 2.79,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "noun",
+  "definition": "a detested person",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "apocryphal",
+  "rarity": 2.66,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "being of questionable authenticity",
+  "synonyms": [
+   "questionable"
+  ],
+  "antonyms": [
+   "unquestionable"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "approbation",
+  "rarity": 2.3,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "official approval",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "definition is 2 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cabal",
+  "rarity": 3.04,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "engage in plotting or enter into a conspiracy, swear together",
+  "synonyms": [
+   "conspire",
+   "complot",
+   "conjure",
+   "machinate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "calumny",
+  "rarity": 1.97,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "a false accusation of an offense or a malicious misrepresentation of someone's words or actions",
+  "synonyms": [
+   "defamation",
+   "obloquy",
+   "traducement"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "capitulate",
+  "rarity": 2.5,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "surrender under agreed conditions",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cavalier",
+  "rarity": 3.17,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "given to haughty disregard of others",
+  "synonyms": [
+   "high-handed",
+   "domineering"
+  ],
+  "antonyms": [
+   "submissive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "craven",
+  "rarity": 3.19,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "lacking even the rudiments of courage; abjectly fearful",
+  "synonyms": [
+   "recreant",
+   "cowardly",
+   "fearful"
+  ],
+  "antonyms": [
+   "brave"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "decry",
+  "rarity": 2.6,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "express strong disapproval of",
+  "synonyms": [
+   "condemn",
+   "reprobate",
+   "objurgate",
+   "excoriate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "demur",
+  "rarity": 1.78,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "take exception to",
+  "synonyms": [
+   "except"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms",
+   "same definition as gainsay"
+  ]
+ },
+ {
+  "word": "desultory",
+  "rarity": 2.1,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "marked by lack of definite plan or regularity or purpose; jumping from one thing to another",
+  "synonyms": [
+   "purposeless"
+  ],
+  "antonyms": [
+   "purposeful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "diatribe",
+  "rarity": 2.58,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "thunderous verbal attack",
+  "synonyms": [
+   "fulmination"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tendentious",
+  "rarity": 1.98,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "having or marked by a strong tendency especially a controversial one",
+  "synonyms": [
+   "partisan",
+   "partizan"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "egregious",
+  "rarity": 3.1,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "conspicuously and outrageously bad or reprehensible",
+  "synonyms": [
+   "crying",
+   "flagrant",
+   "glaring",
+   "gross"
+  ],
+  "antonyms": [
+   "inconspicuous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): reprehensible",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "enervate",
+  "rarity": 1.26,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "verb",
+  "definition": "weaken mentally or morally",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "evanescent",
+  "rarity": 2.15,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "tending to vanish like vapor",
+  "synonyms": [
+   "impermanent",
+   "temporary"
+  ],
+  "antonyms": [
+   "permanent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "exculpate",
+  "rarity": 1.65,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "pronounce not guilty of criminal charges",
+  "synonyms": [
+   "acquit",
+   "assoil",
+   "clear",
+   "discharge"
+  ],
+  "antonyms": [
+   "convict"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "same definition as exonerate"
+  ]
+ },
+ {
+  "word": "fecund",
+  "rarity": 1.97,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "capable of producing offspring or vegetation",
+  "synonyms": [
+   "fertile"
+  ],
+  "antonyms": [
+   "sterile"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "gainsay",
+  "rarity": 1.54,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "take exception to",
+  "synonyms": [
+   "challenge",
+   "dispute"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms",
+   "same definition as demur"
+  ]
+ },
+ {
+  "word": "grandiloquent",
+  "rarity": 1.67,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "lofty in style",
+  "synonyms": [
+   "magniloquent",
+   "tall",
+   "rhetorical"
+  ],
+  "antonyms": [
+   "unrhetorical"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "harangue",
+  "rarity": 2.07,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "deliver a harangue to; address forcefully",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "inchoate",
+  "rarity": 2.06,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "only partly in existence; imperfectly formed",
+  "synonyms": [
+   "incipient",
+   "early"
+  ],
+  "antonyms": [
+   "late"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "inveterate",
+  "rarity": 2.34,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "habitual",
+  "synonyms": [
+   "chronic",
+   "usual"
+  ],
+  "antonyms": [
+   "unusual"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 1 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "invective",
+  "rarity": 2.41,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "abusive or venomous language used to express blame or censure or bitter deep-seated ill will",
+  "synonyms": [
+   "vituperation",
+   "vitriol"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "loquacious",
+  "rarity": 2.11,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "full of trivial conversation",
+  "synonyms": [
+   "chatty",
+   "gabby",
+   "garrulous",
+   "talkative"
+  ],
+  "antonyms": [
+   "taciturn"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "same definition as garrulous"
+  ]
+ },
+ {
+  "word": "lugubrious",
+  "rarity": 2.02,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "excessively mournful",
+  "synonyms": [
+   "sorrowful"
+  ],
+  "antonyms": [
+   "joyful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "mendacious",
+  "rarity": 2.06,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "given to lying",
+  "synonyms": [
+   "untruthful"
+  ],
+  "antonyms": [
+   "truthful"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "misanthrope",
+  "rarity": 2.2,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "someone who dislikes people in general",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "munificent",
+  "rarity": 1.76,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "very generous",
+  "synonyms": [
+   "lavish",
+   "overgenerous",
+   "too-generous",
+   "unsparing"
+  ],
+  "antonyms": [
+   "stingy"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "same definition as lavish"
+  ]
+ },
+ {
+  "word": "nascent",
+  "rarity": 3.08,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "being born or beginning",
+  "synonyms": [
+   "emergent",
+   "emerging",
+   "dissilient",
+   "parturient"
+  ],
+  "antonyms": [
+   "dying"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "opprobrium",
+  "rarity": 2.11,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "state of disgrace resulting from public abuse",
+  "synonyms": [
+   "obloquy"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "parsimonious",
+  "rarity": 2.18,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "excessively unwilling to spend",
+  "synonyms": [
+   "penurious",
+   "stingy",
+   "ungenerous"
+  ],
+  "antonyms": [
+   "generous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "perfidious",
+  "rarity": 2.09,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "tending to betray; especially having a treacherous character as attributed to the Carthaginians by the Romans",
+  "synonyms": [
+   "punic",
+   "treacherous",
+   "unfaithful"
+  ],
+  "antonyms": [
+   "faithful"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "phlegmatic",
+  "rarity": 2.07,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "showing little emotion",
+  "synonyms": [
+   "unemotional"
+  ],
+  "antonyms": [
+   "emotional"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "polemic",
+  "rarity": 2.64,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "adjective",
+  "definition": "of or involving dispute or controversy",
+  "synonyms": [
+   "controversial"
+  ],
+  "antonyms": [
+   "uncontroversial"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prevaricate",
+  "rarity": 1.58,
+  "importance": 2,
+  "sources": [
+   "testwords-toefl",
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "be deliberately ambiguous or unclear in order to mislead or withhold information",
+  "synonyms": [
+   "equivocate",
+   "tergiversate",
+   "palter"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): ambiguous",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "probity",
+  "rarity": 2.39,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "noun",
+  "definition": "complete and confirmed integrity; having strong moral principles",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): integrity",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "proclivity",
+  "rarity": 2.39,
+  "importance": 1,
+  "sources": [
+   "(added by hand)"
+  ],
+  "pos": "noun",
+  "definition": "a natural inclination",
+  "synonyms": [
+   "propensity",
+   "leaning"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "propitious",
+  "rarity": 2.24,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "presenting favorable circumstances; likely to result in or show signs of success",
+  "synonyms": [
+   "golden",
+   "favorable",
+   "gracious"
+  ],
+  "antonyms": [
+   "unpropitious"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "puerile",
+  "rarity": 2.37,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "of or characteristic of a child",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rapacious",
+  "rarity": 2.39,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "living by preying on other animals especially by catching living prey",
+  "synonyms": [
+   "predatory",
+   "raptorial",
+   "ravening",
+   "vulturine"
+  ],
+  "antonyms": [
+   "unaggressive"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "sardonic",
+  "rarity": 2.58,
+  "importance": 2,
+  "sources": [
+   "kylebing-sat",
+   "kylebing-toefl"
+  ],
+  "pos": "adjective",
+  "definition": "disdainfully or ironically humorous; scornful and mocking",
+  "synonyms": [
+   "snarky",
+   "sarcastic"
+  ],
+  "antonyms": [
+   "unsarcastic"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "specious",
+  "rarity": 2.45,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "adjective",
+  "definition": "plausible but false",
+  "synonyms": [
+   "spurious",
+   "false"
+  ],
+  "antonyms": [
+   "true"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): plausible",
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "vacillate",
+  "rarity": 1.77,
+  "importance": 1,
+  "sources": [
+   "kylebing-sat"
+  ],
+  "pos": "verb",
+  "definition": "be undecided about something; waver between conflicting positions or courses of action",
+  "synonyms": [
+   "hover",
+   "vibrate",
+   "oscillate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ }
+]

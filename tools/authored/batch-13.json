@@ -1,0 +1,650 @@
+[
+ {
+  "word": "advocate",
+  "pos": "verb",
+  "definition": "to publicly argue in favor of a cause or policy",
+  "definitionEdited": true,
+  "synonyms": [
+   "champion",
+   "promote",
+   "urge"
+  ],
+  "antonyms": [
+   "oppose",
+   "denounce"
+  ],
+  "sentences": [
+   "The student council voted to *advocate* for later start times, presenting sleep studies at every school board meeting.",
+   "Doctors who *advocate* daily exercise often walk to work themselves to set an example.",
+   "Several senators chose to *advocate* openly for the bill, giving speeches and rallying voters in their home states."
+  ],
+  "hook": "ADVOCATE → 'add a voice': you add your voice to a cause.",
+  "check": {
+   "right": "The librarian will *advocate* for longer opening hours by speaking at the town meeting.",
+   "wrong": "The referee decided to *advocate* the game by stopping it for ten minutes."
+  }
+ },
+ {
+  "word": "anomaly",
+  "pos": "noun",
+  "definition": "something that departs from what is normal or expected",
+  "definitionEdited": true,
+  "synonyms": [
+   "irregularity",
+   "oddity",
+   "exception"
+  ],
+  "antonyms": [
+   "norm",
+   "standard"
+  ],
+  "sentences": [
+   "Every reading on the graph climbed steadily except one, a strange *anomaly* that made the scientists recheck their equipment.",
+   "In a town where it rains all winter, a sunny week in January was a real *anomaly*.",
+   "The student who scored perfectly after failing every earlier quiz was an *anomaly* that made the teacher look twice."
+  ],
+  "hook": "ANOMALY → 'a-NOM-a-ly': a 'no mally' (no normal) thing in the row.",
+  "check": {
+   "right": "A snowstorm in the desert in July would be a startling *anomaly*.",
+   "wrong": "The *anomaly* of the school was that it had a great reputation and excellent teachers, just as everyone expected."
+  }
+ },
+ {
+  "word": "arbitrary",
+  "pos": "adjective",
+  "definition": "chosen on a whim, without any reason or system behind it",
+  "definitionEdited": true,
+  "synonyms": [
+   "random",
+   "capricious",
+   "unreasoned"
+  ],
+  "antonyms": [
+   "reasoned",
+   "systematic"
+  ],
+  "sentences": [
+   "The coach's lineup seemed *arbitrary*: he picked players by drawing names from a hat instead of judging their skill.",
+   "Because the rule had no clear purpose, students called the dress code *arbitrary* and demanded a real explanation.",
+   "A judge must follow the law, not make *arbitrary* decisions based on mood or personal whim."
+  ],
+  "hook": "ARBITRARY → 'our-bit-rarely': our bit of reasoning is rarely there.",
+  "check": {
+   "right": "The manager's *arbitrary* choice of who got holidays off, with no schedule or reason, upset the staff.",
+   "wrong": "Her *arbitrary* plan was carefully built from months of data and clear goals."
+  }
+ },
+ {
+  "word": "benign",
+  "pos": "adjective",
+  "definition": "gentle and kindly in nature or manner",
+  "definitionEdited": true,
+  "synonyms": [
+   "gentle",
+   "kindly",
+   "mild"
+  ],
+  "antonyms": [
+   "hostile",
+   "cruel"
+  ],
+  "sentences": [
+   "With a *benign* smile, the old principal welcomed each nervous freshman and quietly offered them tips.",
+   "Despite his scary reputation, the dog had a *benign* temperament and let toddlers climb on his back.",
+   "The king, a *benign* ruler, forgave the rebels and sent them home with food instead of punishment."
+  ],
+  "hook": "BENIGN → Latin \"bene\" = good (as in benefit): a benign presence means only good toward you.",
+  "check": {
+   "right": "The *benign* neighbor shoveled everyone's driveway and asked for nothing in return.",
+   "wrong": "The *benign* villain schemed to ruin the town and laughed at its suffering."
+  },
+  "altSenses": [
+   {
+    "definition": "not harmful to health; not cancerous or likely to spread",
+    "sentence": "After the biopsy, the doctor reassured her that the lump was *benign* and needed no treatment beyond monitoring.",
+    "avoid": [
+     "innocuous"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "coherent",
+  "pos": "adjective",
+  "definition": "logical and clear, with all the parts fitting together sensibly",
+  "definitionEdited": true,
+  "synonyms": [
+   "logical",
+   "clear",
+   "consistent"
+  ],
+  "antonyms": [
+   "muddled",
+   "disjointed"
+  ],
+  "sentences": [
+   "Her essay was *coherent*: each paragraph built on the last, and the conclusion followed naturally from the evidence.",
+   "After the long fever, he could finally speak in *coherent* sentences instead of mumbling random words.",
+   "The jury wanted a *coherent* story, not a pile of details that contradicted one another."
+  ],
+  "hook": "COHERENT → 'co-here-ent': ideas that stick together, like glue (co + haerere, 'to stick').",
+  "check": {
+   "right": "The lawyer gave a *coherent* argument that moved step by step to its conclusion.",
+   "wrong": "The two magnets were so *coherent* that we could not pull them apart, no matter how hard we tugged."
+  }
+ },
+ {
+  "word": "compelling",
+  "pos": "adjective",
+  "definition": "so convincing or interesting that it grabs your attention and belief",
+  "definitionEdited": true,
+  "synonyms": [
+   "convincing",
+   "gripping",
+   "persuasive"
+  ],
+  "antonyms": [
+   "unconvincing",
+   "dull"
+  ],
+  "sentences": [
+   "The lawyer made such a *compelling* case, backed by video and witnesses, that the jury returned a verdict in minutes.",
+   "Readers could not put down the *compelling* novel, staying up past midnight to find out what happened.",
+   "The scientist offered *compelling* evidence from ten independent experiments, and even skeptics began to agree."
+  ],
+  "hook": "COMPELLING → 'compel': it compels you to keep watching.",
+  "check": {
+   "right": "The documentary was *compelling*, holding the whole class in silence until the credits rolled.",
+   "wrong": "The speaker's *compelling* talk was so dull that half the audience fell asleep."
+  }
+ },
+ {
+  "word": "succinct",
+  "pos": "adjective",
+  "definition": "expressed clearly in just a few well-chosen words",
+  "definitionEdited": true,
+  "synonyms": [
+   "concise",
+   "brief",
+   "compact"
+  ],
+  "antonyms": [
+   "wordy",
+   "rambling"
+  ],
+  "sentences": [
+   "Instead of a long report, the engineer sent a *succinct* email: three lines covering the problem, the cause, and the fix.",
+   "Good summaries are *succinct*, packing the main points into a short paragraph without losing anything important.",
+   "The teacher praised her *succinct* answer, which covered every key idea in two sentences."
+  ],
+  "hook": "SUCCINCT → 'suck in': suck in the extra words and keep it tight.",
+  "check": {
+   "right": "His *succinct* speech covered all the main points in under two minutes.",
+   "wrong": "The *succinct* lecture lasted four hours and covered every detail of the subject."
+  }
+ },
+ {
+  "word": "consensus",
+  "pos": "noun",
+  "definition": "general agreement reached by most or all members of a group",
+  "definitionEdited": true,
+  "synonyms": [
+   "agreement",
+   "accord",
+   "unanimity"
+  ],
+  "antonyms": [
+   "disagreement",
+   "discord"
+  ],
+  "sentences": [
+   "After an hour of debate, the club reached a *consensus* to hold the fundraiser in the spring.",
+   "Among climate scientists there is a strong *consensus* that the planet is warming, based on thousands of studies.",
+   "No *consensus* emerged from the meeting: half the group wanted pizza and the other half insisted on tacos."
+  ],
+  "hook": "CONSENSUS → 'con-SENSE-us': we all make the same sense together.",
+  "check": {
+   "right": "The team reached a *consensus* on the project name after everyone agreed on one option.",
+   "wrong": "A *consensus* formed when one loud person overruled everyone else and made the decision alone."
+  }
+ },
+ {
+  "word": "conventional",
+  "pos": "adjective",
+  "definition": "following the usual, accepted ways rather than trying anything new",
+  "definitionEdited": true,
+  "synonyms": [
+   "traditional",
+   "customary",
+   "standard"
+  ],
+  "antonyms": [
+   "unorthodox",
+   "innovative"
+  ],
+  "sentences": [
+   "Her wedding was *conventional*: white dress, church, and a first dance, with no surprises at all.",
+   "The chef rejected *conventional* recipes and invented dishes that no cookbook had ever described.",
+   "Most banks still take the *conventional* route of requiring a paper form, even though apps are available."
+  ],
+  "hook": "CONVENTIONAL → 'convention': what everyone at the convention already does.",
+  "check": {
+   "right": "The *conventional* school day starts in the morning and ends in the afternoon, like most others.",
+   "wrong": "Thousands of fans packed the *conventional* center downtown for the weekend comic book event."
+  },
+  "altSenses": [
+   {
+    "definition": "using ordinary weapons that are not nuclear, chemical, or biological",
+    "sentence": "The treaty limited nuclear arms, but both nations kept large *conventional* forces of tanks, rifles, and artillery.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "pervasive",
+  "pos": "adjective",
+  "definition": "spreading through and present in every part of something",
+  "definitionEdited": true,
+  "synonyms": [
+   "widespread",
+   "prevalent",
+   "ubiquitous"
+  ],
+  "antonyms": [
+   "rare",
+   "isolated"
+  ],
+  "sentences": [
+   "The smell of smoke was *pervasive*, seeping into the curtains, the carpets, and even the books on the shelves.",
+   "Social media has become so *pervasive* that nearly every student has seen its influence on daily life.",
+   "A *pervasive* sense of dread filled the whole town after the factory closed, touching every home and shop."
+  ],
+  "hook": "PERVASIVE → 'per-VADE': it invades every space, like a smell through the house.",
+  "check": {
+   "right": "The *pervasive* fog covered the entire valley, from the river to the highest hills.",
+   "wrong": "Her *pervasive* argument convinced the whole committee to change its vote by the end of the meeting."
+  }
+ },
+ {
+  "word": "depict",
+  "pos": "verb",
+  "definition": "to show or portray something in a picture, story, or other work",
+  "definitionEdited": true,
+  "synonyms": [
+   "portray",
+   "illustrate",
+   "represent"
+  ],
+  "antonyms": [
+   "distort",
+   "conceal"
+  ],
+  "sentences": [
+   "The mural will *depict* the town's history, with farmers on one side and factory workers on the other.",
+   "In her novel, the author chose to *depict* the war through the eyes of a ten-year-old child.",
+   "The painting seems to *depict* a quiet harbor at dawn, complete with tiny fishing boats and pink clouds."
+  ],
+  "hook": "DEPICT → 'de-PICT': think PICTure, you paint a picture of it.",
+  "check": {
+   "right": "The film aims to *depict* life in a medieval village as accurately as possible.",
+   "wrong": "The artist chose to *depict* the paint by mixing it with water in a bucket."
+  }
+ },
+ {
+  "word": "diligent",
+  "pos": "adjective",
+  "definition": "working carefully and steadily, with consistent effort over time",
+  "definitionEdited": true,
+  "synonyms": [
+   "hardworking",
+   "industrious",
+   "persistent"
+  ],
+  "antonyms": [
+   "lazy",
+   "careless"
+  ],
+  "sentences": [
+   "A *diligent* student, she reviewed her notes every evening instead of cramming the night before the test.",
+   "The *diligent* lab assistant double-checked every measurement, leaving no mistake unnoticed.",
+   "Unlike his lazy brother, the *diligent* farmer was up before dawn and worked the fields until dark."
+  ],
+  "hook": "DILIGENT → Latin \"diligere\", to value: you work carefully at what you truly care about.",
+  "check": {
+   "right": "The *diligent* intern finished every task on time and checked each one for errors.",
+   "wrong": "He was *diligent* about avoiding work, spending every afternoon napping on the couch."
+  }
+ },
+ {
+  "word": "diminish",
+  "pos": "verb",
+  "definition": "to become or make smaller, weaker, or less",
+  "definitionEdited": true,
+  "synonyms": [
+   "lessen",
+   "shrink",
+   "decrease"
+  ],
+  "antonyms": [
+   "increase",
+   "grow"
+  ],
+  "sentences": [
+   "As the storm moved away, its winds began to *diminish* until only a light breeze remained.",
+   "Constant criticism can *diminish* a child's confidence, making them afraid to try new things.",
+   "Her excitement did not *diminish* even after waiting in line for six hours."
+  ],
+  "hook": "DIMINISH → 'dim-in-ish': like a light turning dim, getting less.",
+  "check": {
+   "right": "Over the years, the river's flow began to *diminish* as the snowpack shrank.",
+   "wrong": "The singer's fame will *diminish* as thousands more fans buy tickets and join the crowd."
+  }
+ },
+ {
+  "word": "discrepancy",
+  "pos": "noun",
+  "definition": "a mismatch between two things that should agree",
+  "definitionEdited": true,
+  "synonyms": [
+   "inconsistency",
+   "mismatch",
+   "gap"
+  ],
+  "antonyms": [
+   "agreement",
+   "match"
+  ],
+  "sentences": [
+   "The accountant spotted a *discrepancy* between the receipts and the bank statement: twenty dollars was missing.",
+   "There was a *discrepancy* in the witnesses' stories, one saying the car was red and the other saying blue.",
+   "When the two scales showed different weights, the nurse noticed the *discrepancy* and recalibrated both."
+  ],
+  "hook": "DISCREPANCY → 'dis-crep': two stories that dis-agree and creep apart.",
+  "check": {
+   "right": "The teacher noticed a *discrepancy* between the two students' answers, which should have been identical.",
+   "wrong": "The *discrepancy* between the twins was that they matched perfectly in every way."
+  }
+ },
+ {
+  "word": "contentious",
+  "pos": "adjective",
+  "definition": "causing or likely to cause heated disagreement and argument",
+  "definitionEdited": true,
+  "synonyms": [
+   "controversial",
+   "divisive",
+   "quarrelsome"
+  ],
+  "antonyms": [
+   "peaceful",
+   "agreeable"
+  ],
+  "sentences": [
+   "The proposal to close the school was so *contentious* that the town meeting ended in shouting.",
+   "Politics is a *contentious* topic at the dinner table, so my aunt bans it before dessert.",
+   "After a *contentious* debate that dragged on for hours, the committee finally voted, still bitterly divided."
+  ],
+  "hook": "CONTENTIOUS → 'content-ious': NOT content, everyone's fighting.",
+  "check": {
+   "right": "The *contentious* issue split the class into two angry camps.",
+   "wrong": "The *contentious* dinner was calm and friendly, with everyone agreeing on every topic."
+  }
+ },
+ {
+  "word": "dogmatic",
+  "pos": "adjective",
+  "definition": "stubbornly insisting that your own beliefs are right and not open to debate",
+  "definitionEdited": true,
+  "synonyms": [
+   "rigid",
+   "doctrinaire",
+   "stubborn"
+  ],
+  "antonyms": [
+   "open-minded",
+   "flexible"
+  ],
+  "sentences": [
+   "The *dogmatic* coach refused to change his strategy even after losing ten games in a row.",
+   "A good scientist is open to new evidence, never *dogmatic* about a favorite theory.",
+   "Her *dogmatic* tone left no room for questions: 'This is the only correct way, and I won't discuss it.'"
+  ],
+  "hook": "DOGMATIC → 'dog-matic': a dog that clamps onto its opinion and never lets go.",
+  "check": {
+   "right": "His *dogmatic* manner made it impossible to suggest any other approach.",
+   "wrong": "She was famously *dogmatic*, always asking others for ideas and happily changing her mind."
+  }
+ },
+ {
+  "word": "dubious",
+  "pos": "adjective",
+  "definition": "doubtful or suspect; not to be trusted",
+  "definitionEdited": true,
+  "synonyms": [
+   "doubtful",
+   "questionable",
+   "suspect"
+  ],
+  "antonyms": [
+   "trustworthy",
+   "certain"
+  ],
+  "sentences": [
+   "I was *dubious* about the email offering a free car, since nobody gives away cars for nothing.",
+   "The website's *dubious* claims, with no sources or evidence, made the teacher refuse to accept it.",
+   "He gave me a *dubious* look when I said the dog ate my homework, raising one eyebrow."
+  ],
+  "hook": "DUBIOUS → 'doo-be-us': 'Do be us?' Can we really trust them?",
+  "check": {
+   "right": "The detective was *dubious* about the alibi because it had too many holes.",
+   "wrong": "The jury found the *dubious* witness completely honest and reliable."
+  }
+ },
+ {
+  "word": "empirical",
+  "pos": "adjective",
+  "definition": "based on observation or experiment rather than on theory alone",
+  "definitionEdited": true,
+  "synonyms": [
+   "observed",
+   "experimental",
+   "evidence-based"
+  ],
+  "antonyms": [
+   "theoretical",
+   "speculative"
+  ],
+  "sentences": [
+   "The doctor wanted *empirical* proof, such as test results from real patients, before changing the treatment.",
+   "Instead of arguing, the students ran an experiment, gathering *empirical* data on which paper airplane flew farthest.",
+   "Galileo's *empirical* approach, observing the moons of Jupiter through a telescope, challenged old ideas based on pure reasoning."
+  ],
+  "hook": "EMPIRICAL → 'em-PIRE-ical': an Empire sent explorers to see for themselves.",
+  "check": {
+   "right": "The team gathered *empirical* evidence by testing the new battery under real conditions.",
+   "wrong": "His *empirical* conclusion came from a hunch and a guess, with no tests or observations."
+  }
+ },
+ {
+  "word": "endorse",
+  "pos": "verb",
+  "definition": "to publicly approve of or give support to someone or something",
+  "definitionEdited": true,
+  "synonyms": [
+   "support",
+   "back",
+   "approve"
+  ],
+  "antonyms": [
+   "oppose",
+   "reject"
+  ],
+  "sentences": [
+   "The famous chef agreed to *endorse* the new cookbook, writing a glowing note for the cover.",
+   "Several teachers chose to *endorse* the student's campaign, speaking up for her at the assembly.",
+   "The newspaper decided to *endorse* the mayor for re-election, praising her work on the new library."
+  ],
+  "hook": "ENDORSE → 'in-dorse': put your name on the back, like signing a check.",
+  "check": {
+   "right": "The athlete agreed to *endorse* the sneakers by appearing in their ads.",
+   "wrong": "The coach decided to *endorse* the player by benching him for the entire season."
+  }
+ },
+ {
+  "word": "explicit",
+  "pos": "adjective",
+  "definition": "stated clearly and directly, leaving no room for doubt",
+  "definitionEdited": true,
+  "synonyms": [
+   "clear",
+   "direct",
+   "specific"
+  ],
+  "antonyms": [
+   "vague",
+   "implied"
+  ],
+  "sentences": [
+   "The recipe gave *explicit* directions: 'Bake at 350 degrees for exactly 25 minutes.'",
+   "Her mother's instructions were *explicit*: 'Do not open the door for anyone, not even the neighbors.'",
+   "The contract is *explicit* about who pays for repairs, so there can be no argument later."
+  ],
+  "hook": "EXPLICIT → 'ex-PLICIT': EXPlained out fully, nothing hidden.",
+  "check": {
+   "right": "The sign gave *explicit* instructions: 'No swimming after 6 p.m.'",
+   "wrong": "Ms. Ruiz gave an *explicit* nod toward the door, hoping we would take the hint without her saying a word."
+  }
+ },
+ {
+  "word": "implicit",
+  "pos": "adjective",
+  "definition": "suggested or understood without being stated directly",
+  "definitionEdited": true,
+  "synonyms": [
+   "unspoken",
+   "tacit",
+   "understood"
+  ],
+  "antonyms": [
+   "stated",
+   "direct"
+  ],
+  "sentences": [
+   "There was an *implicit* message in her silence: she was not happy with the decision.",
+   "Nobody said it aloud, but an *implicit* rule at our school is that seniors get the best seats.",
+   "His raised eyebrow carried an *implicit* warning, though he never spoke a word."
+  ],
+  "hook": "IMPLICIT → 'im-PLY-cit': IMPLY, it is implied but not said.",
+  "check": {
+   "right": "The *implicit* agreement between friends was that they would always share their snacks.",
+   "wrong": "The contract spelled out every term in clear, *implicit* language that left nothing unsaid."
+  },
+  "altSenses": [
+   {
+    "definition": "complete and unquestioning, as trust or faith",
+    "sentence": "The soldiers followed their captain with *implicit* faith, never once asking where he was leading them.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "facilitate",
+  "pos": "verb",
+  "definition": "to make a process or task easier to carry out",
+  "definitionEdited": true,
+  "synonyms": [
+   "ease",
+   "assist",
+   "expedite"
+  ],
+  "antonyms": [
+   "hinder",
+   "obstruct"
+  ],
+  "sentences": [
+   "The new app is meant to *facilitate* group projects by letting everyone edit the same document at once.",
+   "A good teacher can *facilitate* a discussion, guiding it along without dominating it.",
+   "Wider doorways and ramps *facilitate* access for people in wheelchairs, making every building easier to enter."
+  ],
+  "hook": "FACILITATE → 'FACIL' like 'easy' (Latin facilis): make it easy.",
+  "check": {
+   "right": "A shared calendar will *facilitate* planning by showing everyone's free times.",
+   "wrong": "The broken ramp will *facilitate* entry by blocking the door completely."
+  }
+ },
+ {
+  "word": "feasible",
+  "pos": "adjective",
+  "definition": "possible to do or achieve in practice",
+  "definitionEdited": true,
+  "synonyms": [
+   "practical",
+   "workable",
+   "achievable"
+  ],
+  "antonyms": [
+   "impractical",
+   "impossible"
+  ],
+  "sentences": [
+   "Building a bridge by next week is not *feasible*, since the materials alone will take a month to arrive.",
+   "The plan seemed *feasible*: we had the budget, the people, and enough time to finish.",
+   "Before approving the project, the board asked engineers whether the design was *feasible* given the small budget."
+  ],
+  "hook": "FEASIBLE → 'fees-able': can you afford the fees and do it? Then it's doable.",
+  "check": {
+   "right": "With enough volunteers, cleaning the whole beach in one day is *feasible*.",
+   "wrong": "It is *feasible* to travel to the sun by bicycle in an afternoon."
+  }
+ },
+ {
+  "word": "fervent",
+  "pos": "adjective",
+  "definition": "showing deep, burning enthusiasm or strong feeling",
+  "definitionEdited": true,
+  "synonyms": [
+   "passionate",
+   "ardent",
+   "zealous"
+  ],
+  "antonyms": [
+   "apathetic",
+   "indifferent"
+  ],
+  "sentences": [
+   "The *fervent* fans waved banners and sang for the whole game, even in the pouring rain.",
+   "She made a *fervent* plea for help, her voice shaking with emotion as she begged the council to act.",
+   "His *fervent* belief in the cause drove him to volunteer every weekend for ten years."
+  ],
+  "hook": "FERVENT → 'fever-ent': running a fever of feeling.",
+  "check": {
+   "right": "The *fervent* speaker moved the crowd with his heartfelt call for change.",
+   "wrong": "His *fervent* shrug and bored sigh showed he did not care about the issue at all."
+  }
+ },
+ {
+  "word": "hypothetical",
+  "pos": "adjective",
+  "definition": "imagined or assumed as an example, not based on actual fact",
+  "definitionEdited": true,
+  "synonyms": [
+   "imaginary",
+   "assumed",
+   "theoretical"
+  ],
+  "antonyms": [
+   "real",
+   "actual"
+  ],
+  "sentences": [
+   "The teacher posed a *hypothetical* question: 'What would you do if you won a million dollars tomorrow?'",
+   "Lawyers often argue with *hypothetical* situations, imagining what would happen if a rule applied to a made-up case.",
+   "Since the storm was only *hypothetical*, a possibility in a computer model, nobody had to evacuate yet."
+  ],
+  "hook": "HYPOTHETICAL → 'hypo-thetical': 'hype' it up, it's just a 'what if'.",
+  "check": {
+   "right": "The coach gave a *hypothetical* example: 'Suppose we are down by three with a minute left.'",
+   "wrong": "The *hypothetical* results were carefully measured in a real lab last week."
+  }
+ }
+]

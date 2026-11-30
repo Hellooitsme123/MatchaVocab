@@ -1,0 +1,415 @@
+[
+ {
+  "word": "laconic",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "brief and to the point; effectively cut short",
+  "synonyms": [
+   "crisp",
+   "curt",
+   "terse",
+   "concise"
+  ],
+  "antonyms": [
+   "prolix"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ephemeral",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "lasting a very short time",
+  "synonyms": [
+   "passing",
+   "short-lived",
+   "transient",
+   "transitory"
+  ],
+  "antonyms": [
+   "permanent"
+  ],
+  "flags": []
+ },
+ {
+  "word": "urbane",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "showing a high degree of refinement and the assurance that comes from wide social experience",
+  "synonyms": [
+   "polished",
+   "refined",
+   "sophisticated"
+  ],
+  "antonyms": [
+   "naive"
+  ],
+  "flags": []
+ },
+ {
+  "word": "ostensible",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "appearing as such but not necessarily so",
+  "synonyms": [
+   "apparent",
+   "seeming",
+   "superficial"
+  ],
+  "antonyms": [
+   "profound"
+  ],
+  "flags": []
+ },
+ {
+  "word": "inscrutable",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "of an obscure nature",
+  "synonyms": [
+   "cryptic",
+   "cryptical",
+   "deep",
+   "mysterious"
+  ],
+  "antonyms": [
+   "explicable"
+  ],
+  "flags": []
+ },
+ {
+  "word": "sanctimonious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "excessively or hypocritically pious",
+  "synonyms": [
+   "holier-than-thou",
+   "pietistic",
+   "pietistical",
+   "pharisaic"
+  ],
+  "antonyms": [
+   "impious"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vicarious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "experienced at secondhand",
+  "synonyms": [
+   "secondary"
+  ],
+  "antonyms": [
+   "primary"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "fastidious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "giving careful attention to detail; hard to please; excessively concerned with cleanliness",
+  "synonyms": [
+   "choosy",
+   "choosey",
+   "dainty",
+   "nice"
+  ],
+  "antonyms": [
+   "unfastidious"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "fortuitous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "occurring by happy chance",
+  "synonyms": [],
+  "antonyms": [
+   "unfortunate"
+  ],
+  "flags": [
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "sanguine",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "confidently optimistic and cheerful",
+  "synonyms": [
+   "optimistic"
+  ],
+  "antonyms": [
+   "pessimistic"
+  ],
+  "flags": []
+ },
+ {
+  "word": "nebulous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "lacking definite form or limits",
+  "synonyms": [
+   "cloudy",
+   "indistinct"
+  ],
+  "antonyms": [
+   "distinct"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "mercurial",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "liable to sudden unpredictable change",
+  "synonyms": [
+   "erratic",
+   "fickle",
+   "quicksilver",
+   "changeable"
+  ],
+  "antonyms": [
+   "unchangeable"
+  ],
+  "flags": []
+ },
+ {
+  "word": "belie",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "be in contradiction with",
+  "synonyms": [
+   "contradict",
+   "negate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "relegate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "assign to a lower position; reduce in rank",
+  "synonyms": [
+   "demote",
+   "bump",
+   "break"
+  ],
+  "antonyms": [
+   "promote"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "supplant",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "take the place or move into the position of",
+  "synonyms": [
+   "replace",
+   "supersede"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extricate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "release from entanglement of difficulty",
+  "synonyms": [
+   "untangle",
+   "disentangle",
+   "disencumber"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "abate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "make less active or intense",
+  "synonyms": [
+   "slake",
+   "slack"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "usurp",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "seize and take control without authority and possibly with force; take as one's right or possession",
+  "synonyms": [
+   "assume",
+   "seize",
+   "arrogate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "instigate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "provoke or stir up",
+  "synonyms": [
+   "incite"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rescind",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "cancel officially",
+  "synonyms": [
+   "revoke",
+   "annul",
+   "lift",
+   "countermand"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "avarice",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "reprehensible acquisitiveness; insatiable desire for wealth (personified as one of the deadly sins)",
+  "synonyms": [
+   "greed",
+   "covetousness",
+   "rapacity"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "zealot",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a fervent and even militant proponent of something",
+  "synonyms": [
+   "partisan",
+   "drumbeater"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "flags": []
+ },
+ {
+  "word": "reticence",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "the trait of being uncommunicative; not volunteering anything more than necessary",
+  "synonyms": [
+   "reserve",
+   "taciturnity"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "antipathy",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a feeling of intense dislike",
+  "synonyms": [
+   "aversion",
+   "distaste"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "trepidation",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "a feeling of alarm or dread",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "chagrin",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "strong feelings of embarrassment",
+  "synonyms": [
+   "humiliation",
+   "mortification"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dearth",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "an acute insufficiency",
+  "synonyms": [
+   "famine",
+   "shortage"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ }
+]

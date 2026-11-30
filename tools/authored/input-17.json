@@ -1,0 +1,504 @@
+[
+ {
+  "word": "unprecedented",
+  "rarity": 3.82,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "having no precedent; novel",
+  "synonyms": [
+   "new",
+   "unexampled"
+  ],
+  "antonyms": [
+   "precedented"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vehement",
+  "rarity": 2.62,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "marked by extreme intensity of emotions or convictions; inclined to react violently; fervid",
+  "synonyms": [
+   "fierce",
+   "tearing",
+   "violent",
+   "trigger-happy"
+  ],
+  "antonyms": [
+   "mild"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vilify",
+  "rarity": 2.44,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "spread negative information about",
+  "synonyms": [
+   "revile",
+   "vituperate",
+   "rail"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "whimsical",
+  "rarity": 3.1,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "determined by chance or impulse or whim rather than by necessity or reason",
+  "synonyms": [
+   "capricious",
+   "impulsive",
+   "arbitrary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 2,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as capricious"
+  ],
+  "note": "Sense: playfully quaint or fanciful."
+ },
+ {
+  "word": "zenith",
+  "rarity": 3.15,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected",
+  "synonyms": [],
+  "antonyms": [
+   "nadir"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 2,
+  "flags": [
+   "definition is 23 words (want 4-20)",
+   "no synonyms"
+  ],
+  "note": "Sense: the highest point or peak of something (career, power).",
+  "altSense": "(astronomy) the point in the sky directly overhead"
+ },
+ {
+  "word": "abjure",
+  "rarity": 1.82,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "formally reject or disavow a formerly held belief, usually under pressure",
+  "synonyms": [
+   "recant",
+   "forswear",
+   "retract",
+   "resile"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as recant"
+  ],
+  "note": "Sense: solemnly give up a belief or practice. Distinguish from recant (take back a statement)."
+ },
+ {
+  "word": "anathema",
+  "rarity": 2.79,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "a detested person",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Sense: something or someone intensely disliked or shunned."
+ },
+ {
+  "word": "apocryphal",
+  "rarity": 2.66,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "being of questionable authenticity",
+  "synonyms": [
+   "questionable"
+  ],
+  "antonyms": [
+   "unquestionable"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [],
+  "note": "Sense: widely told but probably not true (a story)."
+ },
+ {
+  "word": "approbation",
+  "rarity": 2.3,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "official approval",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "definition is 2 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cabal",
+  "rarity": 3.04,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "engage in plotting or enter into a conspiracy, swear together",
+  "synonyms": [
+   "conspire",
+   "complot",
+   "conjure",
+   "machinate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ],
+  "note": "Use the NOUN: a small secret group plotting for power."
+ },
+ {
+  "word": "calumny",
+  "rarity": 1.97,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a false accusation of an offense or a malicious misrepresentation of someone's words or actions",
+  "synonyms": [
+   "defamation",
+   "obloquy",
+   "traducement"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "capitulate",
+  "rarity": 2.5,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "surrender under agreed conditions",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "cavalier",
+  "rarity": 3.17,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "given to haughty disregard of others",
+  "synonyms": [
+   "high-handed",
+   "domineering"
+  ],
+  "antonyms": [
+   "submissive"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [],
+  "note": "ADJECTIVE: showing careless, offhand disregard."
+ },
+ {
+  "word": "craven",
+  "rarity": 3.19,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "lacking even the rudiments of courage; abjectly fearful",
+  "synonyms": [
+   "recreant",
+   "cowardly",
+   "fearful"
+  ],
+  "antonyms": [
+   "brave"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "decry",
+  "rarity": 2.6,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "express strong disapproval of",
+  "synonyms": [
+   "condemn",
+   "reprobate",
+   "objurgate",
+   "excoriate"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "demur",
+  "rarity": 1.78,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "take exception to",
+  "synonyms": [
+   "except"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms",
+   "same definition as gainsay"
+  ],
+  "note": "Sense: raise a polite objection or hesitate to agree."
+ },
+ {
+  "word": "desultory",
+  "rarity": 2.1,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "marked by lack of definite plan or regularity or purpose; jumping from one thing to another",
+  "synonyms": [
+   "purposeless"
+  ],
+  "antonyms": [
+   "purposeful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: aimless and half-hearted, lacking a plan."
+ },
+ {
+  "word": "diatribe",
+  "rarity": 2.58,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "thunderous verbal attack",
+  "synonyms": [
+   "fulmination"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ],
+  "note": "Sense: a bitter, forceful attack (spoken or written) on a target."
+ },
+ {
+  "word": "tendentious",
+  "rarity": 1.98,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "having or marked by a strong tendency especially a controversial one",
+  "synonyms": [
+   "partisan",
+   "partizan"
+  ],
+  "antonyms": [
+   "nonpartisan"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: slanted to promote a particular point of view."
+ },
+ {
+  "word": "egregious",
+  "rarity": 3.1,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "conspicuously and outrageously bad or reprehensible",
+  "synonyms": [
+   "crying",
+   "flagrant",
+   "glaring",
+   "gross"
+  ],
+  "antonyms": [
+   "inconspicuous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): reprehensible",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "enervate",
+  "rarity": 1.26,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "weaken mentally or morally",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Sense: drain of energy or strength (NOT energize)."
+ },
+ {
+  "word": "evanescent",
+  "rarity": 2.15,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "tending to vanish like vapor",
+  "synonyms": [
+   "impermanent",
+   "temporary"
+  ],
+  "antonyms": [
+   "permanent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": []
+ },
+ {
+  "word": "exculpate",
+  "rarity": 1.65,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "pronounce not guilty of criminal charges",
+  "synonyms": [
+   "acquit",
+   "assoil",
+   "clear",
+   "discharge"
+  ],
+  "antonyms": [
+   "convict"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "same definition as exonerate"
+  ],
+  "note": "Sense: show or argue that someone is not at fault (evidence that frees from blame). Distinguish from exonerate (official clearing)."
+ },
+ {
+  "word": "fecund",
+  "rarity": 1.97,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "capable of producing offspring or vegetation",
+  "synonyms": [
+   "fertile"
+  ],
+  "antonyms": [
+   "sterile"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "gainsay",
+  "rarity": 1.54,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "take exception to",
+  "synonyms": [
+   "challenge",
+   "dispute"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms",
+   "same definition as demur"
+  ],
+  "note": "Sense: deny or contradict."
+ }
+]

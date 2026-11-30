@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steep. SAT vocab, whisked daily</title>
+  <meta name="description" content="A matcha-themed SAT vocabulary studier: sentence fill-ins, definition match and an arcade blast mode.">
+  <meta name="theme-color" content="#1F4D3F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-screen="home">
+
+  <!-- Icon sprite: every icon, drop, cup and whisk is drawn here as inline SVG. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-cross" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 120 120">
+        <path d="M12 108C14 52 52 14 112 10c-2 58-42 98-100 98z" fill="currentColor"/>
+        <path d="M14 106C40 78 66 52 106 16" fill="none" stroke="#FBF8F2" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M40 80c10 0 22 2 32 8M58 60c10-2 22 0 30 4M44 76c-2-10-2-20 2-30M64 56c-2-10 0-20 4-28" fill="none" stroke="#FBF8F2" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-whisk" viewBox="0 0 48 64">
+        <rect x="20" y="2" width="8" height="26" rx="4" fill="currentColor"/>
+        <path d="M21 10h6M21 18h6" stroke="#FBF8F2" stroke-opacity=".5" stroke-width="1.4"/>
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M24 28c-14 4-18 16-12 30M24 28c-8 6-10 18-6 31M24 28v31M24 28c8 6 10 18 6 31M24 28c14 4 18 16 12 30"/>
+          <path d="M24 28c-19 2-24 16-17 27M24 28c19 2 24 16 17 27" stroke-opacity=".6"/>
+        </g>
+      </symbol>
+      <symbol id="i-sentence" viewBox="0 0 48 48">
+        <path d="M8 16h32M8 24h10M30 24h10M8 32h22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M18 27c3-2 8-2 12 0" fill="none" stroke="#8DB255" stroke-width="3.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-match" viewBox="0 0 48 48">
+        <rect x="6" y="9" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <rect x="28" y="29" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M20 14c10 0 14 4 14 15" fill="none" stroke="#8DB255" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M30.5 25l3.5 4 3.5-4" fill="none" stroke="#8DB255" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-drop" viewBox="0 0 48 48">
+        <circle cx="24" cy="26" r="16" fill="#8DB255"/>
+        <path d="M17 19c3-4 8-5 12-3" fill="none" stroke="#FBF8F2" stroke-opacity=".8" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M24 4c3 4 4 7 0 10-4-3-3-6 0-10z" fill="#1F4D3F"/>
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 48 48">
+        <circle cx="21" cy="21" r="12" fill="none" stroke="currentColor" stroke-width="2.6"/>
+        <path d="M30 30l10 10" fill="none" stroke="#8DB255" stroke-width="3.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-cup" viewBox="0 0 48 48">
+        <path d="M8 18h32l-3 17a6 6 0 0 1-6 5H17a6 6 0 0 1-6-5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M11 24h26l-1.6 10a4 4 0 0 1-4 3.2H16.6a4 4 0 0 1-4-3.2z" style="fill: var(--cup-fill, #8DB255)"/>
+        <path d="M18 12c-2-2 2-4 0-7M26 12c-2-2 2-4 0-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-opacity=".5"/>
+      </symbol>
+      <symbol id="i-steam-cup" viewBox="0 0 120 120">
+        <g class="steam" fill="none" stroke="#1F4D3F" stroke-width="3" stroke-linecap="round" stroke-opacity=".45">
+          <path class="steam-1" d="M46 40c-8-8 8-14 0-24"/>
+          <path class="steam-2" d="M62 40c-8-8 8-14 0-24"/>
+          <path class="steam-3" d="M78 40c-8-8 8-14 0-24"/>
+        </g>
+        <path d="M18 52h84c0 30-18 52-42 52S18 82 18 52z" fill="#1F4D3F"/>
+        <ellipse cx="60" cy="52" rx="42" ry="8" fill="#8DB255"/>
+        <path d="M40 50c8-3 16 3 24 0s14-2 18 0" fill="none" stroke="#EEF5E4" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".8"/>
+        <ellipse cx="60" cy="108" rx="30" ry="4" fill="#1F4D3F" fill-opacity=".15"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Leaf decoration, partly cropped off the edges -->
+  <div class="leaves" aria-hidden="true">
+    <svg class="leaf leaf-a"><use href="#i-leaf"/></svg>
+    <svg class="leaf leaf-b"><use href="#i-leaf"/></svg>
+    <svg class="leaf leaf-c"><use href="#i-leaf"/></svg>
+  </div>
+
+  <main>
+    <!-- HOME: The Tea Bar -->
+    <section id="screen-home" class="screen home" aria-labelledby="home-title">
+      <header class="home-hero">
+        <h1 id="home-title" class="logo" tabindex="-1" data-autofocus>Steep.</h1>
+        <p class="tagline">SAT vocab, whisked daily.</p>
+        <svg class="badge" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <defs><path id="badge-circle" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+          <circle cx="100" cy="100" r="96" fill="#F9D3DC"/>
+          <g class="badge-ring"><text class="badge-text"><textPath href="#badge-circle" textLength="482">whisk your way to a 1600 • whisk your way to a 1600 •</textPath></text></g>
+          <use href="#i-whisk" x="76" y="64" width="48" height="64" color="#1F4D3F"/>
+        </svg>
+      </header>
+
+      <div class="home-panel">
+        <section class="tiers" aria-labelledby="tiers-title">
+          <h2 id="tiers-title" class="section-title">Choose your grade</h2>
+          <div id="tier-picker" class="tier-picker"></div>
+          <p id="tier-hint" class="hint" aria-live="polite"></p>
+        </section>
+
+        <section aria-labelledby="modes-title">
+          <h2 id="modes-title" class="section-title">Pick a way to study</h2>
+          <ul class="modes">
+            <li>
+              <button id="start-sentence" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-sentence"/></svg>
+                <span class="mode-name">Sentence Fill</span>
+                <span class="mode-desc">Read a sentence, choose the word that fits the blank.</span>
+              </button>
+            </li>
+            <li>
+              <button id="start-match" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-match"/></svg>
+                <span class="mode-name">Definition Match</span>
+                <span class="mode-desc">See a word, pick its meaning. Or see a meaning, pick the word.</span>
+              </button>
+            </li>
+            <li>
+              <button id="start-blast" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-drop"/></svg>
+                <span class="mode-name">Blast</span>
+                <span class="mode-desc">Tap the drop with the right word before it lands. Three misses and the run is over.</span>
+              </button>
+            </li>
+            <li>
+              <button id="start-trouble" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-cup"/></svg>
+                <span class="mode-name">Trouble Words <span id="trouble-badge" class="badge-count" hidden>0</span></span>
+                <span class="mode-desc">Words you've missed twice or more, and the way to clear them.</span>
+              </button>
+            </li>
+            <li>
+              <button id="start-cats" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-leaf"/></svg>
+                <span class="mode-name">Categories</span>
+                <span id="cats-desc" class="mode-desc">See your progress by topic and practice one topic at a time.</span>
+              </button>
+            </li>
+            <li>
+              <button id="start-bank" class="mode-card" type="button">
+                <svg class="mode-icon"><use href="#i-search"/></svg>
+                <span class="mode-name">Word Bank</span>
+                <span class="mode-desc">Search any word to open its card and see how you've done with it.</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <dl class="stats" aria-label="Your progress">
+          <div><dt>Familiar</dt><dd id="stat-familiar">0 / 0</dd></div>
+          <div><dt>Today</dt><dd id="stat-today">–</dd></div>
+          <div><dt id="stat-blast-label">Best Blast</dt><dd id="stat-blast">0</dd></div>
+          <div><dt>Day streak</dt><dd id="stat-streak">0</dd></div>
+        </dl>
+        <p id="storage-note" class="hint" hidden>Progress can't be saved in this browser, so it will reset when you close the tab.</p>
+
+        <details id="settings" class="settings">
+          <summary>Settings</summary>
+          <div class="settings-body">
+            <section aria-labelledby="options-title">
+              <h3 id="options-title" class="settings-title">Game options</h3>
+              <p class="settings-desc">Changes apply from your next round or run. Best Blast scores are kept separately for each speed and number of lives.</p>
+              <div id="game-options" class="game-options"></div>
+            </section>
+            <section aria-labelledby="easy-title">
+              <h3 id="easy-title" class="settings-title" tabindex="-1">Words marked too easy</h3>
+              <p class="settings-desc">These come up less often. Show one normally again if you want more practice with it.</p>
+              <ul id="easy-list" class="easy-list"></ul>
+            </section>
+            <section aria-labelledby="reset-title">
+              <h3 id="reset-title" class="settings-title">Reset progress</h3>
+              <p class="settings-desc">Clears every word's misses, streaks and familiar status, plus today's accuracy, your day streak and best Blast scores. Your grade choice and game options stay.</p>
+              <button id="reset-start" class="ghost-btn" type="button">Reset progress</button>
+              <div id="reset-confirm" class="reset-confirm" role="group" aria-labelledby="reset-ask" hidden>
+                <p id="reset-ask">Reset all progress? This can't be undone.</p>
+                <div class="reset-actions">
+                  <button id="reset-yes" class="danger-btn" type="button">Yes, reset progress</button>
+                  <button id="reset-no" class="secondary-btn" type="button">Cancel</button>
+                </div>
+              </div>
+              <p id="reset-done" class="hint" aria-live="polite"></p>
+            </section>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="screen-quiz" class="screen quiz" aria-labelledby="quiz-label" hidden>
+      <header class="quiz-top">
+        <button id="quiz-home" class="icon-btn" type="button" aria-label="Back to home"><svg class="icon"><use href="#i-back"/></svg></button>
+        <div class="quiz-meta">
+          <h1 id="quiz-label" class="quiz-label" tabindex="-1" data-autofocus>Sentence Fill</h1>
+          <span id="quiz-count" class="quiz-count">1 of 15</span>
+        </div>
+        <div class="whisk-progress">
+          <div id="quiz-whisk" class="whisk-bar" role="progressbar" aria-label="Round progress" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0"><span class="whisk-fill"></span></div>
+          <svg id="quiz-whisk-icon" class="whisk-head" aria-hidden="true"><use href="#i-whisk"/></svg>
+        </div>
+      </header>
+
+      <div class="quiz-stage">
+        <p id="quiz-ask" class="prompt-ask" hidden></p>
+        <p id="quiz-prompt" class="prompt" aria-live="polite"></p>
+        <p id="quiz-note" class="prompt-note" hidden></p>
+        <ol id="quiz-choices" class="choices" aria-label="Answer choices. Press 1 to 4."></ol>
+        <div id="quiz-feedback" class="feedback" aria-live="polite" hidden></div>
+        <div class="quiz-footer">
+          <button id="quiz-next" class="primary-btn" type="button" hidden>Next</button>
+          <span class="key-hint" aria-hidden="true">Press 1–4 to answer, Enter for next.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLAST -->
+    <section id="screen-blast" class="screen blast" aria-labelledby="blast-title" hidden>
+      <header class="blast-top">
+        <button id="blast-home" class="icon-btn" type="button" aria-label="Quit Blast and go home"><svg class="icon"><use href="#i-back"/></svg></button>
+        <h1 id="blast-title" class="quiz-label" tabindex="-1" data-autofocus>Blast</h1>
+        <div class="blast-hud">
+          <p class="blast-score"><span class="sr-only">Score: </span><span id="blast-score">0</span></p>
+          <ul id="blast-lives" class="lives" aria-label="3 lives left"></ul>
+          <button id="blast-pause" class="icon-btn" type="button" aria-label="Pause" aria-pressed="false"><svg class="icon"><use href="#i-pause"/></svg></button>
+        </div>
+      </header>
+
+      <div class="blast-prompt-bar">
+        <p id="blast-kind" class="blast-kind"></p>
+        <p id="blast-prompt" class="blast-prompt"></p>
+      </div>
+
+      <div class="blast-field">
+        <div id="blast-stage" class="blast-stage" tabindex="-1">
+          <div id="blast-drops" class="blast-drops"></div>
+          <p id="blast-toast" class="blast-toast" aria-hidden="true"></p>
+          <div id="blast-paused" class="blast-overlay" role="group" aria-labelledby="blast-paused-title" hidden>
+            <h2 id="blast-paused-title" class="overlay-title">Paused</h2>
+            <p>The drops are frozen until you come back.</p>
+            <div class="overlay-actions">
+              <button id="blast-resume" class="primary-btn" type="button">Resume</button>
+              <button id="blast-end" class="secondary-btn" type="button">End run</button>
+            </div>
+          </div>
+          <div id="blast-steep" class="blast-overlay" role="group" aria-labelledby="blast-steep-text" hidden>
+            <p id="blast-steep-text" class="overlay-title"></p>
+            <p>The run is paused while you decide.</p>
+            <div class="overlay-actions">
+              <button id="blast-learn" class="steep-btn" type="button">🍵 Learn it</button>
+              <button id="blast-keep" class="secondary-btn" type="button">Keep blasting</button>
+            </div>
+          </div>
+        </div>
+        <div class="combo">
+          <svg class="combo-glass" viewBox="0 0 48 120" aria-hidden="true" focusable="false">
+            <defs><clipPath id="glass-clip"><path d="M7 8h34l-4 100a6 6 0 0 1-6 6H17a6 6 0 0 1-6-6z"/></clipPath></defs>
+            <g clip-path="url(#glass-clip)">
+              <rect id="glass-matcha" class="glass-matcha" x="0" y="114" width="48" height="0"/>
+              <rect id="glass-foam" class="glass-foam" x="0" y="114" width="48" height="0"/>
+            </g>
+            <path d="M7 8h34l-4 100a6 6 0 0 1-6 6H17a6 6 0 0 1-6-6z" fill="none" stroke="#1F4D3F" stroke-width="2.4" stroke-linejoin="round"/>
+          </svg>
+          <p class="combo-count"><span id="blast-combo">0</span> in a row</p>
+        </div>
+      </div>
+      <p id="blast-status" class="sr-only" aria-live="assertive"></p>
+      <p class="key-hint blast-hint" aria-hidden="true">Press 1–4 to pick a drop, Space to pause.</p>
+    </section>
+
+    <!-- TROUBLE WORDS -->
+    <section id="screen-trouble" class="screen trouble" aria-labelledby="trouble-title" hidden>
+      <header class="trouble-top">
+        <button id="trouble-home" class="icon-btn" type="button" aria-label="Back to home"><svg class="icon"><use href="#i-back"/></svg></button>
+        <h1 id="trouble-title" class="quiz-label" tabindex="-1" data-autofocus>Trouble Words</h1>
+      </header>
+      <div id="trouble-has" class="trouble-intro">
+        <p>Words you've missed twice or more, most missed first. A word leaves this list after 3 right answers in a row.</p>
+        <button id="trouble-practice" class="primary-btn" type="button">Practice these</button>
+      </div>
+      <ul id="trouble-list" class="trouble-list"></ul>
+      <div id="trouble-empty" class="trouble-empty" hidden>
+        <svg class="results-cup" aria-hidden="true"><use href="#i-steam-cup"/></svg>
+        <p class="trouble-empty-title">No trouble words right now.</p>
+        <p>Any word you miss twice will show up here, ready to practice.</p>
+        <button id="trouble-start" class="primary-btn" type="button">Start Sentence Fill</button>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="screen-cats" class="screen cats" aria-labelledby="cats-title" hidden>
+      <header class="trouble-top">
+        <button id="cats-home" class="icon-btn" type="button" aria-label="Back to home"><svg class="icon"><use href="#i-back"/></svg></button>
+        <h1 id="cats-title" class="quiz-label" tabindex="-1" data-autofocus>Categories</h1>
+      </header>
+      <p id="cats-intro" class="cats-intro"></p>
+      <p class="cats-legend" aria-hidden="true"><span class="key key-familiar"></span>Familiar <span class="key key-practicing"></span>Practicing <span class="key key-new"></span>New</p>
+      <ul id="cats-grid" class="cats-grid"></ul>
+    </section>
+
+    <section id="screen-cat" class="screen cats" aria-labelledby="cat-title" hidden>
+      <header class="trouble-top">
+        <button id="cat-back" class="icon-btn" type="button" aria-label="Back to all categories"><svg class="icon"><use href="#i-back"/></svg></button>
+        <h1 id="cat-title" class="quiz-label" tabindex="-1" data-autofocus>Category</h1>
+      </header>
+      <div id="cat-progress" class="cat-progress"></div>
+      <p id="cat-mastered" class="cat-mastered-note" hidden><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg> Mastered. These words will still come back now and then for review.</p>
+      <div class="cat-practice">
+        <p class="cat-practice-note">Practice these words. The topic stays hidden during questions, and wrong choices come from the whole bank.</p>
+        <div class="cat-practice-actions">
+          <button class="primary-btn" type="button" data-cat-practice="sentence">Sentence Fill</button>
+          <button class="secondary-btn" type="button" data-cat-practice="match">Definition Match</button>
+          <button class="secondary-btn" type="button" data-cat-practice="blast">Blast</button>
+        </div>
+      </div>
+      <ul id="cat-words" class="bank-list"></ul>
+    </section>
+
+    <!-- WORD BANK -->
+    <section id="screen-bank" class="screen bank" aria-labelledby="bank-title" hidden>
+      <header class="trouble-top">
+        <button id="bank-home" class="icon-btn" type="button" aria-label="Back to home"><svg class="icon"><use href="#i-back"/></svg></button>
+        <h1 id="bank-title" class="quiz-label" tabindex="-1">Word Bank</h1>
+      </header>
+      <div class="bank-controls">
+        <div class="bank-search">
+          <label for="bank-q" class="bank-label">Search words and definitions</label>
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="bank-q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. laconic" data-autofocus>
+          </div>
+        </div>
+        <fieldset class="bank-filter">
+          <legend class="bank-label">Show</legend>
+          <div id="bank-filters" class="filter-pills"></div>
+        </fieldset>
+      </div>
+      <p id="bank-count" class="bank-count" aria-live="polite"></p>
+      <ul id="bank-list" class="bank-list"></ul>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="screen-results" class="screen results" aria-labelledby="results-title" hidden>
+      <svg class="results-cup" aria-hidden="true"><use href="#i-steam-cup"/></svg>
+      <h1 id="results-title" class="results-title" tabindex="-1" data-autofocus>Sentence Fill</h1>
+      <p class="results-score"><span id="results-score">0 / 15</span></p>
+      <p id="results-accuracy" class="results-accuracy"></p>
+      <p id="results-note" class="results-note" hidden></p>
+      <div id="results-missed-wrap" class="results-missed">
+        <h2 class="section-title">Words to steep on</h2>
+        <ul id="results-missed" class="missed-list"></ul>
+      </div>
+      <p id="results-clean" class="results-clean" hidden>No misses this round. A perfect pour.</p>
+      <div class="results-actions">
+        <button id="results-again" class="primary-btn" type="button">Again</button>
+        <button id="results-home" class="secondary-btn" type="button">Home</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- STUDY CARD -->
+  <dialog id="study" class="study" aria-labelledby="study-word">
+    <header class="study-head">
+      <div>
+        <p class="study-kicker">Steep on it</p>
+        <h2 id="study-word" class="study-word">word</h2>
+        <p class="study-meta"><span id="study-pos"></span>, <span id="study-misses"></span></p>
+      </div>
+      <button id="study-close" class="icon-btn on-dark" type="button" aria-label="Close study card"><svg class="icon"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="study-body">
+      <p id="study-def" class="study-def"></p>
+      <p id="study-stats" class="study-stats"></p>
+      <h3 class="study-sub">In a sentence</h3>
+      <ul id="study-sentences" class="study-sentences"></ul>
+      <div class="study-pills">
+        <div><h3 class="study-sub">Similar</h3><ul id="study-syn" class="pills"></ul></div>
+        <div><h3 class="study-sub">Opposite</h3><ul id="study-ant" class="pills"></ul></div>
+      </div>
+      <blockquote id="study-hook" class="study-hook"></blockquote>
+      <p id="study-once" class="study-once" hidden><span class="once-label">Once meant:</span> <span id="study-once-text"></span></p>
+      <section id="study-alt" class="study-alt" hidden>
+        <h3 class="study-sub">Also means</h3>
+        <ul id="study-alt-list" class="alt-list"></ul>
+      </section>
+      <section class="study-check" aria-labelledby="study-check-title">
+        <h3 id="study-check-title" class="study-sub">Quick check: which sentence uses it correctly?</h3>
+        <div id="study-check-options" class="check-options"></div>
+        <p id="study-check-result" class="check-result" aria-live="polite"></p>
+      </section>
+      <div class="study-actions">
+        <button id="study-done" class="primary-btn" type="button">Got it, back to practice</button>
+        <button id="study-ease" class="ghost-btn" type="button" hidden>Show this word normally again</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/words.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/prefs.js"></script>
+  <script src="js/learn.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/blast.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/categories.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

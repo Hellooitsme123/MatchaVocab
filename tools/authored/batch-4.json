@@ -1,0 +1,749 @@
+[
+  {
+    "word": "equivocal",
+    "pos": "adjective",
+    "definition": "deliberately vague or evasive, so as to avoid committing to a clear position",
+    "definitionEdited": true,
+    "synonyms": [
+      "ambiguous",
+      "vague",
+      "evasive",
+      "noncommittal"
+    ],
+    "antonyms": [
+      "clear",
+      "definite",
+      "explicit"
+    ],
+    "sentences": [
+      "When asked whether he would run again, the senator gave an *equivocal* answer that supporters and critics both read as agreement.",
+      "Pressed about the missing funds, the treasurer gave an *equivocal* reply that neither admitted nor denied anything, then changed the subject.",
+      "Her *equivocal* reply, 'We might, or we might not,' left the group unsure whether the trip was still on."
+    ],
+    "hook": "EQUIVOCAL → 'equal voices': two equally loud voices saying different things, so you can't tell what is meant.",
+    "check": {
+      "right": "The candidate's *equivocal* statement dodged the question so that she could please both sides.",
+      "wrong": "The judge was praised for her *equivocal* treatment of both sides, giving each lawyer exactly the same amount of time."
+    },
+    "altSenses": [
+      {
+        "definition": "inconclusive, open to more than one explanation and pointing no clear way",
+        "sentence": "Because the fossil's markings could be a tool's work or just erosion, the evidence was *equivocal* and the scientists drew no conclusion.",
+        "avoid": [
+          "ambiguous"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "obsequious",
+    "pos": "adjective",
+    "definition": "overly eager to please or obey someone powerful, usually by flattering them",
+    "definitionEdited": true,
+    "synonyms": [
+      "fawning",
+      "servile",
+      "sycophantic",
+      "groveling"
+    ],
+    "antonyms": [
+      "defiant",
+      "blunt",
+      "domineering"
+    ],
+    "sentences": [
+      "Unlike the honest interns, the *obsequious* new hire laughed at every one of the boss's jokes and praised even his lunch order.",
+      "The king's court was full of *obsequious* nobles who bowed nearly to the floor and called every decree brilliant.",
+      "Her *obsequious* comments on the principal's posts ('Genius! You're always right!') made her classmates roll their eyes."
+    ],
+    "hook": "OBSEQUIOUS → 'obey-seek-us': seeks to obey you so you'll like them.",
+    "check": {
+      "right": "The *obsequious* waiter hovered at our table, agreeing with every opinion we voiced and praising every order.",
+      "wrong": "The *obsequious* mule refused to move, no matter how hard the farmer pulled on the rope."
+    }
+  },
+  {
+    "word": "furtive",
+    "pos": "adjective",
+    "definition": "done quietly and secretly to avoid being noticed, often out of guilt",
+    "definitionEdited": true,
+    "synonyms": [
+      "stealthy",
+      "secretive",
+      "sneaky",
+      "surreptitious"
+    ],
+    "antonyms": [
+      "open",
+      "blatant",
+      "brazen"
+    ],
+    "sentences": [
+      "With a *furtive* glance at the teacher, Marcus slid his phone out of his backpack.",
+      "The fox's *furtive* movements along the fence kept it hidden from the farmer's dog.",
+      "She gave a *furtive* nod across the crowded room, a signal no one else was meant to notice."
+    ],
+    "hook": "FURTIVE → 'fur-tive': a cat with soft fur creeping past you so you won't notice.",
+    "check": {
+      "right": "The spy made a *furtive* exchange of envelopes behind a pillar, checking over his shoulder the whole time.",
+      "wrong": "The *furtive* sprinter blazed across the finish line in record time as the crowd roared."
+    }
+  },
+  {
+    "word": "vapid",
+    "pos": "adjective",
+    "definition": "dull and lifeless, with nothing interesting or thoughtful to say",
+    "definitionEdited": true,
+    "synonyms": [
+      "insipid",
+      "bland",
+      "dull",
+      "flat"
+    ],
+    "antonyms": [
+      "lively",
+      "spirited",
+      "stimulating"
+    ],
+    "sentences": [
+      "After an hour of *vapid* small talk about the weather, I wished someone would say something with a real idea in it.",
+      "Critics called the movie *vapid*: beautiful to look at, but without a single memorable line or idea.",
+      "Unlike his fiery, thoughtful essays, his newest blog post was a *vapid* list of clichés."
+    ],
+    "hook": "VAPID → 'vapor': a thought so thin it's just vapor.",
+    "check": {
+      "right": "The talk-show host's *vapid* chatter filled the hour without ever saying anything worth remembering.",
+      "wrong": "The painter's *vapid* colors blazed off the canvas, so vivid that visitors had to squint."
+    }
+  },
+  {
+    "word": "scrupulous",
+    "pos": "adjective",
+    "definition": "extremely careful and honest, paying close attention to what is right and to every detail",
+    "definitionEdited": true,
+    "synonyms": [
+      "meticulous",
+      "conscientious",
+      "principled",
+      "careful"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "dishonest"
+    ],
+    "sentences": [
+      "The *scrupulous* cashier returned the extra twenty dollars she had been handed by mistake, though no one would ever have known.",
+      "A *scrupulous* editor, she checked every date and quote twice before the article went to print.",
+      "Unlike his sloppy lab partner, who guessed at measurements, Dana was *scrupulous*, recording every figure to the last decimal."
+    ],
+    "hook": "SCRUPULOUS → 'scrub': scrubs every detail, and her conscience, squeaky clean.",
+    "check": {
+      "right": "Our *scrupulous* accountant double-checked every receipt and refused to claim a deduction she couldn't prove.",
+      "wrong": "The *scrupulous* con artist tricked dozens of people out of their savings and never felt bad about it."
+    }
+  },
+  {
+    "word": "flippant",
+    "pos": "adjective",
+    "definition": "joking or casual about something that deserves serious, respectful treatment",
+    "definitionEdited": true,
+    "synonyms": [
+      "glib",
+      "irreverent",
+      "offhand",
+      "frivolous"
+    ],
+    "antonyms": [
+      "serious",
+      "respectful",
+      "solemn"
+    ],
+    "sentences": [
+      "When the principal asked why the fire alarm had gone off, Leo's *flippant* answer, 'Guess it got hot,' did not help his case.",
+      "A *flippant* remark about the funeral drew angry stares from the grieving relatives.",
+      "Her *flippant* tone while describing the dangerous hike made her worried parents even more anxious."
+    ],
+    "hook": "FLIPPANT → 'flip': flips a serious topic into a joke.",
+    "check": {
+      "right": "His *flippant* reply, 'Whatever, it's just a diploma,' offended the proud graduates and their families.",
+      "wrong": "She was *flippant* when she apologized, bowing her head and speaking with deep, quiet regret."
+    }
+  },
+  {
+    "word": "magnanimous",
+    "pos": "adjective",
+    "definition": "generous and forgiving, especially toward a rival or someone less powerful",
+    "definitionEdited": true,
+    "synonyms": [
+      "generous",
+      "big-hearted",
+      "gracious",
+      "charitable"
+    ],
+    "antonyms": [
+      "petty",
+      "spiteful",
+      "vindictive"
+    ],
+    "sentences": [
+      "Though she had beaten him in the final, the champion was *magnanimous* in victory, praising her opponent's brilliant serve.",
+      "The *magnanimous* king pardoned the rebels who had plotted against him and even invited them to dinner.",
+      "Instead of gloating about his rival's error, Jamal was *magnanimous* and stayed late to help fix the code."
+    ],
+    "hook": "MAGNANIMOUS → 'magna' (big) + 'anim' (soul): a big soul with room to forgive.",
+    "check": {
+      "right": "It was *magnanimous* of the team captain to share the trophy credit with the players who rarely left the bench.",
+      "wrong": "The *magnanimous* skyscraper towered over the city, its glass walls glinting above every other building."
+    }
+  },
+  {
+    "word": "strident",
+    "pos": "adjective",
+    "definition": "loud, harsh and grating in a way that is hard to ignore",
+    "definitionEdited": true,
+    "synonyms": [
+      "shrill",
+      "grating",
+      "raucous",
+      "piercing"
+    ],
+    "antonyms": [
+      "soothing",
+      "gentle",
+      "mellow"
+    ],
+    "sentences": [
+      "The *strident* buzz of the alarm clock cut through the quiet morning like a saw on metal.",
+      "Her *strident* voice, sharp and painfully high, carried across the cafeteria and made everyone wince.",
+      "Unlike the soft hum of the library, the *strident* clang of the fire bell made everyone jump."
+    ],
+    "hook": "STRIDENT → 'stri-DENT': a sound that puts a dent in your ears.",
+    "check": {
+      "right": "The *strident* squeal of the train's brakes echoed through the station and made commuters cringe.",
+      "wrong": "The *strident* lullaby soothed the baby into a deep, peaceful sleep."
+    },
+    "altSenses": [
+      {
+        "definition": "forcefully and aggressively insistent when stating opinions or demands",
+        "sentence": "Her *strident* editorials demanded immediate change and brushed aside anyone who disagreed, even politely.",
+        "avoid": [
+          "vehement",
+          "peremptory"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "deleterious",
+    "pos": "adjective",
+    "definition": "causing damage or harm, especially to health or well-being",
+    "definitionEdited": true,
+    "synonyms": [
+      "harmful",
+      "damaging",
+      "injurious",
+      "detrimental"
+    ],
+    "antonyms": [
+      "beneficial",
+      "healthy",
+      "helpful"
+    ],
+    "sentences": [
+      "Doctors warned that years of skipping sleep could have a *deleterious* effect on his memory and mood.",
+      "Dumping chemicals upstream proved *deleterious* to the river's fish, whose numbers collapsed within a year.",
+      "Constant scrolling before bed can be *deleterious* to your grades, since you arrive at class exhausted."
+    ],
+    "hook": "DELETERIOUS → 'delete': it deletes your health.",
+    "check": {
+      "right": "Smoking is *deleterious* to the lungs, slowly wearing them down with every year.",
+      "wrong": "The cafeteria's *deleterious* chocolate cake was the best dessert I had ever tasted."
+    }
+  },
+  {
+    "word": "erudite",
+    "pos": "adjective",
+    "definition": "having deep knowledge gained from extensive reading and study",
+    "definitionEdited": true,
+    "synonyms": [
+      "learned",
+      "scholarly",
+      "knowledgeable",
+      "well-read"
+    ],
+    "antonyms": [
+      "ignorant",
+      "uninformed",
+      "uneducated"
+    ],
+    "sentences": [
+      "The *erudite* professor quoted Latin poetry, medieval history and quantum theory in a single lecture.",
+      "Her *erudite* book reviews referenced obscure texts in five languages, humbling readers who had read far less.",
+      "My uncle is so *erudite* that he settles trivia arguments by reciting the full history of the topic."
+    ],
+    "hook": "ERUDITE → from Latin 'rudis' (rough): study rubs the roughness out of you.",
+    "check": {
+      "right": "The *erudite* historian answered questions about every century without opening a single note.",
+      "wrong": "The *erudite* guest set the table gracefully and always said please and thank you."
+    }
+  },
+  {
+    "word": "capricious",
+    "pos": "adjective",
+    "definition": "changing suddenly and unpredictably, guided by whim rather than reason",
+    "definitionEdited": true,
+    "synonyms": [
+      "fickle",
+      "erratic",
+      "impulsive",
+      "whimsical"
+    ],
+    "antonyms": [
+      "steady",
+      "consistent",
+      "predictable"
+    ],
+    "sentences": [
+      "The *capricious* coach changed the starting lineup every game for no reason anyone could explain.",
+      "Mountain weather is *capricious*: sunshine at breakfast, hail by lunch, a rainbow by dinner.",
+      "A *capricious* ruler, she granted one man's request on Monday and punished another for the identical request on Tuesday."
+    ],
+    "hook": "CAPRICIOUS → 'caper': leaps about wherever the whim takes it, like a goat.",
+    "check": {
+      "right": "Her *capricious* moods swung from joy to anger without any warning or reason.",
+      "wrong": "The *capricious* hiker tested every step and checked the map twice before moving on."
+    }
+  },
+  {
+    "word": "intransigent",
+    "pos": "adjective",
+    "definition": "refusing to compromise or change a position, especially in a dispute or negotiation",
+    "definitionEdited": true,
+    "synonyms": [
+      "uncompromising",
+      "stubborn",
+      "obstinate",
+      "unyielding"
+    ],
+    "antonyms": [
+      "flexible",
+      "accommodating",
+      "compliant"
+    ],
+    "sentences": [
+      "After three weeks of talks, the *intransigent* union leader still rejected every offer, and the strike dragged on.",
+      "Both senators were *intransigent*, so the budget bill died without any middle ground being reached.",
+      "My brother is *intransigent* about the thermostat: it stays at 66, no matter who is shivering."
+    ],
+    "hook": "INTRANSIGENT → 'in-TRANS-it': won't transit, won't move, from his position.",
+    "check": {
+      "right": "The *intransigent* negotiator rejected every compromise the other side proposed, and the talks collapsed.",
+      "wrong": "The *intransigent* visitors stayed only a night before moving on to the next town."
+    }
+  },
+  {
+    "word": "repudiate",
+    "pos": "verb",
+    "definition": "publicly reject or disown something, such as a claim, belief or agreement",
+    "definitionEdited": true,
+    "synonyms": [
+      "reject",
+      "disown",
+      "renounce",
+      "disavow"
+    ],
+    "antonyms": [
+      "accept",
+      "embrace",
+      "endorse"
+    ],
+    "sentences": [
+      "The mayor moved to *repudiate* the rumor, calling it completely false and demanding a retraction.",
+      "After the scandal, the band decided to *repudiate* their former manager and cut all ties with him.",
+      "Many scientists will *repudiate* the old theory once new data clearly disproves it."
+    ],
+    "hook": "REPUDIATE → 'repu-DIE-ate': you make the idea die by refusing it.",
+    "check": {
+      "right": "The senator chose to *repudiate* the endorsement of a group whose views she strongly opposed.",
+      "wrong": "He chose to *repudiate* his mistake by apologizing sincerely and making amends to everyone he hurt."
+    }
+  },
+  {
+    "word": "delineate",
+    "pos": "verb",
+    "definition": "describe or outline something clearly and in precise detail",
+    "definitionEdited": true,
+    "synonyms": [
+      "outline",
+      "depict",
+      "sketch",
+      "portray"
+    ],
+    "antonyms": [
+      "blur",
+      "obscure",
+      "confuse"
+    ],
+    "sentences": [
+      "Before building anything, the surveyor had to *delineate* the property line with stakes and bright orange string.",
+      "The teacher asked students to *delineate* the causes of the war, listing each with a short explanation.",
+      "The rulebook should *delineate* exactly what counts as a foul, so referees and players are never confused."
+    ],
+    "hook": "DELINEATE → 'line': draw the line around it.",
+    "check": {
+      "right": "The map helps *delineate* the border between the two counties with a thick red line.",
+      "wrong": "Please *delineate* the typos from the document before printing it, so the pages look clean."
+    }
+  },
+  {
+    "word": "denigrate",
+    "pos": "verb",
+    "definition": "unfairly criticize or belittle someone's character or achievements",
+    "definitionEdited": true,
+    "synonyms": [
+      "belittle",
+      "disparage",
+      "slander",
+      "defame"
+    ],
+    "antonyms": [
+      "praise",
+      "laud",
+      "extol"
+    ],
+    "sentences": [
+      "Rather than answer her argument, he tried to *denigrate* his opponent by mocking her accent and her old job.",
+      "Some critics *denigrate* video games as a waste of time, ignoring the skill, strategy and teamwork they require.",
+      "It's easy to *denigrate* a rival's win by calling it luck, but harder to admit she simply trained harder."
+    ],
+    "hook": "DENIGRATE → Latin 'niger' (black): to blacken someone's name.",
+    "check": {
+      "right": "The comments were meant to *denigrate* her work, calling years of careful research worthless.",
+      "wrong": "The committee voted to *denigrate* Priya as the new team captain and gave her the whistle."
+    }
+  },
+  {
+    "word": "assuage",
+    "pos": "verb",
+    "definition": "ease or soothe pain, worry, guilt or hunger",
+    "definitionEdited": true,
+    "synonyms": [
+      "ease",
+      "relieve",
+      "soothe",
+      "alleviate"
+    ],
+    "antonyms": [
+      "aggravate",
+      "worsen",
+      "intensify"
+    ],
+    "sentences": [
+      "A warm cup of tea did little to *assuage* her nervousness before the interview.",
+      "To *assuage* the toddler's fear of the dark, her dad left the hallway light on all night.",
+      "Nothing could *assuage* his guilt over forgetting the anniversary, not even flowers and a heartfelt apology."
+    ],
+    "hook": "ASSUAGE → 'a sweet gauge': turns the pain gauge way down.",
+    "check": {
+      "right": "The nurse spoke softly to *assuage* the patient's fears about the surgery.",
+      "wrong": "The soldiers prepared to *assuage* the fortress at dawn, climbing the walls with ladders."
+    }
+  },
+  {
+    "word": "elucidate",
+    "pos": "verb",
+    "definition": "make something confusing clear by explaining it",
+    "definitionEdited": true,
+    "synonyms": [
+      "clarify",
+      "explain",
+      "illuminate",
+      "spell out"
+    ],
+    "antonyms": [
+      "obscure",
+      "confuse",
+      "muddle"
+    ],
+    "sentences": [
+      "The diagram helped *elucidate* how a bill becomes a law, a process that had confused the whole class.",
+      "Could you *elucidate* that last step? I followed everything until the equation suddenly changed.",
+      "The scientist's analogy to a crowded subway did more to *elucidate* air pressure than the whole textbook chapter."
+    ],
+    "hook": "ELUCIDATE → 'lucid' (Latin lux, light): shine a light on it.",
+    "check": {
+      "right": "A simple example can *elucidate* even the toughest grammar rule for a confused student.",
+      "wrong": "The con artist worked to *elucidate* his victims, making them believe a string of false stories."
+    }
+  },
+  {
+    "word": "placate",
+    "pos": "verb",
+    "definition": "calm an angry or upset person by giving in or offering something",
+    "definitionEdited": true,
+    "synonyms": [
+      "pacify",
+      "appease",
+      "mollify",
+      "soothe"
+    ],
+    "antonyms": [
+      "provoke",
+      "enrage",
+      "anger"
+    ],
+    "sentences": [
+      "The airline offered free meal vouchers to *placate* passengers furious about the five-hour delay.",
+      "Mia tried to *placate* her fuming brother by letting him pick the movie.",
+      "A quick apology was not enough to *placate* the customer, who still demanded to see the manager."
+    ],
+    "hook": "PLACATE → 'placid': make someone placid again.",
+    "check": {
+      "right": "She baked cookies to *placate* her neighbors after the noisy party kept them up all night.",
+      "wrong": "To *placate* the hungry crowd, the chef announced that dinner would be delayed another two hours."
+    }
+  },
+  {
+    "word": "corroborate",
+    "pos": "verb",
+    "definition": "confirm a claim or story by providing additional evidence or testimony",
+    "definitionEdited": true,
+    "synonyms": [
+      "confirm",
+      "verify",
+      "substantiate",
+      "back up"
+    ],
+    "antonyms": [
+      "contradict",
+      "refute",
+      "disprove"
+    ],
+    "sentences": [
+      "The security footage seemed to *corroborate* her story: it showed her leaving the building at exactly 6:02.",
+      "Two independent labs ran the experiment and got the same result, which helped *corroborate* the original finding.",
+      "Dylan claimed he was at practice, and three teammates were ready to *corroborate* it."
+    ],
+    "hook": "CORROBORATE → 'co' + 'robust': together, they make a story robust.",
+    "check": {
+      "right": "A second witness came forward to *corroborate* the pilot's account of the near miss.",
+      "wrong": "The metal railings began to *corroborate* after years of rain, turning orange and flaky."
+    }
+  },
+  {
+    "word": "divulge",
+    "pos": "verb",
+    "definition": "reveal something private or secret that was meant to stay hidden",
+    "definitionEdited": true,
+    "synonyms": [
+      "reveal",
+      "disclose",
+      "leak",
+      "confess"
+    ],
+    "antonyms": [
+      "conceal",
+      "hide",
+      "withhold"
+    ],
+    "sentences": [
+      "Despite hours of questioning, the agent refused to *divulge* the location of the safe house.",
+      "Please don't *divulge* the plan for the surprise party; Jess thinks we've all forgotten her birthday.",
+      "Doctors may not *divulge* a patient's records to anyone without permission."
+    ],
+    "hook": "DIVULGE → Latin 'vulgus' (the crowd): you tell the crowd.",
+    "check": {
+      "right": "The spy refused to *divulge* the names of his contacts, even under pressure.",
+      "wrong": "The tribe chose to *divulge* the harvest equally among its members, so every family had the same share."
+    }
+  },
+  {
+    "word": "rancor",
+    "pos": "noun",
+    "definition": "deep, lasting bitterness and resentment toward someone",
+    "definitionEdited": true,
+    "synonyms": [
+      "bitterness",
+      "resentment",
+      "spite",
+      "animosity"
+    ],
+    "antonyms": [
+      "goodwill",
+      "forgiveness",
+      "kindness"
+    ],
+    "sentences": [
+      "Years after the divorce, there was still *rancor* in his voice whenever he spoke of his old business partner.",
+      "The two families had feuded for decades, and the *rancor* between them poisoned every holiday gathering.",
+      "She forgave the prank without any *rancor* and was laughing with the team by lunch."
+    ],
+    "hook": "RANCOR → 'rancid': bitterness that has gone sour like old milk.",
+    "check": {
+      "right": "The two rivals shook hands, though *rancor* still simmered beneath their polite smiles.",
+      "wrong": "The crowd greeted the winner with *rancor*, cheering and hugging her as she crossed the stage."
+    }
+  },
+  {
+    "word": "paucity",
+    "pos": "noun",
+    "definition": "a shortage; an amount too small to be enough",
+    "definitionEdited": true,
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "dearth",
+      "lack"
+    ],
+    "antonyms": [
+      "abundance",
+      "surplus",
+      "plenty"
+    ],
+    "sentences": [
+      "A *paucity* of volunteers meant that only three people showed up to clean the entire beach.",
+      "Because of the *paucity* of rainfall, the reservoirs dropped to their lowest level in decades.",
+      "Her essay failed not from bad writing but from a *paucity* of evidence: she cited only one source."
+    ],
+    "hook": "PAUCITY → 'poor-city': a city poor in people and supplies.",
+    "check": {
+      "right": "A *paucity* of customers made the cafe's first week feel quiet and a little worrying.",
+      "wrong": "He felt ashamed of the *paucity* of his family, who lived on the street and couldn't afford shoes."
+    }
+  },
+  {
+    "word": "charlatan",
+    "pos": "noun",
+    "definition": "a person who falsely claims special knowledge or skill, especially to cheat people",
+    "definitionEdited": true,
+    "synonyms": [
+      "fraud",
+      "quack",
+      "impostor",
+      "phony"
+    ],
+    "antonyms": [
+      "expert",
+      "professional",
+      "genuine authority"
+    ],
+    "sentences": [
+      "The 'miracle doctor' who sold bottled water as a cure for every disease turned out to be a *charlatan*.",
+      "A *charlatan* with no training in finance, he promised investors huge returns and vanished with their money.",
+      "Real chefs laughed at the *charlatan* who pretended to own a famous restaurant but couldn't boil an egg."
+    ],
+    "hook": "CHARLATAN → 'shar-la-tan': picture a shark in a lab coat selling fake cures.",
+    "check": {
+      "right": "The *charlatan* sold fake cures from the back of a wagon, swearing they would heal anything.",
+      "wrong": "Everyone respected the town's *charlatan*, a gifted surgeon who had saved hundreds of lives."
+    }
+  },
+  {
+    "word": "modicum",
+    "pos": "noun",
+    "definition": "a small amount, especially of a good quality such as sense or decency",
+    "definitionEdited": true,
+    "synonyms": [
+      "bit",
+      "touch",
+      "trace",
+      "smidgen"
+    ],
+    "antonyms": [
+      "abundance",
+      "plenty",
+      "great deal"
+    ],
+    "sentences": [
+      "If he had a *modicum* of common sense, he would have put on a coat before walking out into the blizzard.",
+      "The soup needed only a *modicum* of salt, just a pinch, to taste perfect.",
+      "Though the team lost badly, they earned a *modicum* of respect for never giving up."
+    ],
+    "hook": "MODICUM → 'modest': a modest, small amount.",
+    "check": {
+      "right": "She felt a *modicum* of relief when the first test came back fine, though more results were still pending.",
+      "wrong": "The billionaire donated a *modicum* of his fortune, giving away nearly everything he owned."
+    }
+  },
+  {
+    "word": "consternation",
+    "pos": "noun",
+    "definition": "sudden alarm and confusion caused by something unexpected",
+    "definitionEdited": true,
+    "synonyms": [
+      "dismay",
+      "alarm",
+      "shock",
+      "bewilderment"
+    ],
+    "antonyms": [
+      "calm",
+      "composure",
+      "serenity"
+    ],
+    "sentences": [
+      "To the *consternation* of the audience, the lights went out in the middle of the concert, and no one knew why.",
+      "The principal's announcement caused *consternation* among seniors, who had been promised the day off.",
+      "Imagine his *consternation* when he opened his locker and found a live frog staring back at him."
+    ],
+    "hook": "CONSTERNATION → 'constant stir-nation': a whole nation stirred up in a panic.",
+    "check": {
+      "right": "Her face showed *consternation* when she saw the empty parking space where her car had been.",
+      "wrong": "He greeted the good news with *consternation*, grinning and cheering at the top of his lungs."
+    }
+  },
+  {
+    "word": "acumen",
+    "pos": "noun",
+    "definition": "sharp judgment and quick understanding, especially in practical matters",
+    "definitionEdited": true,
+    "synonyms": [
+      "shrewdness",
+      "insight",
+      "astuteness",
+      "savvy"
+    ],
+    "antonyms": [
+      "foolishness",
+      "naivety",
+      "ignorance"
+    ],
+    "sentences": [
+      "Her business *acumen* turned a tiny lemonade stand into a chain of five shops before she turned sixteen.",
+      "A chess player of great *acumen*, he spotted the trap three moves before anyone else.",
+      "The detective's *acumen* showed when she noticed the one detail everyone else had overlooked: the muddy boots."
+    ],
+    "hook": "ACUMEN → 'acute' (Latin acus, needle): a needle-sharp mind.",
+    "check": {
+      "right": "The coach's tactical *acumen* helped the underdogs outsmart a far stronger team.",
+      "wrong": "The old farmer's *acumen* showed in his tireless strength, hauling hay bales from dawn until dark."
+    }
+  },
+  {
+    "word": "hubris",
+    "pos": "noun",
+    "definition": "excessive pride and self-confidence that often leads to a downfall",
+    "definitionEdited": true,
+    "synonyms": [
+      "arrogance",
+      "conceit",
+      "overconfidence",
+      "pride"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty"
+    ],
+    "sentences": [
+      "In Greek tragedies, a hero's *hubris*, such as boasting he is better than the gods, usually leads to his downfall.",
+      "The champion's *hubris* led her to skip practice, certain no one could catch her, and she lost to a rookie.",
+      "It was pure *hubris* to call the ship unsinkable and carry too few lifeboats."
+    ],
+    "hook": "HUBRIS → 'hug-bris': hugging yourself too tight, right before the fall.",
+    "check": {
+      "right": "His *hubris* made him ignore every warning about the approaching storm.",
+      "wrong": "She showed great *hubris* by quietly admitting her mistake and thanking her team for their help."
+    }
+  }
+]

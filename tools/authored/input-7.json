@@ -1,0 +1,371 @@
+[
+ {
+  "word": "devoid",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "completely wanting or lacking",
+  "synonyms": [
+   "barren",
+   "destitute",
+   "free",
+   "innocent"
+  ],
+  "antonyms": [
+   "existent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "esoteric",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "confined to and understandable by only an enlightened inner circle",
+  "synonyms": [
+   "abstruse",
+   "deep",
+   "arcane",
+   "cabalistic"
+  ],
+  "antonyms": [
+   "exoteric"
+  ],
+  "flags": []
+ },
+ {
+  "word": "ambiguous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+  "synonyms": [
+   "equivocal",
+   "double",
+   "forked",
+   "evasive"
+  ],
+  "antonyms": [
+   "unequivocal"
+  ],
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as equivocal"
+  ]
+ },
+ {
+  "word": "concede",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "admit (to a wrongdoing)",
+  "synonyms": [
+   "profess",
+   "confess"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "lavish",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "very generous",
+  "synonyms": [
+   "munificent",
+   "overgenerous",
+   "too-generous",
+   "unsparing"
+  ],
+  "antonyms": [
+   "stingy"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "arid",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "lacking sufficient water or rainfall",
+  "synonyms": [
+   "waterless",
+   "dry"
+  ],
+  "antonyms": [
+   "wet"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "oblivious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "(followed by `to' or `of') lacking conscious awareness of",
+  "synonyms": [
+   "unmindful",
+   "unaware",
+   "incognizant"
+  ],
+  "antonyms": [
+   "aware"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "conscientious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "characterized by extreme care and great effort",
+  "synonyms": [
+   "painstaking",
+   "scrupulous",
+   "careful"
+  ],
+  "antonyms": [
+   "careless"
+  ],
+  "flags": []
+ },
+ {
+  "word": "rudimentary",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "being or involving basic facts or principles",
+  "synonyms": [
+   "fundamental",
+   "underlying",
+   "basic"
+  ],
+  "antonyms": [
+   "incidental"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "inert",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "unable to move or resist motion",
+  "synonyms": [
+   "nonmoving",
+   "unmoving"
+  ],
+  "antonyms": [
+   "moving"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "insatiable",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "impossible to satisfy",
+  "synonyms": [
+   "unsatiable",
+   "quenchless",
+   "unquenchable"
+  ],
+  "antonyms": [
+   "satiate"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "expedient",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "serving to promote your interest",
+  "synonyms": [
+   "advantageous",
+   "opportunist",
+   "opportunistic",
+   "carpetbag"
+  ],
+  "antonyms": [
+   "inexpedient"
+  ],
+  "flags": []
+ },
+ {
+  "word": "didactic",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "instructive (especially excessively)",
+  "synonyms": [
+   "instructive",
+   "informative"
+  ],
+  "antonyms": [
+   "uninstructive"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "despondent",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "without or almost without hope",
+  "synonyms": [
+   "heartsick",
+   "hopeless"
+  ],
+  "antonyms": [
+   "hopeful"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ponderous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "slow and laborious because of weight",
+  "synonyms": [
+   "heavy",
+   "lumbering",
+   "heavy-footed"
+  ],
+  "antonyms": [
+   "light-footed"
+  ],
+  "flags": []
+ },
+ {
+  "word": "conciliatory",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "making or willing to make concessions",
+  "synonyms": [
+   "compromising",
+   "flexible",
+   "yielding"
+  ],
+  "antonyms": [
+   "uncompromising"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "espouse",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "choose and follow; as of theories, ideas, policies, strategies or plans",
+  "synonyms": [
+   "adopt",
+   "follow"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "ameliorate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "to make better",
+  "synonyms": [
+   "better",
+   "improve",
+   "amend",
+   "meliorate"
+  ],
+  "antonyms": [
+   "worsen"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "pecuniary",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "relating to or involving money",
+  "synonyms": [
+   "monetary"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "platitude",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a trite or obvious remark",
+  "synonyms": [
+   "cliche",
+   "banality",
+   "commonplace",
+   "bromide"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition contains bank word(s): trite",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "histrionic",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "characteristic of acting or a stage performance; often affected",
+  "synonyms": [
+   "melodramatic",
+   "theatrical"
+  ],
+  "antonyms": [
+   "untheatrical"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ingratiate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "gain favor with somebody by deliberate efforts",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "impugn",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "attack as false or wrong",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ }
+]

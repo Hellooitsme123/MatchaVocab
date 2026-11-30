@@ -1,0 +1,584 @@
+[
+ {
+  "word": "inhibit",
+  "pos": "verb",
+  "definition": "to hold back or restrain an action or process, making it harder to happen",
+  "definitionEdited": true,
+  "synonyms": [
+   "hinder",
+   "restrain",
+   "curb"
+  ],
+  "antonyms": [
+   "encourage",
+   "allow"
+  ],
+  "sentences": [
+   "Shyness can *inhibit* a student from raising a hand, even when she knows the answer.",
+   "Cold temperatures *inhibit* the growth of mold, which is why bread lasts longer in the fridge.",
+   "The coach's constant shouting did not help his players; it only served to *inhibit* them on the field."
+  ],
+  "hook": "INHIBIT → 'in-HIBIT': a habit that keeps you IN, stuck and held back.",
+  "check": {
+   "right": "Fear of failure can *inhibit* creativity, since people stop sharing wild ideas.",
+   "wrong": "Vitamin C will *inhibit* a cold by making it spread faster through the body."
+  }
+ },
+ {
+  "word": "culpable",
+  "pos": "adjective",
+  "definition": "deserving blame for a wrongdoing or mistake",
+  "definitionEdited": true,
+  "synonyms": [
+   "guilty",
+   "blameworthy",
+   "at fault"
+  ],
+  "antonyms": [
+   "innocent",
+   "blameless"
+  ],
+  "sentences": [
+   "The investigation found the company *culpable* for the spill, since managers had ignored three warnings.",
+   "Although the driver who hit the cone was careless, the city was equally *culpable* for leaving the road unmarked.",
+   "Nobody confessed, but the muddy footprints made it clear who was *culpable* for the mess in the hallway."
+  ],
+  "hook": "CULPABLE → 'CULP' sounds like 'culprit': the culprit is the one to blame.",
+  "check": {
+   "right": "The mechanic who skipped the safety check was *culpable* for the accident.",
+   "wrong": "The *culpable* jury quickly cleared the defendant of all charges."
+  }
+ },
+ {
+  "word": "rampant",
+  "pos": "adjective",
+  "definition": "spreading wildly and unchecked, far beyond what is normal",
+  "definitionEdited": true,
+  "synonyms": [
+   "unchecked",
+   "widespread",
+   "unrestrained"
+  ],
+  "antonyms": [
+   "rare",
+   "controlled"
+  ],
+  "sentences": [
+   "During the dry summer, *rampant* wildfires swept across the hills faster than crews could contain them.",
+   "Rumors grew *rampant* at school after one student posted a blurry photo, and by lunch everyone had a different version.",
+   "Weeds ran *rampant* in the abandoned garden, choking out every flower."
+  ],
+  "hook": "RAMPANT → a RAM running wild: it charges everywhere and nothing stops it.",
+  "check": {
+   "right": "Disease was *rampant* in the crowded camp, spreading from tent to tent.",
+   "wrong": "Her *rampant* excitement was so quiet and rare that only a few people ever noticed it."
+  }
+ },
+ {
+  "word": "elusive",
+  "pos": "adjective",
+  "definition": "hard to catch, find, or grasp, as if always slipping away",
+  "definitionEdited": true,
+  "synonyms": [
+   "slippery",
+   "evasive",
+   "hard to pin down"
+  ],
+  "antonyms": [
+   "obvious",
+   "attainable"
+  ],
+  "sentences": [
+   "The *elusive* snow leopard is so well camouflaged that photographers wait months for a single shot.",
+   "Sleep proved *elusive* the night before the big exam, no matter how many times I rolled over.",
+   "The answer to the riddle stayed *elusive*; it hovered at the edge of my mind and slipped away whenever I reached for it."
+  ],
+  "hook": "ELUSIVE → 'e-LOOSE-ive': it gets loose and slips out of your hands.",
+  "check": {
+   "right": "The thief remained *elusive*, always vanishing before the police arrived.",
+   "wrong": "The *elusive* mountain was easy to spot from every window in town."
+  }
+ },
+ {
+  "word": "divergent",
+  "pos": "adjective",
+  "definition": "moving apart or differing widely, with no shared path",
+  "definitionEdited": true,
+  "synonyms": [
+   "differing",
+   "conflicting",
+   "separate"
+  ],
+  "antonyms": [
+   "similar",
+   "identical"
+  ],
+  "sentences": [
+   "The twins grew up with *divergent* interests: one loved robotics while the other lived for ballet.",
+   "At the fork in the trail, the two *divergent* paths led to opposite sides of the lake.",
+   "The panelists held *divergent* views on the new law, and after an hour they had found no common ground."
+  ],
+  "hook": "DIVERGENT → DIVE-er-gent: two divers jump off a boat and swim in opposite directions.",
+  "check": {
+   "right": "Their *divergent* opinions on pizza toppings led to a long, friendly debate.",
+   "wrong": "The two friends had *divergent* tastes, so they both ordered the exact same meal."
+  }
+ },
+ {
+  "word": "erratic",
+  "pos": "adjective",
+  "definition": "unpredictable and irregular, with no steady pattern",
+  "definitionEdited": true,
+  "synonyms": [
+   "unpredictable",
+   "irregular",
+   "inconsistent"
+  ],
+  "antonyms": [
+   "steady",
+   "consistent"
+  ],
+  "sentences": [
+   "The star striker's *erratic* play left fans confused: brilliant goals one week, missed open nets the next.",
+   "Our Wi-Fi is so *erratic* that a video can run perfectly for ten minutes and then freeze without warning.",
+   "The pilot noticed the compass needle making *erratic* jumps instead of pointing steadily north."
+  ],
+  "hook": "ERRATIC → ERR + ratic: it ERRs and wanders, never the same twice.",
+  "check": {
+   "right": "His *erratic* sleep schedule, with naps at noon and bedtime at dawn, left him tired.",
+   "wrong": "The train ran on an *erratic* schedule, arriving at exactly 8:00 every single morning."
+  }
+ },
+ {
+  "word": "lucid",
+  "pos": "adjective",
+  "definition": "clear and easy to understand",
+  "definitionEdited": true,
+  "synonyms": [
+   "clear",
+   "coherent",
+   "plain"
+  ],
+  "antonyms": [
+   "confusing",
+   "muddled"
+  ],
+  "sentences": [
+   "After three confusing textbook chapters, the teacher's *lucid* explanation made the whole topic click in two minutes.",
+   "The author's *lucid* prose carries readers through complicated science without losing them.",
+   "Though still weak from the fever, she gave a *lucid* account of everything that had happened."
+  ],
+  "hook": "LUCID → 'LUCI-d' sounds like 'light': a light switched on, so you can see clearly.",
+  "check": {
+   "right": "Her *lucid* instructions made assembling the shelf easy.",
+   "wrong": "His *lucid* essay was so tangled that readers could not follow a single point."
+  },
+  "altSenses": [
+   {
+    "definition": "thinking clearly again after a period of confusion",
+    "sentence": "Though the fever had left him rambling all night, Grandpa was *lucid* by morning and asked calmly what day it was.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "cryptic",
+  "pos": "adjective",
+  "definition": "having a hidden or puzzling meaning that is hard to figure out",
+  "definitionEdited": true,
+  "synonyms": [
+   "puzzling",
+   "enigmatic",
+   "obscure"
+  ],
+  "antonyms": [
+   "clear",
+   "straightforward"
+  ],
+  "sentences": [
+   "The treasure map carried only one *cryptic* line: 'Where the shadow ends, begin again.'",
+   "Her *cryptic* text, just a single eye emoji, left me guessing for hours.",
+   "A *cryptic* crossword clue can seem like nonsense until you spot the hidden wordplay."
+  ],
+  "hook": "CRYPTIC → CRYPT: a dark tomb full of secrets you can't read.",
+  "check": {
+   "right": "The note was *cryptic*, a string of symbols that nobody could decode.",
+   "wrong": "The teacher's *cryptic* directions spelled out each step in plain, simple language."
+  }
+ },
+ {
+  "word": "tranquil",
+  "pos": "adjective",
+  "definition": "calm and peaceful, without noise or disturbance",
+  "definitionEdited": true,
+  "synonyms": [
+   "peaceful",
+   "serene",
+   "calm"
+  ],
+  "antonyms": [
+   "chaotic",
+   "turbulent"
+  ],
+  "sentences": [
+   "After the noisy bus ride, the *tranquil* garden, with only birdsong and a trickling fountain, felt like another world.",
+   "The lake was *tranquil* at dawn, its surface as smooth as glass.",
+   "She spent a *tranquil* Sunday reading by the window while the rain fell softly."
+  ],
+  "hook": "TRANQUIL → TRAIN + QUIL: a train that stops, and the quiet settles in.",
+  "check": {
+   "right": "The library was *tranquil* in the early morning, with only a soft rustle of pages.",
+   "wrong": "The stadium was *tranquil* during the final, with the crowd roaring and drums pounding."
+  }
+ },
+ {
+  "word": "flamboyant",
+  "pos": "adjective",
+  "definition": "bold and showy in a way that attracts attention",
+  "definitionEdited": true,
+  "synonyms": [
+   "showy",
+   "flashy",
+   "theatrical"
+  ],
+  "antonyms": [
+   "subdued",
+   "modest"
+  ],
+  "sentences": [
+   "Unlike his quiet brothers, the *flamboyant* magician arrived in a sequined cape with a parade of doves.",
+   "Her *flamboyant* outfit, a neon-pink suit with feathered sleeves, made her impossible to miss in the crowd.",
+   "The band's *flamboyant* lead singer slid across the stage in glittering boots."
+  ],
+  "hook": "FLAMBOYANT → FLAME + BOY: a boy dressed like a flame, bright and loud.",
+  "check": {
+   "right": "The *flamboyant* mayor rode into the parade on a golden float, waving a huge feather fan.",
+   "wrong": "The *flamboyant* accountant wore plain gray suits and spoke so quietly that few people noticed him."
+  }
+ },
+ {
+  "word": "fluctuate",
+  "pos": "verb",
+  "definition": "to rise and fall unpredictably, again and again",
+  "definitionEdited": true,
+  "synonyms": [
+   "vary",
+   "waver",
+   "swing"
+  ],
+  "antonyms": [
+   "stabilize",
+   "hold steady"
+  ],
+  "sentences": [
+   "Gas prices *fluctuate* so much that the sign at the station changes almost every week.",
+   "My mood tends to *fluctuate* during finals, swinging from confidence at breakfast to panic by lunch.",
+   "Temperatures in the desert *fluctuate* wildly: scorching by noon and freezing after dark."
+  ],
+  "hook": "FLUCTUATE → FLUCK-tu-ate: a fluke wave goes up, down, up, down.",
+  "check": {
+   "right": "Stock prices *fluctuate* daily, rising on good news and falling on bad.",
+   "wrong": "The temperature will *fluctuate* all week, staying a perfect 70 degrees every day."
+  }
+ },
+ {
+  "word": "malleable",
+  "pos": "adjective",
+  "definition": "easily shaped or bent, whether metal or a person's mind",
+  "definitionEdited": true,
+  "synonyms": [
+   "pliable",
+   "flexible",
+   "adaptable"
+  ],
+  "antonyms": [
+   "rigid",
+   "stubborn"
+  ],
+  "sentences": [
+   "Gold is so *malleable* that a jeweler can hammer it into a sheet thinner than paper.",
+   "Young children's minds are *malleable*, so the habits they learn early can last a lifetime.",
+   "Warm clay is *malleable*; once it cools and hardens, the potter can no longer reshape it."
+  ],
+  "hook": "MALLEABLE → MALLET: you can hit it with a mallet and it changes shape without breaking.",
+  "check": {
+   "right": "The blacksmith heated the iron until it was *malleable* enough to bend into a hook.",
+   "wrong": "The glass was so *malleable* that it shattered the moment it was bent."
+  }
+ },
+ {
+  "word": "gregarious",
+  "pos": "adjective",
+  "definition": "enjoying the company of others; sociable and outgoing",
+  "definitionEdited": true,
+  "synonyms": [
+   "sociable",
+   "outgoing",
+   "friendly"
+  ],
+  "antonyms": [
+   "shy",
+   "solitary"
+  ],
+  "sentences": [
+   "Unlike her quiet cousin, the *gregarious* Maya chatted with every guest at the wedding before the cake was cut.",
+   "Even at a party where she knew no one, the *gregarious* Dana soon had a circle of new friends laughing around her.",
+   "His *gregarious* nature made him the one who always organized the group trips and invited everyone."
+  ],
+  "hook": "GREGARIOUS → 'GREG' is a guy who loves a crowd: Greg-arious, always at the party.",
+  "check": {
+   "right": "The *gregarious* new student made friends within a day by talking to everyone at lunch.",
+   "wrong": "The *gregarious* hermit preferred to spend months alone in his cabin, avoiding all visitors."
+  }
+ },
+ {
+  "word": "fallacious",
+  "pos": "adjective",
+  "definition": "based on a mistaken idea or faulty reasoning, so misleading",
+  "definitionEdited": true,
+  "synonyms": [
+   "flawed",
+   "misleading",
+   "illogical"
+  ],
+  "antonyms": [
+   "sound",
+   "logical"
+  ],
+  "sentences": [
+   "The argument that 'everyone likes it, so it must be good' is *fallacious*, since popularity doesn't prove quality.",
+   "The lawyer exposed a *fallacious* claim in the report: the data did not support its conclusion at all.",
+   "It is *fallacious* to assume that because the rooster crows before sunrise, the rooster causes the sun to rise."
+  ],
+  "hook": "FALLACIOUS → it makes your argument FALL: faulty logic collapses.",
+  "check": {
+   "right": "The *fallacious* reasoning of the ad, which claimed that fewer people use a product because it works better, did not hold up.",
+   "wrong": "The *fallacious* proof was praised for its flawless logic and sturdy evidence."
+  }
+ },
+ {
+  "word": "panacea",
+  "pos": "noun",
+  "definition": "a supposed cure or solution for all problems or diseases",
+  "definitionEdited": true,
+  "synonyms": [
+   "cure-all",
+   "remedy",
+   "miracle cure"
+  ],
+  "antonyms": [
+   "poison",
+   "affliction"
+  ],
+  "sentences": [
+   "Some people treat the internet as a *panacea* for education, forgetting that students still need good teachers.",
+   "No single pill is a *panacea*; every medicine works for some conditions and fails for others.",
+   "Leaders who promise one easy *panacea* for every economic problem deserve a skeptical hearing."
+  ],
+  "hook": "PANACEA → PAN + A + CURE: 'pan-a-sea': a whole pan, a whole sea of cures in one.",
+  "check": {
+   "right": "Advertisers called the herbal tea a *panacea* for headaches, colds, and heartache alike.",
+   "wrong": "The doctor admitted the drug was a *panacea* for only one rare illness and useless for everything else."
+  }
+ },
+ {
+  "word": "obstinate",
+  "pos": "adjective",
+  "definition": "refusing to change one's mind or behavior despite good reasons",
+  "definitionEdited": true,
+  "synonyms": [
+   "stubborn",
+   "headstrong",
+   "unyielding"
+  ],
+  "antonyms": [
+   "flexible",
+   "agreeable"
+  ],
+  "sentences": [
+   "The *obstinate* mule would not budge, no matter how much the farmer pushed, coaxed, or bribed it with carrots.",
+   "Despite three engineers explaining the flaw, the *obstinate* manager insisted on keeping the original design.",
+   "My *obstinate* little brother refused to wear a coat, even as snow piled up on the porch."
+  ],
+  "hook": "OBSTINATE → 'OB-STINK-ate': he stinks at giving in.",
+  "check": {
+   "right": "The *obstinate* senator would not compromise, even after every reasonable offer.",
+   "wrong": "The *obstinate* student changed her mind at once whenever someone offered a better idea."
+  }
+ },
+ {
+  "word": "abdicate",
+  "pos": "verb",
+  "definition": "to formally give up a throne, high office, or responsibility",
+  "definitionEdited": true,
+  "synonyms": [
+   "resign",
+   "relinquish",
+   "step down"
+  ],
+  "antonyms": [
+   "assume",
+   "seize"
+  ],
+  "sentences": [
+   "The aging king chose to *abdicate* in favor of his daughter, handing over the crown at a quiet ceremony.",
+   "A parent who lets the kids set every rule has chosen to *abdicate* the role of being in charge.",
+   "If the captain were to *abdicate* his duty during the storm, the crew would be left without any leadership."
+  ],
+  "hook": "ABDICATE → AB + DICTATE: you no longer get to dictate; you give it away.",
+  "check": {
+   "right": "The prime minister had to *abdicate* his post after the scandal and leave office.",
+   "wrong": "The new queen will *abdicate* the throne tomorrow by taking the crown in a grand coronation."
+  }
+ },
+ {
+  "word": "dispassionate",
+  "pos": "adjective",
+  "definition": "calm and fair, not swayed by personal feelings",
+  "definitionEdited": true,
+  "synonyms": [
+   "impartial",
+   "objective",
+   "neutral"
+  ],
+  "antonyms": [
+   "biased",
+   "emotional"
+  ],
+  "sentences": [
+   "A good judge stays *dispassionate*, weighing the evidence rather than reacting to the crowd's anger.",
+   "The scientist gave a *dispassionate* report of the failed trial, listing the facts without blame or excuses.",
+   "Refereeing his own brother's game was hard, but he remained *dispassionate* and called every foul fairly."
+  ],
+  "hook": "DISPASSIONATE → DIS + PASSION: without passion; feelings off, fairness on.",
+  "check": {
+   "right": "As a *dispassionate* observer, the reporter described both sides of the dispute without taking sides.",
+   "wrong": "Furious about the loss, the *dispassionate* fan screamed and threw his cup at the field."
+  }
+ },
+ {
+  "word": "attenuate",
+  "pos": "verb",
+  "definition": "to weaken or reduce in strength, force, or amount",
+  "definitionEdited": true,
+  "synonyms": [
+   "weaken",
+   "diminish",
+   "lessen"
+  ],
+  "antonyms": [
+   "strengthen",
+   "intensify"
+  ],
+  "sentences": [
+   "Thick curtains *attenuate* the street noise, so the bedroom stays quiet even at rush hour.",
+   "Over a long distance, a radio signal will *attenuate* until it fades into static.",
+   "Medicines can *attenuate* a virus so that a vaccine trains the body without making it sick."
+  ],
+  "hook": "ATTENUATE → 'a-TEN-you-ate': ten becomes two; it thins out.",
+  "check": {
+   "right": "Distance will *attenuate* the sound of the siren until it is barely audible.",
+   "wrong": "Adding more speakers will *attenuate* the music and make it twice as powerful."
+  }
+ },
+ {
+  "word": "ostracize",
+  "pos": "verb",
+  "definition": "to deliberately exclude someone from a group, treating them as an outcast",
+  "definitionEdited": true,
+  "synonyms": [
+   "exclude",
+   "shun",
+   "banish"
+  ],
+  "antonyms": [
+   "welcome",
+   "include"
+  ],
+  "sentences": [
+   "After he leaked the team's secret plan, his teammates would *ostracize* him, sitting elsewhere and ignoring every message.",
+   "In ancient Athens, citizens could vote to *ostracize* a leader, sending him into exile for ten years.",
+   "No one should *ostracize* a classmate for being new; a simple hello costs nothing."
+  ],
+  "hook": "OSTRACIZE → OSTRICH: everyone turns away and sticks their head in the sand rather than look at you.",
+  "check": {
+   "right": "The group chose to *ostracize* the cheater by refusing to speak to him for weeks.",
+   "wrong": "The club decided to *ostracize* its newest member by inviting her to every event."
+  }
+ },
+ {
+  "word": "dilettante",
+  "pos": "noun",
+  "definition": "someone who dabbles in an art or subject without serious commitment or skill",
+  "definitionEdited": true,
+  "synonyms": [
+   "amateur",
+   "dabbler",
+   "hobbyist"
+  ],
+  "antonyms": [
+   "expert",
+   "professional"
+  ],
+  "sentences": [
+   "Having tried painting, pottery, and piano in a single year, he was a *dilettante* who never practiced any of them long enough to improve.",
+   "The critic dismissed the novelist as a *dilettante* whose casual plots showed no real craft.",
+   "Unlike the lifelong cellist, the *dilettante* only hummed along at concerts and never studied music in depth."
+  ],
+  "hook": "DILETTANTE → 'dilly-dally ant': an ant that dallies in every hobby, never serious about one.",
+  "check": {
+   "right": "The *dilettante* sampled a dozen hobbies, never staying with any long enough to master it.",
+   "wrong": "The *dilettante* spent forty years perfecting her craft and became the nation's top violinist."
+  }
+ },
+ {
+  "word": "compunction",
+  "pos": "noun",
+  "definition": "a pang of guilt or uneasy conscience about doing something wrong",
+  "definitionEdited": true,
+  "synonyms": [
+   "remorse",
+   "guilt",
+   "regret"
+  ],
+  "antonyms": [
+   "shamelessness",
+   "indifference"
+  ],
+  "sentences": [
+   "He felt no *compunction* about copying her homework, even though she had trusted him.",
+   "The thief showed no *compunction* when he took the old man's wallet, and he laughed as he fled.",
+   "A sudden *compunction* struck her after the cruel joke, and she hurried to apologize."
+  ],
+  "hook": "COM + PUNCT: 'punct' means prick, as in puncture. Compunction is a small puncture of guilt in your conscience.",
+  "check": {
+   "right": "She felt a twinge of *compunction* after snapping at her sister and quickly apologized.",
+   "wrong": "He felt great *compunction* after winning the race, celebrating his proud victory with a smile."
+  }
+ },
+ {
+  "word": "abrogate",
+  "pos": "verb",
+  "definition": "to officially cancel or end a law, treaty, or agreement",
+  "definitionEdited": true,
+  "synonyms": [
+   "repeal",
+   "annul",
+   "revoke"
+  ],
+  "antonyms": [
+   "enact",
+   "uphold"
+  ],
+  "sentences": [
+   "The new government voted to *abrogate* the old treaty, which ended the alliance on the spot.",
+   "A king could *abrogate* any law by decree, so no rule was safe from his pen.",
+   "If one nation breaks the terms, the other may *abrogate* the whole agreement and walk away."
+  ],
+  "hook": "AB + ROGATE: 'ab' means away and 'rogare' means to propose a law (as in interrogate). Abrogate = vote a law away.",
+  "check": {
+   "right": "The council voted to *abrogate* the outdated curfew law, which ended it completely.",
+   "wrong": "The council voted to *abrogate* a new law by passing it unanimously and putting it into force."
+  }
+ }
+]

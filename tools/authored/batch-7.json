@@ -1,0 +1,610 @@
+[
+ {
+  "word": "devoid",
+  "pos": "adjective",
+  "definition": "completely without something that would normally be present",
+  "definitionEdited": true,
+  "synonyms": [
+   "empty",
+   "bare",
+   "lacking"
+  ],
+  "antonyms": [
+   "full",
+   "rich"
+  ],
+  "sentences": [
+   "The desert canyon was *devoid* of life: no birds, no shrubs, not even a lizard on the rocks.",
+   "Her essay was polished but *devoid* of any original idea, so the teacher wrote 'Where is your argument?' at the top.",
+   "After the glitch wiped the server, the folder was *devoid* of files, a blank window with nothing inside."
+  ],
+  "hook": "DEVOID → 'de-void': the void has taken everything out, so nothing is left.",
+  "check": {
+   "right": "The abandoned mall was *devoid* of shoppers, and our footsteps echoed in the hall.",
+   "wrong": "The buffet table was *devoid* of food, piled high with every dish imaginable."
+  }
+ },
+ {
+  "word": "esoteric",
+  "pos": "adjective",
+  "definition": "understood by or meant for only a small group with specialized knowledge",
+  "definitionEdited": true,
+  "synonyms": [
+   "obscure",
+   "arcane",
+   "abstruse"
+  ],
+  "antonyms": [
+   "common",
+   "popular"
+  ],
+  "sentences": [
+   "Her *esoteric* hobby, restoring antique telegraph keys, left most classmates baffled, though a few collectors understood at once.",
+   "The physicist's talk was so *esoteric* that only the six specialists in the front row could follow the equations.",
+   "Unlike the mainstream sports stars everyone knows, the champion of that *esoteric* board game is famous only within a tiny online community."
+  ],
+  "hook": "ESOTERIC → 'ESO-teric': 'Eh, so terrific!' says the tiny club that gets the inside joke; nobody else does.",
+  "check": {
+   "right": "The seminar on medieval tax law was too *esoteric* for a general audience.",
+   "wrong": "The pop song was so *esoteric* that every radio station played it all day."
+  }
+ },
+ {
+  "word": "ambiguous",
+  "pos": "adjective",
+  "definition": "having more than one possible meaning, so it is unclear what is intended",
+  "definitionEdited": true,
+  "synonyms": [
+   "unclear",
+   "vague",
+   "equivocal"
+  ],
+  "antonyms": [
+   "clear",
+   "definite"
+  ],
+  "sentences": [
+   "The sign said 'Fine for parking,' an *ambiguous* message: was parking fine, or would you be fined?",
+   "Her text, 'We should talk sometime,' was *ambiguous*, and I spent an hour wondering whether she was angry or just friendly.",
+   "Because the treaty's wording was *ambiguous*, each country read it in the way that best suited its own interests."
+  ],
+  "hook": "AMBIGUOUS → 'ambi' means both: it can go both ways, like an ambidextrous hand.",
+  "check": {
+   "right": "The ending of the film was *ambiguous*; viewers argued over whether the hero survived.",
+   "wrong": "The instructions were so *ambiguous* that every step was spelled out in perfect detail."
+  }
+ },
+ {
+  "word": "concede",
+  "pos": "verb",
+  "definition": "to admit, often reluctantly, that something is true or that you have lost",
+  "definitionEdited": true,
+  "synonyms": [
+   "admit",
+   "acknowledge",
+   "yield"
+  ],
+  "antonyms": [
+   "deny",
+   "dispute"
+  ],
+  "sentences": [
+   "After hours of debate, Maya had to *concede* that her opponent's statistics were more accurate than hers.",
+   "With only seconds left and no timeouts, the coach decided to *concede* the game and shake hands with the other team.",
+   "Scientists were slow to *concede* that the old theory had failed, even after the new evidence kept piling up."
+  ],
+  "hook": "CONCEDE → 'con-SEED': you give up your seed of an argument and let the other side win.",
+  "check": {
+   "right": "I must *concede* that you were right about the shortcut; it really was faster.",
+   "wrong": "The champion refused to *concede* the trophy by proudly lifting it over her head."
+  }
+ },
+ {
+  "word": "lavish",
+  "pos": "adjective",
+  "definition": "given or spent in great, even excessive, amounts; richly abundant",
+  "definitionEdited": true,
+  "synonyms": [
+   "extravagant",
+   "opulent",
+   "plentiful"
+  ],
+  "antonyms": [
+   "frugal",
+   "meager",
+   "modest"
+  ],
+  "sentences": [
+   "Instead of a simple dinner, the host threw a *lavish* banquet with ice sculptures, live music and seven courses.",
+   "The movie's *lavish* costumes, each covered in hand-sewn jewels, cost more than the whole school's yearly budget.",
+   "Unlike our modest apartment, her uncle's *lavish* mansion had a ballroom, two pools and a fountain in the lobby."
+  ],
+  "hook": "LAVISH → 'lava-ish': money pouring out like flowing lava, hot and everywhere.",
+  "check": {
+   "right": "For her birthday he planned a *lavish* party, complete with a live band and a chocolate fountain.",
+   "wrong": "The family lived a *lavish* life, counting every penny and eating only plain rice."
+  }
+ },
+ {
+  "word": "arid",
+  "pos": "adjective",
+  "definition": "extremely dry because there is very little rain; barren",
+  "definitionEdited": true,
+  "synonyms": [
+   "dry",
+   "parched",
+   "desert-like"
+  ],
+  "antonyms": [
+   "wet",
+   "lush",
+   "humid"
+  ],
+  "sentences": [
+   "In the *arid* region, it might not rain for two years, and the riverbeds are cracked like old pottery.",
+   "Cacti thrive in the *arid* climate where other plants would shrivel within days.",
+   "Unlike the green, misty coast, the inland valley was an *arid* land of dust, sagebrush and cracked creek beds."
+  ],
+  "hook": "ARID → 'a RID of water': the land has been rid of all its water.",
+  "check": {
+   "right": "Farmers struggled to grow wheat in the *arid* plains after three rainless summers.",
+   "wrong": "The rainforest was *arid*, with daily downpours soaking every leaf."
+  },
+  "altSenses": [
+   {
+    "definition": "lacking interest and imagination, dull and lifeless",
+    "sentence": "The textbook chapter was so *arid*, just dates and names with no stories, that half the class fell asleep before page three.",
+    "avoid": [
+     "vapid",
+     "prosaic",
+     "banal",
+     "mundane",
+     "tedious"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "oblivious",
+  "pos": "adjective",
+  "definition": "not aware of what is going on around you",
+  "definitionEdited": true,
+  "synonyms": [
+   "unaware",
+   "unmindful",
+   "heedless"
+  ],
+  "antonyms": [
+   "aware",
+   "alert",
+   "mindful"
+  ],
+  "sentences": [
+   "Headphones on and eyes glued to her phone, she was *oblivious* to the bus pulling away without her.",
+   "The toddler was *oblivious* to the chaos around him and kept stacking blocks while the party exploded into noise.",
+   "Absorbed in his video game, my brother stayed *oblivious* to the smoke alarm shrieking in the kitchen."
+  ],
+  "hook": "OBLIVIOUS → 'oblivion': your attention has drifted off into a blank, and the world goes by unnoticed.",
+  "check": {
+   "right": "He was *oblivious* to the teacher's stare as he doodled in his notebook.",
+   "wrong": "She was *oblivious* of the loud noise, so she jumped up and shouted at everyone to be quiet."
+  }
+ },
+ {
+  "word": "conscientious",
+  "pos": "adjective",
+  "definition": "careful and thorough in doing your work and meeting your duties",
+  "definitionEdited": true,
+  "synonyms": [
+   "diligent",
+   "careful",
+   "thorough"
+  ],
+  "antonyms": [
+   "careless",
+   "sloppy",
+   "negligent"
+  ],
+  "sentences": [
+   "A *conscientious* lab partner, Jonah rechecked every measurement twice and never turned in a report with a missing label.",
+   "Unlike the sloppy intern who skipped steps, the *conscientious* new hire followed every item on the safety checklist.",
+   "The *conscientious* babysitter wrote down each feeding time and left detailed notes for the parents."
+  ],
+  "hook": "CONSCIENTIOUS → 'conscience' plus 'ious': your conscience makes you do the job right.",
+  "check": {
+   "right": "She is a *conscientious* student who checks her work and turns everything in on time.",
+   "wrong": "He was a *conscientious* worker who often ignored his tasks and left jobs unfinished."
+  }
+ },
+ {
+  "word": "rudimentary",
+  "pos": "adjective",
+  "definition": "very basic or simple; not yet fully developed",
+  "definitionEdited": true,
+  "synonyms": [
+   "basic",
+   "simple",
+   "primitive"
+  ],
+  "antonyms": [
+   "advanced",
+   "sophisticated",
+   "complex"
+  ],
+  "sentences": [
+   "Her *rudimentary* French, just 'hello' and 'thank you,' got her through the airport but not the restaurant menu.",
+   "The first airplanes had only *rudimentary* controls, a few levers and wires compared with today's cockpits full of screens.",
+   "Before building the full game, the team made a *rudimentary* prototype out of paper and sticky notes."
+  ],
+  "hook": "RUDIMENTARY → 'rude-i-mentary': rude, crude and just the first draft.",
+  "check": {
+   "right": "The shelter was a *rudimentary* tent of sticks and a tarp, enough for one night.",
+   "wrong": "The surgeon performed a *rudimentary* operation requiring years of training and cutting-edge machines."
+  }
+ },
+ {
+  "word": "inert",
+  "pos": "adjective",
+  "definition": "not moving or reacting; lacking the power to act or change",
+  "definitionEdited": true,
+  "synonyms": [
+   "motionless",
+   "inactive",
+   "still"
+  ],
+  "antonyms": [
+   "active",
+   "dynamic",
+   "lively"
+  ],
+  "sentences": [
+   "After the all-night study session, he lay *inert* on the couch and did not even lift a finger for the remote.",
+   "Helium is an *inert* gas: it does not burn or react with other chemicals, which is why balloons can safely use it.",
+   "The pond was an *inert* sheet of green; no fish stirred and no breeze rippled the surface."
+  ],
+  "hook": "INERT → 'in-ert': stuck IN place, like an inner tube that sits there doing nothing.",
+  "check": {
+   "right": "The boulder sat *inert* in the field until a bulldozer finally pushed it.",
+   "wrong": "The *inert* puppy zoomed around the yard, chasing every leaf and barking at the wind."
+  }
+ },
+ {
+  "word": "insatiable",
+  "pos": "adjective",
+  "definition": "wanting more and more, and never able to be fully satisfied",
+  "definitionEdited": true,
+  "synonyms": [
+   "unquenchable",
+   "voracious",
+   "ravenous"
+  ],
+  "antonyms": [
+   "satisfied",
+   "content"
+  ],
+  "sentences": [
+   "Her *insatiable* curiosity meant she asked 'why?' after every answer, and no explanation ever seemed to be enough.",
+   "Even after three helpings, the hiker's *insatiable* hunger had him eyeing the last pancake on the table.",
+   "The emperor's *insatiable* greed drove him to conquer one kingdom after another, never content with what he held."
+  ],
+  "hook": "INSATIABLE → 'in-SAY-shable': you can't SAY 'enough!', so you can never be satisfied.",
+  "check": {
+   "right": "He had an *insatiable* appetite for books and finished each one in a day, hungry for the next.",
+   "wrong": "After a huge dinner she felt *insatiable* and refused even a bite of dessert."
+  }
+ },
+ {
+  "word": "expedient",
+  "pos": "adjective",
+  "definition": "convenient and practical for a purpose, even if not the most fair or principled choice",
+  "definitionEdited": true,
+  "synonyms": [
+   "practical",
+   "convenient",
+   "advantageous"
+  ],
+  "antonyms": [
+   "impractical",
+   "disadvantageous"
+  ],
+  "sentences": [
+   "Copying a friend's homework was *expedient*, since it saved time that night, but it was hardly honest.",
+   "The mayor chose the *expedient* fix of patching the bridge, though a full rebuild would have been wiser in the long run.",
+   "It was *expedient* for the company to blame the weather rather than admit its own mistake."
+  ],
+  "hook": "EXPEDIENT → 'expedite': speeds things along, whether or not it's the best way.",
+  "check": {
+   "right": "Taking the highway was the *expedient* choice, since it was fastest even though it cost a toll.",
+   "wrong": "The principal made the *expedient* decision to spend a year carefully studying every option."
+  },
+  "altSenses": [
+   {
+    "definition": "a convenient means of reaching a goal, often a temporary fix",
+    "sentence": "With the river rising, stacking sandbags was a hasty *expedient* until engineers could build a proper levee.",
+    "pos": "noun",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "didactic",
+  "pos": "adjective",
+  "definition": "meant to teach a lesson, often in a preachy or lecturing way",
+  "definitionEdited": true,
+  "synonyms": [
+   "preachy",
+   "moralizing",
+   "instructive"
+  ],
+  "antonyms": [
+   "entertaining",
+   "subtle"
+  ],
+  "sentences": [
+   "The cartoon was so *didactic* that every episode ended with a character explaining the moral of the story in slow detail.",
+   "My uncle's *didactic* tone turned every family dinner into a lecture on saving money and standing up straight.",
+   "Critics said the novel was too *didactic*, more a sermon on honesty than a story with real characters."
+  ],
+  "hook": "DIDACTIC → 'DIE-dactic': you'll die of boredom while being taught a lesson.",
+  "check": {
+   "right": "The poem was *didactic*, ending with a clear moral about the rewards of hard work.",
+   "wrong": "The comedian's *didactic* jokes were so wild and nonsensical that the audience could not follow."
+  }
+ },
+ {
+  "word": "despondent",
+  "pos": "adjective",
+  "definition": "feeling deep discouragement and loss of hope",
+  "definitionEdited": true,
+  "synonyms": [
+   "dejected",
+   "downhearted",
+   "hopeless"
+  ],
+  "antonyms": [
+   "hopeful",
+   "cheerful",
+   "optimistic"
+  ],
+  "sentences": [
+   "After the third rejection letter, Lena felt *despondent* and began to wonder whether she would ever get in anywhere.",
+   "The *despondent* team sat silently in the locker room, certain the season was lost and nothing could change it.",
+   "He had been cheerful all spring, but when the flood destroyed his garden, he became *despondent* and stopped trying to replant."
+  ],
+  "hook": "DESPONDENT → 'despond' sounds like 'down in the pond': sunk down with no hope.",
+  "check": {
+   "right": "She was *despondent* after losing the final, staring at the floor and refusing to talk.",
+   "wrong": "He was *despondent* about the news, jumping for joy and telling everyone the good result."
+  }
+ },
+ {
+  "word": "ponderous",
+  "pos": "adjective",
+  "definition": "heavy and slow-moving; dull and labored because of weight or length",
+  "definitionEdited": true,
+  "synonyms": [
+   "lumbering",
+   "heavy",
+   "plodding"
+  ],
+  "antonyms": [
+   "nimble",
+   "light",
+   "graceful"
+  ],
+  "sentences": [
+   "The elephant took *ponderous* steps across the clearing, each one shaking the ground and moving it only a few feet.",
+   "Her *ponderous* speech, packed with long sentences and endless qualifications, put half the audience to sleep.",
+   "Unlike the quick, witty articles online, the professor's *ponderous* book plodded through four hundred pages of dense argument."
+  ],
+  "hook": "PONDEROUS → 'pond-er-ous': a heavy hippo sloshing slowly through a pond.",
+  "check": {
+   "right": "The *ponderous* freight train crept up the hill at a walking pace.",
+   "wrong": "The gymnast's *ponderous* routine was quick, light and full of graceful leaps."
+  }
+ },
+ {
+  "word": "conciliatory",
+  "pos": "adjective",
+  "definition": "meant to calm anger and win agreement by being willing to give ground",
+  "definitionEdited": true,
+  "synonyms": [
+   "peacemaking",
+   "accommodating",
+   "appeasing"
+  ],
+  "antonyms": [
+   "hostile",
+   "stubborn",
+   "combative"
+  ],
+  "sentences": [
+   "After the shouting match, Dara sent a *conciliatory* message offering to split the cost and apologizing for her tone.",
+   "The prime minister struck a *conciliatory* tone in her speech, offering to compromise to end the long strike.",
+   "Instead of fighting back, the coach gave a *conciliatory* nod and said, 'Let's find a schedule that works for everyone.'"
+  ],
+  "hook": "CONCILIATORY → 'con-CILL-iatory': a 'con-sealing' of the peace, sealing the quarrel shut.",
+  "check": {
+   "right": "His *conciliatory* gesture, offering to share the project credit, eased the tension in the room.",
+   "wrong": "She gave a *conciliatory* reply, insisting she would never compromise and demanding an apology."
+  }
+ },
+ {
+  "word": "espouse",
+  "pos": "verb",
+  "definition": "to publicly support or adopt a cause, belief or idea",
+  "definitionEdited": true,
+  "synonyms": [
+   "champion",
+   "adopt",
+   "support"
+  ],
+  "antonyms": [
+   "reject",
+   "oppose",
+   "renounce"
+  ],
+  "sentences": [
+   "The young senator chose to *espouse* clean energy, giving speeches on the issue in every town she visited.",
+   "Many philosophers of the era came to *espouse* the idea that all people are born equal, and wrote books defending it.",
+   "Our club will not *espouse* any political party; instead, we stay neutral and let members speak for themselves."
+  ],
+  "hook": "ESPOUSE → sounds like 'spouse': you marry an idea and stick with it publicly.",
+  "check": {
+   "right": "She continued to *espouse* recycling, pushing the school to add bins in every hallway.",
+   "wrong": "He decided to *espouse* the proposal by loudly voting against it and calling it a mistake."
+  }
+ },
+ {
+  "word": "ameliorate",
+  "pos": "verb",
+  "definition": "to make a bad or poor situation better",
+  "definitionEdited": true,
+  "synonyms": [
+   "improve",
+   "better",
+   "remedy"
+  ],
+  "antonyms": [
+   "worsen",
+   "aggravate"
+  ],
+  "sentences": [
+   "The city planted trees and built shade shelters to *ameliorate* the heat in its crowded downtown.",
+   "A new tutoring program helped *ameliorate* the students' low test scores, raising averages by twenty points in a year.",
+   "Volunteers arrived with food and blankets, hoping to *ameliorate* the hardships of families left without power after the storm."
+  ],
+  "hook": "AMELIORATE → 'a-MEAL-yo-rate': a hot meal makes a bad day better.",
+  "check": {
+   "right": "Adding a ramp helped *ameliorate* the access problems at the old library.",
+   "wrong": "The new policy was meant to *ameliorate* the drought by cutting off all the water to farms."
+  }
+ },
+ {
+  "word": "pecuniary",
+  "pos": "adjective",
+  "definition": "relating to or consisting of money",
+  "definitionEdited": true,
+  "synonyms": [
+   "financial",
+   "monetary",
+   "fiscal"
+  ],
+  "antonyms": [
+   "nonfinancial",
+   "unpaid"
+  ],
+  "sentences": [
+   "He had no *pecuniary* motive for volunteering; he wanted no pay, only the experience of helping the shelter.",
+   "The judge ruled that the company owed the family *pecuniary* damages, a sum of cash to make up for the lost wages.",
+   "Her *pecuniary* troubles, with rent due and an empty bank account, kept her awake at night."
+  ],
+  "hook": "PECUNIARY → 'pecu' once meant cattle, ancient wealth; think 'pea-queue-nary': a queue of coins.",
+  "check": {
+   "right": "The scholarship covered all her *pecuniary* needs, from tuition to textbooks.",
+   "wrong": "The museum's *pecuniary* treasures were its oldest paintings, valued for their beauty and history."
+  }
+ },
+ {
+  "word": "platitude",
+  "pos": "noun",
+  "definition": "a dull, overused remark presented as if it were wise or fresh",
+  "definitionEdited": true,
+  "synonyms": [
+   "cliche",
+   "bromide",
+   "banality"
+  ],
+  "antonyms": [
+   "insight",
+   "original idea"
+  ],
+  "sentences": [
+   "When I failed the test, my cousin offered only a *platitude*, 'Everything happens for a reason,' which comforted nobody.",
+   "The graduation speech was a string of tired lines like 'follow your dreams,' each one a *platitude* with nothing new to say.",
+   "Instead of a real plan for fixing the roads, the candidate offered a *platitude* about 'working together for a better tomorrow.'"
+  ],
+  "hook": "PLATITUDE → 'flat-itude': a flat, lifeless remark with no fizz.",
+  "check": {
+   "right": "Saying 'Time heals all wounds' felt like a *platitude* to someone grieving.",
+   "wrong": "The scientist's groundbreaking discovery was hailed as a *platitude* that changed her field forever."
+  }
+ },
+ {
+  "word": "histrionic",
+  "pos": "adjective",
+  "definition": "overly dramatic and theatrical in a way that seems fake",
+  "definitionEdited": true,
+  "synonyms": [
+   "theatrical",
+   "melodramatic",
+   "overdramatic"
+  ],
+  "antonyms": [
+   "restrained",
+   "understated",
+   "calm"
+  ],
+  "sentences": [
+   "When he stubbed his toe, his *histrionic* groaning and clutching of his chest made the whole cafeteria turn to stare.",
+   "Her *histrionic* sigh and hand pressed to her forehead made a small delay sound like a tragedy.",
+   "Unlike her calm, matter-of-fact brother, the *histrionic* toddler wailed on the floor over a broken cracker."
+  ],
+  "hook": "HISTRIONIC → 'history-onic': a drama queen who treats every moment as a history-making stage scene.",
+  "check": {
+   "right": "His *histrionic* display, fainting onto the couch over a minor scratch, fooled no one.",
+   "wrong": "The judge's *histrionic* ruling was quiet, plain and carefully free of any emotion."
+  }
+ },
+ {
+  "word": "ingratiate",
+  "pos": "verb",
+  "definition": "to win someone's favor by flattering or trying hard to please them",
+  "definitionEdited": true,
+  "synonyms": [
+   "flatter",
+   "curry favor",
+   "charm"
+  ],
+  "antonyms": [
+   "alienate",
+   "offend"
+  ],
+  "sentences": [
+   "The new intern tried to *ingratiate* herself with the boss by laughing at every joke and bringing coffee every morning.",
+   "Hoping to *ingratiate* himself with the team captain, he praised every play and offered to carry the gear.",
+   "She tried to *ingratiate* herself with the judges by complimenting their taste, but they saw through the flattery."
+  ],
+  "hook": "INGRATIATE → 'in-GRACE-iate': you try to get into someone's good graces.",
+  "check": {
+   "right": "He worked to *ingratiate* himself with his new classmates by sharing snacks and praising their jokes.",
+   "wrong": "She tried to *ingratiate* herself with her rival by insulting her and spreading rumors."
+  }
+ },
+ {
+  "word": "impugn",
+  "pos": "verb",
+  "definition": "to challenge or attack someone's honesty, motives or the truth of a claim",
+  "definitionEdited": true,
+  "synonyms": [
+   "challenge",
+   "question",
+   "attack"
+  ],
+  "antonyms": [
+   "defend",
+   "support",
+   "praise"
+  ],
+  "sentences": [
+   "The lawyer tried to *impugn* the witness by pointing out that he had lied under oath twice before.",
+   "Rather than answer the criticism, the mayor chose to *impugn* the reporter's motives, hinting that she was paid to write lies.",
+   "Fans began to *impugn* the referee's honesty after he made three clearly wrong calls in the closing minutes."
+  ],
+  "hook": "IMPUGN → from Latin 'pugnus,' fist: you throw verbal punches at someone's honesty.",
+  "check": {
+   "right": "It is unfair to *impugn* her honesty just because she disagreed with the committee.",
+   "wrong": "The team captain stood up to *impugn* the new player, welcoming him warmly and praising his skills."
+  }
+ }
+]

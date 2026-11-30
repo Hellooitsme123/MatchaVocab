@@ -1,0 +1,695 @@
+[
+  {
+    "word": "pusillanimous",
+    "pos": "adjective",
+    "definition": "shamefully lacking courage; timid when bravery is needed",
+    "definitionEdited": true,
+    "synonyms": [
+      "cowardly",
+      "timid",
+      "fearful"
+    ],
+    "antonyms": [
+      "brave",
+      "courageous"
+    ],
+    "sentences": [
+      "While his teammates stood up to the bully, the *pusillanimous* captain hid in the locker room and pretended not to hear the shouting.",
+      "The senator's *pusillanimous* refusal to vote on the bill, for fear of angering anyone, disappointed the voters who had trusted him.",
+      "Instead of admitting the mistake, the *pusillanimous* manager blamed an intern and ran from the angry client."
+    ],
+    "hook": "PUSILLANIMOUS → 'pussy-cat' mixed with 'animal': a scaredy-cat animal hiding under the couch.",
+    "check": {
+      "right": "It was *pusillanimous* of him to let a friend take the blame just to avoid an awkward talk with the principal.",
+      "wrong": "The *pusillanimous* firefighter charged into the burning building without a second thought and rescued three people."
+    }
+  },
+  {
+    "word": "recalcitrant",
+    "pos": "adjective",
+    "definition": "stubbornly refusing to obey or cooperate, even when ordered to",
+    "definitionEdited": true,
+    "synonyms": [
+      "defiant",
+      "unruly",
+      "disobedient"
+    ],
+    "antonyms": [
+      "obedient",
+      "compliant"
+    ],
+    "sentences": [
+      "The *recalcitrant* toddler clamped her mouth shut and shook her head at every spoonful, no matter how her father begged.",
+      "Despite three warnings from the coach, the *recalcitrant* player kept ignoring the team rules and showing up late.",
+      "The *recalcitrant* mule planted its hooves in the dirt and would not move, however hard the farmer pulled the rope."
+    ],
+    "hook": "RECALCITRANT → 'recall-sit-trant': you recall him to the line, but he just sits and won't budge.",
+    "check": {
+      "right": "The *recalcitrant* committee member ignored every instruction from the chair and voted against each proposal out of spite.",
+      "wrong": "The *recalcitrant* student eagerly followed every direction and thanked the teacher for the clear rules."
+    }
+  },
+  {
+    "word": "penurious",
+    "pos": "adjective",
+    "definition": "extremely poor, lacking the money to cover basic needs",
+    "definitionEdited": true,
+    "synonyms": [
+      "impoverished",
+      "destitute",
+      "needy"
+    ],
+    "antonyms": [
+      "wealthy",
+      "affluent"
+    ],
+    "sentences": [
+      "The *penurious* family shared a single cold room, skipping meals some weeks because the rent left almost nothing for food.",
+      "After the factory closed, many families in the town were left *penurious*, unable to pay for food or heating oil.",
+      "Born into a *penurious* household, she wore her brother's old shoes and dreamed of a life where bills no longer frightened her."
+    ],
+    "hook": "PENURIOUS → 'pen-jury-us': a pen with no ink and a wallet with no pennies.",
+    "check": {
+      "right": "The *penurious* student lived on instant noodles for months because he could barely scrape together rent.",
+      "wrong": "The *penurious* family had so much money that they vacationed abroad every month."
+    },
+    "altSenses": [
+      {
+        "definition": "stingy, unwilling to spend money even when well off",
+        "sentence": "The *penurious* shopkeeper counted every paperclip and refused his staff a holiday bonus, despite a bank account bursting with savings.",
+        "avoid": [
+          "parsimonious",
+          "frugal"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "dilatory",
+    "pos": "adjective",
+    "definition": "slow to act; tending to delay or put things off",
+    "definitionEdited": true,
+    "synonyms": [
+      "slow",
+      "tardy",
+      "sluggish"
+    ],
+    "antonyms": [
+      "prompt",
+      "speedy"
+    ],
+    "sentences": [
+      "Her *dilatory* approach to homework meant she started the ten-page essay at midnight, the night before it was due.",
+      "The *dilatory* contractor kept promising to finish the kitchen next week, and then next week again, for six months.",
+      "Unlike his punctual brother, who answered every email in minutes, Leo was *dilatory*, replying only after the deadline had passed."
+    ],
+    "hook": "DILATORY → 'dilly-dally-ory': dilly-dallying until the deadline.",
+    "check": {
+      "right": "The council's *dilatory* tactics, endless postponements and new studies, kept the new bridge from ever being started.",
+      "wrong": "The *dilatory* clerk processed every form within seconds and cleared the whole line in minutes."
+    }
+  },
+  {
+    "word": "ingenuous",
+    "pos": "adjective",
+    "definition": "innocently honest and open, with no hidden motives; childlike in trust",
+    "definitionEdited": true,
+    "synonyms": [
+      "naive",
+      "artless",
+      "innocent",
+      "trusting"
+    ],
+    "antonyms": [
+      "sly",
+      "worldly"
+    ],
+    "sentences": [
+      "The *ingenuous* new intern told the CEO exactly what he thought of the plan, never guessing that anyone might be offended.",
+      "Her *ingenuous* smile and wide-eyed questions made the street vendor laugh; she clearly had no idea how to haggle.",
+      "Unlike his scheming cousins, young Pip was *ingenuous*: he believed every promise made to him and hid nothing himself."
+    ],
+    "hook": "INGENUOUS → 'in-GEN-you-us': born with a genuine, open face and nothing to hide.",
+    "check": {
+      "right": "His *ingenuous* belief that the stranger online really was a prince cost him two hundred dollars.",
+      "wrong": "The *ingenuous* con artist cleverly tricked the whole town with a web of elaborate lies."
+    }
+  },
+  {
+    "word": "obdurate",
+    "pos": "adjective",
+    "definition": "stubbornly hard-hearted, refusing to change one's mind or feel pity",
+    "definitionEdited": true,
+    "synonyms": [
+      "stubborn",
+      "unyielding",
+      "hardhearted"
+    ],
+    "antonyms": [
+      "flexible",
+      "compassionate"
+    ],
+    "sentences": [
+      "The jury wept as the widow pleaded for mercy, but the *obdurate* judge simply repeated the harshest sentence.",
+      "Even after the evidence proved her wrong, the *obdurate* mayor refused to reverse her decision or hear another appeal.",
+      "The *obdurate* tyrant ignored the starving crowds outside his palace and kept raising taxes."
+    ],
+    "hook": "OBDURATE → 'ob-DURE-it': hard as a rock; his heart is DURable stone.",
+    "check": {
+      "right": "Both sides begged him to compromise, but the *obdurate* owner would not change a single word of his offer.",
+      "wrong": "The *obdurate* baby slept soundly through the thunderstorm and never even stirred."
+    }
+  },
+  {
+    "word": "officious",
+    "pos": "adjective",
+    "definition": "overly eager to give orders or advice nobody asked for",
+    "definitionEdited": true,
+    "synonyms": [
+      "meddlesome",
+      "interfering",
+      "bossy"
+    ],
+    "antonyms": [
+      "unobtrusive",
+      "reserved"
+    ],
+    "sentences": [
+      "The *officious* hall monitor followed us down the corridor, correcting our posture and reminding us of rules no one had mentioned.",
+      "Mara just wanted to quietly return a book, but the *officious* clerk insisted on rearranging her bag and lecturing her about the proper way to fill out the slip.",
+      "An *officious* neighbor kept 'helping' by rewriting my parking sign, sorting my recycling, and telling me how to raise my dog."
+    ],
+    "hook": "OFFICIOUS → 'office-ious': the self-appointed office boss who bosses everyone, even the visitors.",
+    "check": {
+      "right": "The *officious* waiter kept hovering, refilling water we hadn't finished and telling us what to order.",
+      "wrong": "The *officious* librarian helpfully answered our question when we asked and left us alone afterward."
+    }
+  },
+  {
+    "word": "diffident",
+    "pos": "adjective",
+    "definition": "shy and lacking confidence in oneself, hesitant to speak up",
+    "definitionEdited": true,
+    "synonyms": [
+      "shy",
+      "timid",
+      "bashful"
+    ],
+    "antonyms": [
+      "confident",
+      "bold"
+    ],
+    "sentences": [
+      "The *diffident* new student sat in the back row and only whispered her answer when the teacher called on her.",
+      "Though his poems were brilliant, the *diffident* poet kept them in a drawer, doubting they were good enough to show anyone.",
+      "Unlike her brash teammates, who bragged before the game, Ana was *diffident* and mumbled an apology when she scored the winning goal."
+    ],
+    "hook": "DIFFIDENT → 'diff-IDENT': she has a different identity online, bold, but in person she doubts herself.",
+    "check": {
+      "right": "In a *diffident* voice, he asked if maybe he could possibly suggest an idea, if nobody minded.",
+      "wrong": "The *diffident* speaker strode on stage, grabbed the microphone, and loudly bragged about his many awards."
+    }
+  },
+  {
+    "word": "assiduous",
+    "pos": "adjective",
+    "definition": "working hard and carefully, with steady attention, day after day",
+    "definitionEdited": true,
+    "synonyms": [
+      "diligent",
+      "industrious",
+      "hardworking"
+    ],
+    "antonyms": [
+      "lazy",
+      "negligent"
+    ],
+    "sentences": [
+      "The *assiduous* gardener weeded, watered, and checked every seedling each morning before school, and his tomatoes won first prize.",
+      "Thanks to her *assiduous* study, a little every night for months, Priya passed the exam with the top score in her class.",
+      "The *assiduous* researcher rechecked every figure three times and never skipped a day in the lab."
+    ],
+    "hook": "ASSIDUOUS → 'a-SIT-uous': someone who sits at the desk and sticks with the job.",
+    "check": {
+      "right": "Her *assiduous* practice, an hour of violin every single morning, earned her a seat in the orchestra.",
+      "wrong": "The *assiduous* student skipped class, ignored the homework, and never opened a textbook."
+    }
+  },
+  {
+    "word": "churlish",
+    "pos": "adjective",
+    "definition": "rude, sullen, and ungracious in a way that shows poor manners",
+    "definitionEdited": true,
+    "synonyms": [
+      "rude",
+      "surly",
+      "boorish"
+    ],
+    "antonyms": [
+      "polite",
+      "gracious"
+    ],
+    "sentences": [
+      "It was *churlish* of him to grumble and scowl when his aunt gave him a gift she had spent weeks knitting.",
+      "The *churlish* customer snapped at the cashier, tossed his coins on the counter, and walked out without a word of thanks.",
+      "After she held the door open for him, his *churlish* grunt was the only thanks she got."
+    ],
+    "hook": "CHURLISH → 'churl-ish': a churl who acts like a grumpy peasant at a royal party.",
+    "check": {
+      "right": "Refusing to shake hands after the match was a *churlish* way to lose.",
+      "wrong": "She offered a *churlish* welcome, greeting every guest with a warm hug and a big smile."
+    }
+  },
+  {
+    "word": "quixotic",
+    "pos": "adjective",
+    "definition": "idealistic in an impractical way, chasing grand dreams that are unlikely to work",
+    "definitionEdited": true,
+    "synonyms": [
+      "idealistic",
+      "impractical",
+      "unrealistic"
+    ],
+    "antonyms": [
+      "practical",
+      "realistic"
+    ],
+    "sentences": [
+      "His *quixotic* plan to end traffic jams by asking every driver to politely take turns was admired but hopeless.",
+      "The *quixotic* inventor spent his life savings on a machine to harvest sunlight at night.",
+      "Her friends called the scheme *quixotic*: one teenager, with a bake sale, was going to pay off the whole city's debt."
+    ],
+    "hook": "QUIXOTIC → from Don Quixote, who charged at windmills thinking they were giants.",
+    "check": {
+      "right": "Starting a company to give free rocket rides to every kid on Earth was a *quixotic* dream.",
+      "wrong": "The *quixotic* accountant balanced the budget carefully and cut every cost that could not be justified."
+    }
+  },
+  {
+    "word": "venal",
+    "pos": "adjective",
+    "definition": "willing to betray one's duty or principles in exchange for money",
+    "definitionEdited": true,
+    "synonyms": [
+      "corrupt",
+      "bribable",
+      "mercenary"
+    ],
+    "antonyms": [
+      "honest",
+      "incorruptible"
+    ],
+    "sentences": [
+      "The *venal* inspector approved the unsafe building after the owner slipped an envelope of cash into his desk drawer.",
+      "Voters were furious to learn that several *venal* officials had quietly sold their votes to the highest bidder.",
+      "In the old story, the *venal* judge always ruled for whoever paid him the most."
+    ],
+    "hook": "VENAL → sounds like 'vend': his loyalty is for sale, like a snack in a vending machine.",
+    "check": {
+      "right": "The *venal* referee secretly took money from gamblers to make sure the home team lost.",
+      "wrong": "The *venal* nurse worked free night shifts and refused every gift from patients."
+    }
+  },
+  {
+    "word": "obfuscate",
+    "pos": "verb",
+    "definition": "to make something deliberately confusing or hard to understand",
+    "definitionEdited": true,
+    "synonyms": [
+      "confuse",
+      "muddle",
+      "cloud"
+    ],
+    "antonyms": [
+      "clarify",
+      "explain"
+    ],
+    "sentences": [
+      "The company tried to *obfuscate* the price hikes by burying them under pages of tiny print and vague legal terms.",
+      "Rather than answer the simple question, the politician chose to *obfuscate*, rambling about statistics until everyone forgot what was asked.",
+      "A good teacher makes hard ideas clear, but a bad textbook can *obfuscate* even simple ones with needless jargon."
+    ],
+    "hook": "OBFUSCATE → 'ob-FUSS-cate': he makes a big fuss so you can't see the point.",
+    "check": {
+      "right": "The lawyer tried to *obfuscate* the facts by burying the jury in confusing technical language.",
+      "wrong": "The teacher drew a clear diagram to *obfuscate* the steps so every student could follow."
+    }
+  },
+  {
+    "word": "efface",
+    "pos": "verb",
+    "definition": "to rub out or wipe away so completely that no trace remains",
+    "definitionEdited": true,
+    "synonyms": [
+      "erase",
+      "obliterate",
+      "wipe out"
+    ],
+    "antonyms": [
+      "restore",
+      "preserve"
+    ],
+    "sentences": [
+      "Centuries of wind and rain had begun to *efface* the names carved into the old stone monument until they could barely be read.",
+      "The new dictator ordered his men to *efface* every statue of the old king, hammering the faces smooth.",
+      "No amount of scrubbing could *efface* the stain from the carpet, so we just covered it with a rug."
+    ],
+    "hook": "EFFACE → 'e-FACE': take the face off, so no features are left.",
+    "check": {
+      "right": "Time can *efface* even the strongest memories of a childhood home.",
+      "wrong": "She tried to *efface* the old photograph by framing it and hanging it in the front hall."
+    },
+    "altSenses": [
+      {
+        "definition": "to make oneself modestly unnoticed, staying out of the spotlight",
+        "sentence": "She would *efface* herself at every party, slipping to the back of the room so that nobody would notice her.",
+        "avoid": []
+      }
+    ]
+  },
+  {
+    "word": "castigate",
+    "pos": "verb",
+    "definition": "to criticize or punish someone very harshly for a serious fault",
+    "definitionEdited": true,
+    "synonyms": [
+      "rebuke",
+      "scold",
+      "punish"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "sentences": [
+      "The coach chose to *castigate* the whole team in front of the crowd after they threw away a ten-point lead.",
+      "Critics were ready to *castigate* the author for plagiarism, calling the stolen chapters a betrayal of her readers.",
+      "The editorial went on to *castigate* the mayor for ignoring warnings that led to the flood."
+    ],
+    "hook": "CASTIGATE → 'cast-a-gate': casting a harsh punishment through the gate on the guilty.",
+    "check": {
+      "right": "The principal vowed to *castigate* anyone caught cheating, with a public statement and a semester suspension.",
+      "wrong": "The principal called the students to the stage to *castigate* them for winning the science fair."
+    }
+  },
+  {
+    "word": "debilitate",
+    "pos": "verb",
+    "definition": "to make someone or something physically or mentally weak",
+    "definitionEdited": true,
+    "synonyms": [
+      "weaken",
+      "enfeeble",
+      "sap"
+    ],
+    "antonyms": [
+      "strengthen",
+      "invigorate"
+    ],
+    "sentences": [
+      "A long bout of the flu can *debilitate* even a champion runner, leaving her too weak to climb the stairs.",
+      "Years of constant stress began to *debilitate* the pilot, who felt his strength and focus slipping away.",
+      "The drought did not just reduce the harvest; it would *debilitate* the whole farming region for a decade."
+    ],
+    "hook": "DEBILITATE → 'de-ability-ate': it takes away your ability.",
+    "check": {
+      "right": "The disease can *debilitate* its victims, leaving them too weak to work or walk far.",
+      "wrong": "Three weeks of rest and good food will *debilitate* the patient, making him stronger than before."
+    }
+  },
+  {
+    "word": "cajole",
+    "pos": "verb",
+    "definition": "to persuade someone to do something through sweet talk and flattery",
+    "definitionEdited": true,
+    "synonyms": [
+      "coax",
+      "wheedle",
+      "sweet-talk"
+    ],
+    "antonyms": [
+      "force",
+      "bully"
+    ],
+    "sentences": [
+      "My little sister tried to *cajole* Dad into buying ice cream, telling him he was the best, funniest dad in the world.",
+      "He had to *cajole* the shy musician onto the stage with kind words and a promise that the audience was friendly.",
+      "Using charm instead of threats, the salesman managed to *cajole* the reluctant customer into upgrading her phone plan."
+    ],
+    "hook": "CAJOLE → 'ka-JOLE': a jolly joke and a smile to talk you into it.",
+    "check": {
+      "right": "She tried to *cajole* her parents into extending her curfew by flattering them all through dinner.",
+      "wrong": "The officer will *cajole* the driver into paying the fine by threatening to take away his license."
+    }
+  },
+  {
+    "word": "extol",
+    "pos": "verb",
+    "definition": "to praise someone or something enthusiastically and highly",
+    "definitionEdited": true,
+    "synonyms": [
+      "praise",
+      "laud",
+      "celebrate"
+    ],
+    "antonyms": [
+      "criticize",
+      "condemn"
+    ],
+    "sentences": [
+      "At the awards dinner, the director rose to *extol* the volunteers whose hard work had saved the festival.",
+      "Reviewers continued to *extol* the film, calling it a masterpiece and urging everyone to see it twice.",
+      "Travel brochures love to *extol* every beach as a paradise, even the muddy ones."
+    ],
+    "hook": "EXTOL → 'ex-TOLL': raise your voice and ring the bell, tolling someone's praises.",
+    "check": {
+      "right": "In her speech, the principal chose to *extol* the robotics team's creativity and teamwork.",
+      "wrong": "Reviewers will *extol* the restaurant for its rude staff, cold food, and filthy tables."
+    }
+  },
+  {
+    "word": "recant",
+    "pos": "verb",
+    "definition": "to publicly take back a statement or belief you once held",
+    "definitionEdited": true,
+    "synonyms": [
+      "retract",
+      "renounce",
+      "withdraw"
+    ],
+    "antonyms": [
+      "affirm",
+      "maintain"
+    ],
+    "sentences": [
+      "Pressured by the church, the astronomer was forced to *recant* his claim that the Earth moves around the Sun.",
+      "After the video proved her wrong, the blogger agreed to *recant* her accusation and post an apology.",
+      "The witness chose to *recant* her earlier testimony, saying she had lied on the stand out of fear."
+    ],
+    "hook": "RECANT → 're-CAN'T': 'I can't stand by what I said.'",
+    "check": {
+      "right": "Under threat of exile, the scholar was made to *recant* his controversial theory before the court.",
+      "wrong": "The senator was proud to *recant* his promise by repeating it on every news channel."
+    }
+  },
+  {
+    "word": "chide",
+    "pos": "verb",
+    "definition": "to scold someone mildly for a small fault",
+    "definitionEdited": true,
+    "synonyms": [
+      "scold",
+      "reprove",
+      "admonish"
+    ],
+    "antonyms": [
+      "praise",
+      "approve"
+    ],
+    "sentences": [
+      "Grandma would *chide* us gently for tracking mud inside, then hand us towels and a plate of cookies.",
+      "The teacher was quick to *chide* Max for whispering during the quiz, but she did not send him out.",
+      "My roommate likes to *chide* me about leaving my socks on the floor, though she always laughs while she does it."
+    ],
+    "hook": "CHIDE → rhymes with 'hide': you hide your face when mom gives that gentle little scolding.",
+    "check": {
+      "right": "His mother would *chide* him lightly for being late, then ask how the day went.",
+      "wrong": "The judge sent him to prison and decided to *chide* him with a ten-year sentence."
+    }
+  },
+  {
+    "word": "sophistry",
+    "pos": "noun",
+    "definition": "clever-sounding but false reasoning used to trick people",
+    "definitionEdited": true,
+    "synonyms": [
+      "fallacy",
+      "trickery",
+      "deception"
+    ],
+    "antonyms": [
+      "logic",
+      "honesty"
+    ],
+    "sentences": [
+      "His claim that a pizza has fewer calories if you eat it standing up was pure *sophistry*, but it sounded convincing.",
+      "The debate coach warned her team that winning with *sophistry*, slick arguments built on false logic, would cost them respect.",
+      "The ad used *sophistry* to hide the truth: 'Ninety percent of people who tried our pills got better' skipped mention that they got better without them."
+    ],
+    "hook": "SOPHISTRY → sounds like 'sophisticated tree': an argument that looks smart but is rotten inside.",
+    "check": {
+      "right": "Her speech was *sophistry*: polished and clever, yet every point had a hidden flaw.",
+      "wrong": "The scientist's *sophistry* was praised for its careful evidence and honest conclusions."
+    }
+  },
+  {
+    "word": "surfeit",
+    "pos": "noun",
+    "definition": "an excessive amount, enough to be sickening or unwelcome",
+    "definitionEdited": true,
+    "synonyms": [
+      "excess",
+      "glut",
+      "overabundance"
+    ],
+    "antonyms": [
+      "shortage",
+      "scarcity"
+    ],
+    "sentences": [
+      "After the holiday feast, a *surfeit* of pie left everyone groaning on the couch, unable to look at another bite.",
+      "The town had a *surfeit* of coffee shops, nine on one street, so each earned barely enough to stay open.",
+      "A *surfeit* of notifications buzzed my phone all day until I silenced every app."
+    ],
+    "hook": "SURFEIT → 'sir-FEET': so much food your feet won't move you from the table.",
+    "check": {
+      "right": "A *surfeit* of candy on Halloween left the kids feeling a little sick.",
+      "wrong": "With only two cookies left for twenty hungry kids, there was a *surfeit* of treats."
+    }
+  },
+  {
+    "word": "torpor",
+    "pos": "noun",
+    "definition": "a sluggish, drowsy state of low energy and little activity",
+    "definitionEdited": true,
+    "synonyms": [
+      "lethargy",
+      "sluggishness",
+      "stupor"
+    ],
+    "antonyms": [
+      "energy",
+      "vigor"
+    ],
+    "sentences": [
+      "In the *torpor* of a hot August afternoon, even the dogs lay flat in the shade and barely lifted their heads.",
+      "After the huge lunch, a heavy *torpor* settled over the classroom, and half the students stared blankly at the clock.",
+      "Winter brought the bear into a deep *torpor*, its heartbeat slowing as it slept through the cold."
+    ],
+    "hook": "TORPOR → 'TOR-por': like a tortoise slowed down to a crawl.",
+    "check": {
+      "right": "A summer *torpor* settled over the town; nobody wanted to do anything but nap.",
+      "wrong": "She leaped from bed in a *torpor* of excitement and sprinted to the bus stop."
+    }
+  },
+  {
+    "word": "acrimony",
+    "pos": "noun",
+    "definition": "sharp, bitter ill will in speech or feeling, especially during a dispute",
+    "definitionEdited": true,
+    "synonyms": [
+      "bitterness",
+      "rancor",
+      "hostility"
+    ],
+    "antonyms": [
+      "goodwill",
+      "warmth"
+    ],
+    "sentences": [
+      "The meeting ended in *acrimony*, with both sides trading insults and one board member storming out.",
+      "Years after the divorce, their *acrimony* was still obvious: neither would sit at the same table or speak the other's name.",
+      "There was no *acrimony* in the rivals' handshake; they hugged and congratulated each other."
+    ],
+    "hook": "ACRIMONY → 'acid-money': bitter, acid-sour feelings over a fight about who gets what.",
+    "check": {
+      "right": "The *acrimony* between the two neighbors grew with every argument about the fence.",
+      "wrong": "The kind farewell speech was full of *acrimony*, as everyone thanked her for her years of friendship."
+    }
+  },
+  {
+    "word": "neophyte",
+    "pos": "noun",
+    "definition": "a beginner; someone new to a subject, activity, or group",
+    "definitionEdited": true,
+    "synonyms": [
+      "beginner",
+      "novice",
+      "newcomer"
+    ],
+    "antonyms": [
+      "veteran",
+      "expert"
+    ],
+    "sentences": [
+      "The chess *neophyte* lost in eight moves, but the champion patiently showed her where she went wrong.",
+      "Unlike the seasoned climbers, the *neophyte* had never worn crampons and kept tripping on his own boots.",
+      "Even a *neophyte* at coding can build a simple webpage after just one weekend of tutorials."
+    ],
+    "hook": "NEOPHYTE → 'neo' = new, 'phyte' = plant: a brand-new sprout in the garden.",
+    "check": {
+      "right": "As a *neophyte* in the lab, she needed help with even the simplest equipment.",
+      "wrong": "The company hired a *neophyte* to coach the team because of her decades of championship experience."
+    }
+  },
+  {
+    "word": "pedant",
+    "pos": "noun",
+    "definition": "a person who shows off book learning and obsesses over small rules or details",
+    "definitionEdited": true,
+    "synonyms": [
+      "nitpicker",
+      "stickler",
+      "know-it-all"
+    ],
+    "antonyms": [
+      "free spirit",
+      "novice"
+    ],
+    "sentences": [
+      "The *pedant* interrupted my story to correct a date by one day, ignoring the point entirely.",
+      "No one invites the *pedant* to movie night, because he spends the whole film pointing out tiny historical errors.",
+      "Though her essay was brilliant, the *pedant* of an editor sent it back over a missing comma."
+    ],
+    "hook": "PEDANT → 'peddle-ant': he peddles facts to everyone, even ants.",
+    "check": {
+      "right": "Being a *pedant*, he lectured us about 'who' versus 'whom' while the house burned.",
+      "wrong": "She was such a *pedant* about her room that every pencil was tidy and every book was lined up neatly."
+    }
+  },
+  {
+    "word": "digression",
+    "pos": "noun",
+    "definition": "a temporary wandering away from the main topic in speech or writing",
+    "definitionEdited": true,
+    "synonyms": [
+      "tangent",
+      "aside",
+      "detour"
+    ],
+    "antonyms": [
+      "focus",
+      "point"
+    ],
+    "sentences": [
+      "Halfway through his lecture on volcanoes, the professor went on a *digression* about his vacation in Italy and the pasta he ate there.",
+      "She warned herself against any *digression*, since she had only five minutes to explain the entire project.",
+      "The novel's long *digression* about whales, with no characters or plot, made some readers skip ahead."
+    ],
+    "hook": "DIGRESSION → 'dig-RESS-ion': you dig off the road and wander away from the path.",
+    "check": {
+      "right": "A brief *digression* about his dog made the class laugh before he returned to the lesson.",
+      "wrong": "The speech was a *digression* because it stayed on the main topic from start to finish."
+    }
+  }
+]

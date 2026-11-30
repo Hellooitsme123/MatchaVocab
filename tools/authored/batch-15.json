@@ -1,0 +1,675 @@
+[
+ {
+  "word": "aloof",
+  "pos": "adjective",
+  "definition": "emotionally distant and unwilling to join in or be friendly with others",
+  "definitionEdited": true,
+  "synonyms": [
+   "detached",
+   "standoffish",
+   "cool"
+  ],
+  "antonyms": [
+   "friendly",
+   "sociable",
+   "warm"
+  ],
+  "sentences": [
+   "While the rest of the team danced and joked at the party, Mira stood *aloof* by the window, watching without joining in.",
+   "Unlike his chatty cousins, the new neighbor stayed *aloof*, nodding hello but never accepting an invitation to dinner.",
+   "The cat stayed *aloof* from the excited children, tail curled, ignoring every attempt to pet it."
+  ],
+  "hook": "AloOF → 'a loaf': a lonely loaf sitting off by itself, away from the rest of the bread.",
+  "check": {
+   "right": "Even after months at the school, she remained *aloof*, eating lunch alone and rarely speaking to anyone.",
+   "wrong": "The *aloof* crowd cheered and hugged the players the moment the final whistle blew."
+  }
+ },
+ {
+  "word": "apprehensive",
+  "pos": "adjective",
+  "definition": "worried or uneasy that something bad may happen",
+  "definitionEdited": true,
+  "synonyms": [
+   "anxious",
+   "uneasy",
+   "nervous",
+   "fearful"
+  ],
+  "antonyms": [
+   "confident",
+   "calm",
+   "unworried"
+  ],
+  "sentences": [
+   "Before her first speech, Dana felt *apprehensive*, her hands shaking as she pictured forgetting every line.",
+   "The hikers grew *apprehensive* as dark clouds gathered over the ridge and the trail still stretched for miles.",
+   "Pedro was *apprehensive* about the results of his biopsy, checking his phone every five minutes for the call."
+  ],
+  "hook": "APPREHENSIVE → 'a pre-hens-ive': picture nervous hens before a fox arrives.",
+  "check": {
+   "right": "The new driver was *apprehensive* about merging onto the busy highway for the first time.",
+   "wrong": "Jun was *apprehensive* at how quickly he grasped the new math concept, finishing the whole worksheet in minutes."
+  }
+ },
+ {
+  "word": "archaic",
+  "pos": "adjective",
+  "definition": "belonging to a much earlier time and no longer in everyday use",
+  "definitionEdited": true,
+  "synonyms": [
+   "outdated",
+   "antiquated",
+   "obsolete",
+   "ancient"
+  ],
+  "antonyms": [
+   "modern",
+   "current",
+   "up-to-date"
+  ],
+  "sentences": [
+   "Words like 'thou' and 'hath' sound *archaic* today, though they filled the plays of Shakespeare's era.",
+   "The museum's *archaic* printing press, with its hand-set metal letters, looked nothing like a modern laser printer.",
+   "Our school's *archaic* filing system, with paper cards in wooden drawers, was replaced by a database this year."
+  ],
+  "hook": "ARCHAIC → 'ark-aic': something so old it came off Noah's ark.",
+  "check": {
+   "right": "Using a rotary phone in 2026 feels *archaic* to most teenagers.",
+   "wrong": "The *archaic* smartphone, released just last week, was already the talk of the whole school."
+  }
+ },
+ {
+  "word": "arduous",
+  "pos": "adjective",
+  "definition": "requiring great effort and endurance; exhausting and difficult",
+  "definitionEdited": true,
+  "synonyms": [
+   "grueling",
+   "strenuous",
+   "demanding",
+   "taxing"
+  ],
+  "antonyms": [
+   "easy",
+   "effortless",
+   "simple"
+  ],
+  "sentences": [
+   "The *arduous* climb up the mountain left the hikers gasping, sore, and drenched in sweat by noon.",
+   "Training for a marathon is *arduous*: months of early runs, aching legs, and miles of steady grinding.",
+   "Pioneers faced an *arduous* journey across the plains, hauling heavy wagons through mud and snow for months."
+  ],
+  "hook": "ARDUOUS → 'hard-u-us': it's hard on us!",
+  "check": {
+   "right": "Digging a swimming pool by hand was an *arduous* job that took the whole crew a month.",
+   "wrong": "The *arduous* quiz was so quick and simple that everyone finished in two minutes."
+  }
+ },
+ {
+  "word": "astute",
+  "pos": "adjective",
+  "definition": "clever and quick at noticing details and using them to one's advantage",
+  "definitionEdited": true,
+  "synonyms": [
+   "perceptive",
+   "sharp",
+   "clever"
+  ],
+  "antonyms": [
+   "naive",
+   "foolish",
+   "dense"
+  ],
+  "sentences": [
+   "An *astute* chess player, Leo noticed his opponent's tiny hesitation and used it to set a trap three moves ahead.",
+   "The *astute* investor spotted the company's hidden debts that everyone else had missed and sold her shares in time.",
+   "Our *astute* coach noticed the rival team always passed left, so she changed our defense and we won easily."
+  ],
+  "hook": "ASTUTE → 'a-cute': a cute fox who is also very sharp.",
+  "check": {
+   "right": "The *astute* detective noticed the muddy boots and quickly guessed where the thief had gone.",
+   "wrong": "His *astute* remark was so rude and thoughtless that the whole table went quiet."
+  }
+ },
+ {
+  "word": "audacious",
+  "pos": "adjective",
+  "definition": "boldly daring and willing to take risks, sometimes in a shocking way",
+  "definitionEdited": true,
+  "synonyms": [
+   "daring",
+   "bold",
+   "brazen"
+  ],
+  "antonyms": [
+   "timid",
+   "cautious",
+   "meek"
+  ],
+  "sentences": [
+   "The *audacious* plan to cross the ocean in a tiny homemade raft made even seasoned sailors shake their heads.",
+   "Only an *audacious* student would email the famous author, asking her to read his unfinished novel.",
+   "Her *audacious* design, a skyscraper shaped like a twisting ribbon, broke every rule the old architects followed."
+  ],
+  "hook": "AUDACIOUS → 'odd-ay-shus': an odd, gutsy person who says 'Why not?'",
+  "check": {
+   "right": "It was an *audacious* move to ask the CEO for a job in the middle of a crowded elevator.",
+   "wrong": "The *audacious* kitten hid under the bed, too frightened to come out for hours."
+  }
+ },
+ {
+  "word": "austere",
+  "pos": "adjective",
+  "definition": "plain and without decoration, comfort, or luxury",
+  "definitionEdited": true,
+  "synonyms": [
+   "plain",
+   "spartan",
+   "stark",
+   "severe"
+  ],
+  "antonyms": [
+   "lavish",
+   "ornate",
+   "luxurious"
+  ],
+  "sentences": [
+   "The monk's *austere* room held only a thin mattress, a wooden stool, and a single candle.",
+   "Unlike the gold-covered palace, the *austere* chapel had bare white walls and no ornaments at all.",
+   "She chose an *austere* lifestyle, owning two outfits and a bicycle, and spending almost nothing on comfort."
+  ],
+  "hook": "AUSTERE → 'a-stair': a bare staircase, no rug, no art, nothing extra.",
+  "check": {
+   "right": "The *austere* office had one desk, one chair, and bare gray walls.",
+   "wrong": "The *austere* ballroom glittered with gold chandeliers, velvet curtains, and piles of flowers."
+  },
+  "altSenses": [
+   {
+    "definition": "stern and strict in manner, showing little warmth",
+    "sentence": "The *austere* headmaster rarely smiled, and students stiffened whenever his cold gaze swept across the hall.",
+    "avoid": [
+     "stringent"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "banal",
+  "pos": "adjective",
+  "definition": "so ordinary and unoriginal that it is boring",
+  "definitionEdited": true,
+  "synonyms": [
+   "dull",
+   "unoriginal",
+   "commonplace"
+  ],
+  "antonyms": [
+   "original",
+   "fresh",
+   "inventive"
+  ],
+  "sentences": [
+   "The movie's *banal* plot, where the hero saves the day and kisses the girl, felt copied from a hundred other films.",
+   "After hearing the same *banal* small talk about the weather all evening, I was desperate for a real conversation.",
+   "Critics called the song *banal*: a predictable tune, tired rhymes, and nothing surprising anywhere."
+  ],
+  "hook": "BANAL → 'bay-nal' sounds like 'bland': a bland, boring idea.",
+  "check": {
+   "right": "His *banal* birthday card said only 'Have a great day!' like thousands of other cards.",
+   "wrong": "The artist's *banal* painting of a dragon made of glass stunned everyone with its strange originality."
+  }
+ },
+ {
+  "word": "censure",
+  "pos": "noun",
+  "definition": "formal, official expression of strong disapproval",
+  "definitionEdited": true,
+  "synonyms": [
+   "condemnation",
+   "reproach",
+   "disapproval"
+  ],
+  "antonyms": [
+   "praise",
+   "approval",
+   "commendation"
+  ],
+  "sentences": [
+   "The senator faced public *censure* from his colleagues, who voted to formally condemn his behavior.",
+   "Instead of praise for her bold plan, she received only *censure* from the board and a written warning.",
+   "The teacher's *censure* of the cheating students was recorded in their files for the principal to see."
+  ],
+  "hook": "CENSURE → 'sensor': the sensor of bad behavior beeps loudly, and everyone officially disapproves.",
+  "check": {
+   "right": "The committee voted to issue a formal *censure* of the mayor for misusing city funds.",
+   "wrong": "The class gave the winning team a warm *censure* and a round of applause for their victory."
+  }
+ },
+ {
+  "word": "petulant",
+  "pos": "adjective",
+  "definition": "childishly sulky and bad-tempered, especially when not getting one's way",
+  "definitionEdited": true,
+  "synonyms": [
+   "sulky",
+   "moody",
+   "grumpy",
+   "peevish"
+  ],
+  "antonyms": [
+   "good-natured",
+   "cheerful",
+   "easygoing"
+  ],
+  "sentences": [
+   "When his mom said no to dessert, the *petulant* boy crossed his arms, stuck out his lip, and refused to eat dinner.",
+   "The star player's *petulant* pout after being benched made the whole team roll their eyes.",
+   "Told she'd have to share the computer, Ava gave a *petulant* sigh and stomped out of the room."
+  ],
+  "hook": "PETULANT → 'pet-you-lant': a pet who sulks when you take its toy.",
+  "check": {
+   "right": "Losing the board game turned him *petulant*, and he pushed the pieces off the table.",
+   "wrong": "The *petulant* hostess welcomed every guest with a big smile and offered them cake."
+  }
+ },
+ {
+  "word": "coalesce",
+  "pos": "verb",
+  "definition": "to come together and merge into one whole",
+  "definitionEdited": true,
+  "synonyms": [
+   "merge",
+   "unite",
+   "combine",
+   "fuse"
+  ],
+  "antonyms": [
+   "separate",
+   "disperse",
+   "divide"
+  ],
+  "sentences": [
+   "Over the weekend, the scattered raindrops on the window began to *coalesce* into one long stream.",
+   "After months of arguing, the club's different ideas finally started to *coalesce* into a single clear plan.",
+   "Gas and dust drifting in space can slowly *coalesce* under gravity until a new star forms."
+  ],
+  "hook": "COALESCE → 'co-' (together) + 'alesce': grow together, like two puddles joining.",
+  "check": {
+   "right": "Separate groups of protesters began to *coalesce* into one huge crowd in the square.",
+   "wrong": "The crowd began to *coalesce* in every direction, with everyone splitting off and heading home alone."
+  }
+ },
+ {
+  "word": "conjecture",
+  "pos": "noun",
+  "definition": "an opinion or guess formed without enough proof to be sure",
+  "definitionEdited": true,
+  "synonyms": [
+   "guess",
+   "speculation",
+   "hunch"
+  ],
+  "antonyms": [
+   "fact",
+   "certainty",
+   "proof"
+  ],
+  "sentences": [
+   "Without any evidence, the cause of the power outage was pure *conjecture*, and the rumors flew around the school.",
+   "Scientists treated the idea as mere *conjecture* until experiments finally gave them the data to test it.",
+   "Her theory about the missing sandwich was just *conjecture*: nobody had actually seen who took it."
+  ],
+  "hook": "CONJECTURE → 'con-jecture': a con artist's lecture full of guesses, no facts.",
+  "check": {
+   "right": "Whether life exists on other planets remains *conjecture* until we find actual evidence.",
+   "wrong": "The lawyer presented the signed contract and video footage as *conjecture* that the defendant was guilty."
+  }
+ },
+ {
+  "word": "contrite",
+  "pos": "adjective",
+  "definition": "deeply sorry and ashamed for having done something wrong",
+  "definitionEdited": true,
+  "synonyms": [
+   "remorseful",
+   "sorry",
+   "penitent",
+   "regretful"
+  ],
+  "antonyms": [
+   "unrepentant",
+   "shameless",
+   "defiant"
+  ],
+  "sentences": [
+   "After breaking his sister's laptop, Marcus was *contrite*, apologizing three times and offering to pay for repairs.",
+   "The *contrite* driver admitted his mistake, wrote a heartfelt letter, and paid for the damaged fence.",
+   "Unlike the defiant teammate who blamed everyone else, Priya was *contrite* and quietly said, 'It was my fault, and I feel awful.'"
+  ],
+  "hook": "CONTRITE → 'con-trite': a con who tries to make it right and says sorry.",
+  "check": {
+   "right": "Her *contrite* face and quiet apology showed she truly regretted forgetting the party.",
+   "wrong": "He was *contrite* about winning the contest, proud of his victory and grinning at the judges."
+  }
+ },
+ {
+  "word": "convoluted",
+  "pos": "adjective",
+  "definition": "extremely complicated, with many twists that make it hard to follow",
+  "definitionEdited": true,
+  "synonyms": [
+   "complicated",
+   "tangled",
+   "twisting",
+   "intricate"
+  ],
+  "antonyms": [
+   "simple",
+   "straightforward",
+   "clear"
+  ],
+  "sentences": [
+   "The movie's *convoluted* plot had so many twists and secret identities that I needed a chart to follow it.",
+   "Instead of a simple two-step process, the school's *convoluted* sign-up system required six forms and three signatures.",
+   "Her explanation was so *convoluted* that after ten minutes, nobody understood what she was trying to say."
+  ],
+  "hook": "CONVOLUTED → 'con-vol-uted': a roll of tangled headphone cords.",
+  "check": {
+   "right": "The directions were so *convoluted*, with ten turns and three detours, that we got lost anyway.",
+   "wrong": "The teacher gave a *convoluted* answer, a single clear sentence that everyone understood at once."
+  }
+ },
+ {
+  "word": "cursory",
+  "pos": "adjective",
+  "definition": "quick and careless, with little attention to detail",
+  "definitionEdited": true,
+  "synonyms": [
+   "hasty",
+   "quick",
+   "superficial",
+   "brief"
+  ],
+  "antonyms": [
+   "thorough",
+   "careful",
+   "detailed"
+  ],
+  "sentences": [
+   "Rushing to catch the bus, he gave his essay only a *cursory* glance, missing three obvious typos.",
+   "The inspector's *cursory* check of the building took five minutes, so he never noticed the cracked foundation.",
+   "Instead of a careful reading, the editor gave the manuscript a *cursory* skim and tossed it in the reject pile."
+  ],
+  "hook": "CURSORY → 'cursor': your cursor zips quickly over the page without reading anything.",
+  "check": {
+   "right": "A *cursory* look at the map told me nothing, so I studied it more carefully.",
+   "wrong": "The detective's *cursory* investigation lasted weeks, with every clue checked and rechecked."
+  }
+ },
+ {
+  "word": "decorum",
+  "pos": "noun",
+  "definition": "polite, proper behavior that fits a formal or serious occasion",
+  "definitionEdited": true,
+  "synonyms": [
+   "etiquette",
+   "good manners",
+   "politeness"
+  ],
+  "antonyms": [
+   "rudeness",
+   "disorder",
+   "impropriety"
+  ],
+  "sentences": [
+   "At the funeral, everyone kept strict *decorum*, speaking softly, dressing in black, and standing quietly in line.",
+   "Her rowdy shouting and chair-flipping broke all *decorum*, and the principal escorted her out of the assembly.",
+   "The royal dinner required perfect *decorum*: no elbows on the table, no interrupting, and no phones."
+  ],
+  "hook": "DECORUM → 'decor-um': dress up the room nicely and behave nicely in it.",
+  "check": {
+   "right": "The students showed *decorum* during the awards ceremony by sitting quietly and clapping politely.",
+   "wrong": "The class showed great *decorum* by cheering wildly and throwing paper airplanes during the ceremony."
+  }
+ },
+ {
+  "word": "demagogue",
+  "pos": "noun",
+  "definition": "a leader who gains power by stirring up people's fears and prejudices",
+  "definitionEdited": true,
+  "synonyms": [
+   "rabble-rouser",
+   "agitator",
+   "firebrand"
+  ],
+  "antonyms": [
+   "statesman",
+   "peacemaker",
+   "moderate"
+  ],
+  "sentences": [
+   "The *demagogue* won the election by blaming a minority group for every problem and offering no real solutions.",
+   "Instead of explaining his plan, the *demagogue* shouted angry slogans that made the crowd cheer in fury.",
+   "History warns us about the *demagogue*, a leader who inflames people's anger and fears to seize power."
+  ],
+  "hook": "DEMAGOGUE → 'demo + gog': a loud demo that leads the crowd by its emotions.",
+  "check": {
+   "right": "The *demagogue* fed on the crowd's rage, promising easy answers to complicated problems.",
+   "wrong": "The *demagogue* spent years quietly researching policy and calmly persuading people with careful facts."
+  }
+ },
+ {
+  "word": "derogatory",
+  "pos": "adjective",
+  "definition": "showing a low opinion of someone; insulting or belittling",
+  "definitionEdited": true,
+  "synonyms": [
+   "insulting",
+   "disparaging",
+   "belittling",
+   "demeaning"
+  ],
+  "antonyms": [
+   "complimentary",
+   "flattering",
+   "respectful"
+  ],
+  "sentences": [
+   "The coach apologized for his *derogatory* comment about the younger players, calling them lazy and useless.",
+   "Using *derogatory* names for classmates is bullying and can leave lasting emotional scars.",
+   "The reviewer's *derogatory* tone, mocking every actor as clumsy, made readers wonder whether she had enjoyed anything."
+  ],
+  "hook": "DEROGATORY → 'de-rogue-atory': calling someone a 'rogue' to put them down.",
+  "check": {
+   "right": "He was suspended for posting *derogatory* comments that mocked his teammates.",
+   "wrong": "She gave a *derogatory* speech praising the winner as the best, most talented athlete she knew."
+  }
+ },
+ {
+  "word": "duplicity",
+  "pos": "noun",
+  "definition": "deliberate deceit, especially pretending one thing while doing another",
+  "definitionEdited": true,
+  "synonyms": [
+   "deceit",
+   "treachery",
+   "double-dealing"
+  ],
+  "antonyms": [
+   "honesty",
+   "candor",
+   "sincerity"
+  ],
+  "sentences": [
+   "His *duplicity* was exposed when friends found he had been telling each of them a different story.",
+   "The spy's *duplicity* fooled everyone: he smiled and shook hands while secretly sending their plans to the enemy.",
+   "She was shocked by her partner's *duplicity*, discovering he had praised her to her face but undermined her to the boss."
+  ],
+  "hook": "DUPLICITY → 'duo-plicity': two faces, two stories, one liar.",
+  "check": {
+   "right": "The company's *duplicity* came out when emails showed they had lied to customers for years.",
+   "wrong": "His *duplicity* made him a favorite, since everyone trusted him to be honest and say exactly what he meant."
+  }
+ },
+ {
+  "word": "eminent",
+  "pos": "adjective",
+  "definition": "famous and highly respected in a particular field or profession",
+  "definitionEdited": true,
+  "synonyms": [
+   "distinguished",
+   "renowned",
+   "prominent",
+   "notable"
+  ],
+  "antonyms": [
+   "unknown",
+   "obscure",
+   "undistinguished"
+  ],
+  "sentences": [
+   "An *eminent* heart surgeon, known around the world, gave the keynote address at the medical conference.",
+   "The school invited an *eminent* historian, author of six award-winning books, to speak to the seniors.",
+   "Though once an obscure student, she became an *eminent* scientist whose discoveries were cited in textbooks."
+  ],
+  "hook": "EMINENT → 'EM-inent': EMinent people stand EMinently tall above the crowd (not 'imminent' = about to happen).",
+  "check": {
+   "right": "The *eminent* professor was often asked to advise governments on climate policy.",
+   "wrong": "Dark clouds suggested the *eminent* arrival of a storm, so we packed up the picnic."
+  }
+ },
+ {
+  "word": "enmity",
+  "pos": "noun",
+  "definition": "deep, lasting hatred or hostility between people or groups",
+  "definitionEdited": true,
+  "synonyms": [
+   "hostility",
+   "hatred",
+   "animosity",
+   "antagonism"
+  ],
+  "antonyms": [
+   "friendship",
+   "goodwill",
+   "harmony"
+  ],
+  "sentences": [
+   "The two families' *enmity* lasted for generations, passed down like an heirloom from parents to children.",
+   "Their old *enmity* melted away when they were stranded together and had to cooperate to survive.",
+   "Years of *enmity* between the rival schools showed in their cold handshakes and refusal to share a bus."
+  ],
+  "hook": "ENMITY → 'enemy-ty': the state of being enemies.",
+  "check": {
+   "right": "A long *enmity* between the two neighbors began with a fight over a fence.",
+   "wrong": "Their close *enmity* grew when they became best friends and shared everything."
+  }
+ },
+ {
+  "word": "exonerate",
+  "pos": "verb",
+  "definition": "to officially clear someone of blame or a criminal charge",
+  "definitionEdited": true,
+  "synonyms": [
+   "acquit",
+   "clear",
+   "absolve"
+  ],
+  "antonyms": [
+   "convict",
+   "blame",
+   "condemn"
+  ],
+  "sentences": [
+   "New DNA evidence helped *exonerate* the man who had spent twenty years in prison for a crime he did not commit.",
+   "The security video would *exonerate* the student, proving she was in the library when the vandalism happened.",
+   "After the investigation, the board voted to *exonerate* the coach and restore his reputation after all accusations."
+  ],
+  "hook": "EXONERATE → 'ex-on-era-ate': ex-blame, take the blame off your back, and walk free.",
+  "check": {
+   "right": "The judge's ruling would *exonerate* the accused and wipe the charges from his record.",
+   "wrong": "The new evidence would *exonerate* the suspect by proving he had committed the robbery."
+  }
+ },
+ {
+  "word": "garrulous",
+  "pos": "adjective",
+  "definition": "talking too much, often rambling on about unimportant things",
+  "definitionEdited": true,
+  "synonyms": [
+   "talkative",
+   "chatty",
+   "long-winded",
+   "gabby"
+  ],
+  "antonyms": [
+   "quiet",
+   "silent",
+   "reserved"
+  ],
+  "sentences": [
+   "My *garrulous* uncle spent the entire dinner telling us about his lawn, his sandwich, and the weather in 1987.",
+   "Unlike her silent brother, the *garrulous* little girl chatted nonstop the whole bus ride, jumping from topic to topic.",
+   "The *garrulous* barber talked so much about everything and nothing that I forgot to tell him how I wanted my hair cut."
+  ],
+  "hook": "GARRULOUS → 'gargle-us': gargling words nonstop without ever swallowing.",
+  "check": {
+   "right": "The *garrulous* guest rambled on about her cat for an hour.",
+   "wrong": "The *garrulous* witness answered in single words and refused to elaborate."
+  }
+ },
+ {
+  "word": "hackneyed",
+  "pos": "adjective",
+  "definition": "overused and stale, no longer fresh or interesting",
+  "definitionEdited": true,
+  "synonyms": [
+   "overused",
+   "stale",
+   "clichéd",
+   "tired"
+  ],
+  "antonyms": [
+   "original",
+   "fresh",
+   "novel"
+  ],
+  "sentences": [
+   "The speech was full of *hackneyed* phrases like 'think outside the box,' which the audience had heard a thousand times.",
+   "Critics groaned at the movie's *hackneyed* ending, where the hero rides off into the sunset, just like in every old western.",
+   "Her poem about roses being red and violets blue felt *hackneyed*, a joke more than a heartfelt message."
+  ],
+  "hook": "HACKNEYED → 'hack-neighed': a worn-out old horse for hire, ridden by everyone.",
+  "check": {
+   "right": "The author's *hackneyed* plot, with an evil twin and amnesia, bored every reader.",
+   "wrong": "The *hackneyed* design was praised for its bold new style, unlike anything seen before."
+  }
+ },
+ {
+  "word": "hegemony",
+  "pos": "noun",
+  "definition": "dominance or control of one nation or group over others",
+  "definitionEdited": true,
+  "synonyms": [
+   "dominance",
+   "supremacy",
+   "control"
+  ],
+  "antonyms": [
+   "equality",
+   "independence",
+   "subordination"
+  ],
+  "sentences": [
+   "For centuries, Rome held *hegemony* over the Mediterranean, with its rivals and neighbors forced to follow its lead.",
+   "The tech giant's *hegemony* in online search meant smaller companies struggled to be seen at all.",
+   "After the war, one superpower held *hegemony* over the region, setting trade rules that smaller nations had to follow."
+  ],
+  "hook": "HEGEMONY → 'he-GEM-ony': the one who holds all the gems rules over the rest.",
+  "check": {
+   "right": "Historians study how one empire's *hegemony* shaped trade across the entire continent.",
+   "wrong": "The two countries shared *hegemony* equally, with neither able to give orders to the other."
+  }
+ }
+]

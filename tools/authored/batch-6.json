@@ -1,0 +1,694 @@
+[
+  {
+    "word": "perfunctory",
+    "pos": "adjective",
+    "definition": "done as a routine duty, with little care or real interest",
+    "definitionEdited": true,
+    "synonyms": [
+      "cursory",
+      "halfhearted",
+      "mechanical"
+    ],
+    "antonyms": [
+      "thorough",
+      "careful"
+    ],
+    "sentences": [
+      "The dentist gave my teeth a *perfunctory* glance, said 'Looks fine,' and was out the door in under a minute.",
+      "Her thank-you was *perfunctory*: a quick mumble while she scrolled through her phone, never looking up.",
+      "Reading the same safety speech every flight, the attendant delivered it in a *perfunctory* monotone that no one listened to."
+    ],
+    "hook": "PERFUNCTORY → 'per-FUNCTION-ary': you do it only because it's your function, not because you care.",
+    "check": {
+      "right": "The manager's *perfunctory* nod showed he had not really listened to the proposal.",
+      "wrong": "The surgeon's *perfunctory* examination lasted two hours and covered every detail of the patient's history."
+    }
+  },
+  {
+    "word": "disputatious",
+    "pos": "adjective",
+    "definition": "fond of arguing, always ready to start a quarrel over small points",
+    "definitionEdited": true,
+    "synonyms": [
+      "argumentative",
+      "contentious",
+      "combative"
+    ],
+    "antonyms": [
+      "agreeable",
+      "easygoing"
+    ],
+    "sentences": [
+      "Dinner with my *disputatious* uncle meant debating everything from the weather to the correct way to slice a pizza.",
+      "Unlike the agreeable members of the club, the *disputatious* treasurer challenged every single line of the budget.",
+      "The senator's *disputatious* nature turned even a vote on lunch breaks into a three-hour fight."
+    ],
+    "hook": "DISPUTATIOUS → 'dispute-ay-shus': a person who is always up for a dispute.",
+    "check": {
+      "right": "Our *disputatious* lab partner objected to every step of the experiment just for the sake of arguing.",
+      "wrong": "The *disputatious* toddler sat quietly in the corner, happily stacking blocks and never saying a word."
+    }
+  },
+  {
+    "word": "punctilious",
+    "pos": "adjective",
+    "definition": "extremely careful about following rules, manners, and tiny details of correct behavior",
+    "definitionEdited": true,
+    "synonyms": [
+      "meticulous",
+      "exacting",
+      "scrupulous"
+    ],
+    "antonyms": [
+      "sloppy",
+      "careless"
+    ],
+    "sentences": [
+      "The *punctilious* butler measured the distance between each fork and plate with a ruler before guests arrived.",
+      "Our *punctilious* editor flagged a missing comma on page 212 and a misaligned footnote on page 340.",
+      "Unlike her casual brother, who ignored every formal custom, Mia was *punctilious* about thank-you notes and proper greetings."
+    ],
+    "hook": "PUNCTILIOUS → 'punct' sounds like 'point': fussy about every tiny point and dot.",
+    "check": {
+      "right": "A *punctilious* judge, she insisted that every form be filed exactly by the book.",
+      "wrong": "He was so *punctilious* that he showed up an hour late with a wrinkled shirt and no idea of the rules."
+    }
+  },
+  {
+    "word": "peevish",
+    "pos": "adjective",
+    "definition": "in a cranky, complaining mood over small annoyances",
+    "definitionEdited": true,
+    "synonyms": [
+      "cranky",
+      "irritable",
+      "grumpy"
+    ],
+    "antonyms": [
+      "good-natured",
+      "cheerful"
+    ],
+    "sentences": [
+      "After missing his nap, the *peevish* toddler whined about the color of his cup, the noise, and the chair.",
+      "Stuck in traffic with no snacks, the *peevish* passengers snapped at each other over every little thing.",
+      "Her *peevish* complaints about the slightly cold soup made the waiter wish the shift were over."
+    ],
+    "hook": "PEEVISH → 'pee-vish': a person with a pet peeve about everything.",
+    "check": {
+      "right": "Tired and hungry, he grew *peevish* and complained that the music was too loud.",
+      "wrong": "The coach's *peevish* speech made the whole team feel inspired, confident, and ready to win."
+    }
+  },
+  {
+    "word": "supercilious",
+    "pos": "adjective",
+    "definition": "acting as if you are better than others, with a scornful look or tone",
+    "definitionEdited": true,
+    "synonyms": [
+      "haughty",
+      "disdainful",
+      "snooty"
+    ],
+    "antonyms": [
+      "humble",
+      "modest"
+    ],
+    "sentences": [
+      "The *supercilious* waiter raised one eyebrow at my order and sniffed as if I had asked for dirt.",
+      "Unlike her warm and modest teammates, the star gave every fan a *supercilious* smirk and walked on.",
+      "With a *supercilious* sneer, he glanced at my thrift-store jacket and said nothing, which said everything."
+    ],
+    "hook": "SUPERCILIOUS → Latin 'supercilium' = eyebrow: the snob looking down with a raised eyebrow.",
+    "check": {
+      "right": "Her *supercilious* tone made it clear she thought the rest of us were beneath her.",
+      "wrong": "He was *supercilious* toward his friends, always helping them gently and praising their efforts."
+    }
+  },
+  {
+    "word": "truculent",
+    "pos": "adjective",
+    "definition": "eager to fight or argue, and openly hostile toward others",
+    "definitionEdited": true,
+    "synonyms": [
+      "belligerent",
+      "hostile",
+      "pugnacious"
+    ],
+    "antonyms": [
+      "peaceable",
+      "gentle"
+    ],
+    "sentences": [
+      "The *truculent* customer slammed the counter and dared the clerk to refuse the refund.",
+      "Instead of apologizing, the *truculent* player shoved the referee, glared at the crowd, and demanded a fight.",
+      "Even when asked politely, the *truculent* teenager answered with a scowl and clenched fists, as though every question were an attack."
+    ],
+    "hook": "TRUCULENT → sounds like 'truck' + 'violent': a person who barrels in like a truck, ready to fight.",
+    "check": {
+      "right": "The *truculent* driver jumped out of his car, shouting threats over a tiny scratch.",
+      "wrong": "She gave a *truculent* shrug, too shy to say anything and hoping nobody would notice her."
+    }
+  },
+  {
+    "word": "solicitous",
+    "pos": "adjective",
+    "definition": "showing caring concern for someone's comfort or well-being",
+    "definitionEdited": true,
+    "synonyms": [
+      "attentive",
+      "caring",
+      "considerate"
+    ],
+    "antonyms": [
+      "indifferent",
+      "neglectful"
+    ],
+    "sentences": [
+      "The *solicitous* nurse kept asking whether the patient was warm enough and whether he needed another pillow.",
+      "When I caught a cold, my usually distracted roommate became *solicitous*, bringing tea and checking on me hourly.",
+      "A *solicitous* host, she refilled every glass and made sure each guest had a seat."
+    ],
+    "hook": "SOLICITOUS → 'so-lis-it-us': 'solace' (comfort) is what a caring person tries to give.",
+    "check": {
+      "right": "He was *solicitous* about his grandmother's health and called her every evening to check on her.",
+      "wrong": "The *solicitous* landlord ignored every complaint and never once asked how the tenants were doing."
+    }
+  },
+  {
+    "word": "abstruse",
+    "pos": "adjective",
+    "definition": "hard to understand because it is deep, complicated, or highly specialized",
+    "definitionEdited": true,
+    "synonyms": [
+      "obscure",
+      "recondite",
+      "esoteric"
+    ],
+    "antonyms": [
+      "clear",
+      "straightforward"
+    ],
+    "sentences": [
+      "The physics lecture was so *abstruse* that even the graduate students stared at the equations in confusion.",
+      "Unlike the clear instructions in the kids' book, the legal contract was filled with *abstruse* phrases no ordinary reader could follow.",
+      "Her *abstruse* theory of time needed six diagrams and a glossary before anyone could grasp it."
+    ],
+    "hook": "ABSTRUSE → 'abs-truse': like 'abstract' and 'obtuse', ideas too deep to grasp.",
+    "check": {
+      "right": "Few people could follow the philosopher's *abstruse* argument about the nature of numbers.",
+      "wrong": "The *abstruse* recipe had just three steps, each one explained in simple, friendly words."
+    }
+  },
+  {
+    "word": "ebullient",
+    "pos": "adjective",
+    "definition": "bubbling over with cheerful energy and excitement",
+    "definitionEdited": true,
+    "synonyms": [
+      "exuberant",
+      "effervescent",
+      "lively"
+    ],
+    "antonyms": [
+      "subdued",
+      "gloomy"
+    ],
+    "sentences": [
+      "Fresh from winning the state title, the *ebullient* team hugged, shouted, and sprayed water across the bus.",
+      "Her *ebullient* greeting, complete with a wave and a laugh, lit up the whole quiet office.",
+      "Where his brother was gloomy and silent, Theo was *ebullient*, practically bouncing as he told everyone the news."
+    ],
+    "hook": "EBULLIENT → Latin 'bullire' = to boil: spirits bubbling over like boiling water.",
+    "check": {
+      "right": "The *ebullient* crowd cheered and danced as the band took the stage.",
+      "wrong": "He felt *ebullient* after the funeral, sad and exhausted, and spoke in a low whisper."
+    }
+  },
+  {
+    "word": "lackadaisical",
+    "pos": "adjective",
+    "definition": "lacking enthusiasm or effort, in a careless, half-asleep way",
+    "definitionEdited": true,
+    "synonyms": [
+      "listless",
+      "apathetic",
+      "lethargic"
+    ],
+    "antonyms": [
+      "energetic",
+      "diligent"
+    ],
+    "sentences": [
+      "With a *lackadaisical* wave of his mop, the night janitor pushed dirt around the floor and called it clean.",
+      "The coach was furious at the team's *lackadaisical* warm-up, in which players jogged slowly and chatted instead of stretching.",
+      "Her *lackadaisical* approach to homework, a half-finished page here and a shrug there, caused her grades to slip."
+    ],
+    "hook": "LACKADAISICAL → 'lack-a-daisy-cal': lacking the energy to even pick a daisy.",
+    "check": {
+      "right": "His *lackadaisical* effort on the project earned him a disappointed look from the teacher.",
+      "wrong": "The *lackadaisical* intern stayed late every night, rechecking each number with intense focus."
+    }
+  },
+  {
+    "word": "ignominious",
+    "pos": "adjective",
+    "definition": "bringing public shame and disgrace, especially through a humiliating failure",
+    "definitionEdited": true,
+    "synonyms": [
+      "disgraceful",
+      "humiliating",
+      "shameful"
+    ],
+    "antonyms": [
+      "honorable",
+      "glorious"
+    ],
+    "sentences": [
+      "After boasting for weeks, the champions suffered an *ignominious* 40-0 defeat in front of their entire town.",
+      "The general's *ignominious* retreat, abandoning his troops and fleeing in disguise, ended his career in shame.",
+      "It was an *ignominious* end for the app: pulled from stores after leaking users' private messages."
+    ],
+    "hook": "IGNOMINIOUS → 'ig-NO-mini-us': 'no name' (Latin 'nomen'): your good name is gone.",
+    "check": {
+      "right": "The politician's *ignominious* exit from office followed the discovery of his fraud.",
+      "wrong": "The scientist made an *ignominious* discovery that brought her fame, awards, and worldwide admiration."
+    }
+  },
+  {
+    "word": "maudlin",
+    "pos": "adjective",
+    "definition": "overly sentimental in a weepy, exaggerated way",
+    "definitionEdited": true,
+    "synonyms": [
+      "mawkish",
+      "sappy",
+      "sentimental"
+    ],
+    "antonyms": [
+      "unsentimental",
+      "stoic"
+    ],
+    "sentences": [
+      "After two glasses of punch, my uncle grew *maudlin*, tearfully hugging strangers and recalling his old dog.",
+      "The movie's *maudlin* ending, with violins swelling while everyone sobbed in the rain, felt more manipulative than moving.",
+      "Unlike the dry, factual obituary, his *maudlin* poem gushed about 'the sweetest, saddest soul the world had ever lost.'"
+    ],
+    "hook": "MAUDLIN → from 'Magdalene', who was shown weeping in paintings: weepy and over-the-top.",
+    "check": {
+      "right": "The song was so *maudlin* that even the singer seemed to be fighting back exaggerated tears.",
+      "wrong": "Her *maudlin* tone as she announced the budget cuts sounded cold, harsh, and totally unemotional."
+    }
+  },
+  {
+    "word": "palliate",
+    "pos": "verb",
+    "definition": "ease the pain or severity of something without curing its cause",
+    "definitionEdited": true,
+    "synonyms": [
+      "alleviate",
+      "soothe",
+      "relieve"
+    ],
+    "antonyms": [
+      "aggravate",
+      "worsen"
+    ],
+    "sentences": [
+      "Medicine can only *palliate* the symptoms of the disease; it cannot remove what causes them.",
+      "Painting over the damp stain would *palliate* the problem for a month, but the leak would still be there.",
+      "Free snacks may *palliate* the long hours at the startup, yet they won't fix the exhaustion behind them."
+    ],
+    "hook": "PALLIATE → 'pal-ee-ate': a pal who covers the pain with a cloak (Latin 'pallium') but doesn't cure it.",
+    "check": {
+      "right": "Warm tea can *palliate* a sore throat, even though it won't cure the infection.",
+      "wrong": "The mayor's speech was meant to *palliate* the crisis by making the damage far worse than before."
+    }
+  },
+  {
+    "word": "burgeon",
+    "pos": "verb",
+    "definition": "grow or expand rapidly, like a plant putting out new shoots",
+    "definitionEdited": true,
+    "synonyms": [
+      "flourish",
+      "thrive",
+      "blossom"
+    ],
+    "antonyms": [
+      "wither",
+      "shrink"
+    ],
+    "sentences": [
+      "After one viral video, the tiny bakery's customer list began to *burgeon* from fifty to five thousand.",
+      "In spring, the buds on the old oak tree *burgeon* into thick green leaves within days.",
+      "Cities began to *burgeon* as farmers left the countryside to find factory work."
+    ],
+    "hook": "BURGEON → 'burger-on': picture a burger stand that grows into a huge chain.",
+    "check": {
+      "right": "Interest in the chess club began to *burgeon* once the school announced a cash prize.",
+      "wrong": "The town's population began to *burgeon* as families left in droves and shops closed."
+    }
+  },
+  {
+    "word": "deprecate",
+    "pos": "verb",
+    "definition": "to belittle or play down something, often one's own achievements, out of modesty",
+    "definitionEdited": true,
+    "synonyms": [
+      "belittle",
+      "disparage",
+      "minimize"
+    ],
+    "antonyms": [
+      "praise",
+      "applaud"
+    ],
+    "sentences": [
+      "Asked about her perfect score, she would *deprecate* her own effort and say she had simply gotten lucky.",
+      "The humble inventor would *deprecate* her breakthrough, insisting that any engineer could have built it.",
+      "He liked to *deprecate* his cooking, calling a flawless lasagna 'just something I threw together.'"
+    ],
+    "hook": "DEPRECATE → 'de-PRAISE-ate': take the praise down a notch.",
+    "check": {
+      "right": "The author tended to *deprecate* her bestselling novel as 'a little thing I scribbled.'",
+      "wrong": "The coach would *deprecate* his star player in front of the crowd, giving him the loudest praise possible."
+    },
+    "altSenses": [
+      {
+        "definition": "to express disapproval of something, calling it unwise or outdated",
+        "sentence": "Many teachers *deprecate* the habit of texting during class, warning that it ruins focus and manners.",
+        "avoid": [
+          "decry",
+          "denounce"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "inundate",
+    "pos": "verb",
+    "definition": "to overwhelm with far more of something than can be handled",
+    "definitionEdited": true,
+    "synonyms": [
+      "flood",
+      "swamp",
+      "overwhelm"
+    ],
+    "antonyms": [
+      "trickle",
+      "drain"
+    ],
+    "sentences": [
+      "After the contest announcement, emails began to *inundate* the teacher's inbox, hundreds arriving every hour.",
+      "Before the holiday, shoppers began to *inundate* the small store with so many orders that the staff could not keep up.",
+      "A single post about free pizza could *inundate* the dorm lounge with hungry students within minutes."
+    ],
+    "hook": "INUNDATE → 'in-UNDA' (Latin 'unda' = wave): waves rushing in over you.",
+    "check": {
+      "right": "Fans quickly *inundate* the ticket website whenever a famous band announces a tour.",
+      "wrong": "The bakery was nearly empty, since only one customer came to *inundate* it all day."
+    },
+    "altSenses": [
+      {
+        "definition": "to flood land with water, covering it completely",
+        "sentence": "Heavy storms threatened to *inundate* the valley, sending water over the fields and into the streets.",
+        "avoid": []
+      }
+    ]
+  },
+  {
+    "word": "exhort",
+    "pos": "verb",
+    "definition": "urge strongly and earnestly to do something, often in a speech",
+    "definitionEdited": true,
+    "synonyms": [
+      "urge",
+      "implore",
+      "encourage"
+    ],
+    "antonyms": [
+      "discourage",
+      "dissuade"
+    ],
+    "sentences": [
+      "At halftime, the coach tried to *exhort* his exhausted players to give one more push for the win.",
+      "Posters throughout the school *exhort* students to recycle, vote, and clean up after themselves.",
+      "The preacher would *exhort* the crowd to forgive their enemies, pleading with them over and over."
+    ],
+    "hook": "EXHORT → 'ex-HEART': you speak straight from the heart to push people to act.",
+    "check": {
+      "right": "The mayor will *exhort* citizens to conserve water during the drought.",
+      "wrong": "The coach began to *exhort* the players harshly for their mistakes, scolding them for ten minutes straight."
+    }
+  },
+  {
+    "word": "deride",
+    "pos": "verb",
+    "definition": "make fun of someone or something with scornful, mocking laughter",
+    "definitionEdited": true,
+    "synonyms": [
+      "mock",
+      "ridicule",
+      "scoff"
+    ],
+    "antonyms": [
+      "praise",
+      "admire"
+    ],
+    "sentences": [
+      "Classmates would *deride* his homemade invention, snickering that it looked like a toaster in a costume.",
+      "Critics at first tried to *deride* the new theory as nonsense, but later evidence proved it right.",
+      "It is cruel to *deride* a beginner's first attempt, laughing at mistakes that every learner makes."
+    ],
+    "hook": "DERIDE → 'de-RIDE': picture them laughing as they ride past and jeer at you.",
+    "check": {
+      "right": "Some fans *deride* the team's new mascot as a silly, ridiculous costume.",
+      "wrong": "The coach chose to *deride* the nervous rookie to build his confidence, complimenting his first attempt."
+    }
+  },
+  {
+    "word": "berate",
+    "pos": "verb",
+    "definition": "scold someone at length in an angry, harsh way",
+    "definitionEdited": true,
+    "synonyms": [
+      "rebuke",
+      "scold",
+      "upbraid"
+    ],
+    "antonyms": [
+      "praise",
+      "compliment"
+    ],
+    "sentences": [
+      "The furious driver began to *berate* the cyclist, shouting at him for a full five minutes at the red light.",
+      "Instead of fixing the problem, the boss would *berate* the staff in front of everyone until faces turned red.",
+      "Coach would *berate* the team after a loss, yelling about every dropped pass and missed tackle."
+    ],
+    "hook": "BERATE → 'be-RATE': he rates your mistakes out loud, loudly and angrily.",
+    "check": {
+      "right": "Furious about the missed deadline, the boss began to *berate* the intern for a full twenty minutes.",
+      "wrong": "The teacher will *berate* the class with gentle thanks and a friendly smile after the successful project."
+    }
+  },
+  {
+    "word": "embroil",
+    "pos": "verb",
+    "definition": "draw someone into a messy conflict or difficult situation",
+    "definitionEdited": true,
+    "synonyms": [
+      "entangle",
+      "involve",
+      "implicate"
+    ],
+    "antonyms": [
+      "extricate",
+      "free"
+    ],
+    "sentences": [
+      "I never meant to *embroil* my best friend in my fight with the landlord, but now she is stuck in it too.",
+      "Careless remarks online can *embroil* a whole team in a public scandal that none of them wanted.",
+      "The treaty threatened to *embroil* neighboring countries in a war that began over a single border dispute."
+    ],
+    "hook": "EMBROIL → sounds like 'in-broil': thrown into the heat of a boiling mess.",
+    "check": {
+      "right": "Don't *embroil* me in your argument; I would rather stay out of it.",
+      "wrong": "Firefighters worked to *embroil* the trapped family and lead them safely out of the building."
+    }
+  },
+  {
+    "word": "temerity",
+    "pos": "noun",
+    "definition": "reckless boldness, shown by daring to do something others would not",
+    "definitionEdited": true,
+    "synonyms": [
+      "audacity",
+      "nerve",
+      "gall"
+    ],
+    "antonyms": [
+      "timidity",
+      "caution"
+    ],
+    "sentences": [
+      "He had the *temerity* to correct the professor's math in front of three hundred students.",
+      "It took *temerity* for the rookie to challenge the reigning champion to a rematch on his first day.",
+      "An act of pure *temerity*: in her second week, the intern walked into the CEO's office and demanded a raise."
+    ],
+    "hook": "TEMERITY → \"tempt a rarity\": you tempt fate with nerve most people would never dare show.",
+    "check": {
+      "right": "She had the *temerity* to argue with the referee in front of thousands of fans.",
+      "wrong": "His *temerity* was obvious when he blushed, stammered, and quietly hid behind the curtain."
+    }
+  },
+  {
+    "word": "alacrity",
+    "pos": "noun",
+    "definition": "cheerful readiness and speed in responding to a request or chance",
+    "definitionEdited": true,
+    "synonyms": [
+      "eagerness",
+      "readiness",
+      "promptness"
+    ],
+    "antonyms": [
+      "reluctance",
+      "hesitation"
+    ],
+    "sentences": [
+      "When the teacher offered extra credit, Dana accepted with *alacrity* and finished it that very night.",
+      "Unlike last year, when he dragged his feet, he answered the call to volunteer with *alacrity*.",
+      "The crew rushed to the stage with *alacrity*, grinning as they set up the lights."
+    ],
+    "hook": "ALACRITY → 'a-lack-of-sloth-ity': you leap up with speed and a smile.",
+    "check": {
+      "right": "The puppy ran to the door with *alacrity* as soon as it heard the word 'walk.'",
+      "wrong": "He trudged to the chore with *alacrity*, dragging his feet and complaining the entire way."
+    }
+  },
+  {
+    "word": "equanimity",
+    "pos": "noun",
+    "definition": "calm, even temper, especially when facing difficulty or stress",
+    "definitionEdited": true,
+    "synonyms": [
+      "composure",
+      "calmness",
+      "poise"
+    ],
+    "antonyms": [
+      "agitation",
+      "panic"
+    ],
+    "sentences": [
+      "When the power went out in the middle of her speech, she met it with *equanimity* and simply lit a candle.",
+      "Unlike his panicking teammates, the goalie faced the penalty kick with complete *equanimity*.",
+      "Years of meditation had given the pilot the *equanimity* to stay calm even as the plane shook."
+    ],
+    "hook": "EQUANIMITY → 'equal' + 'mind': your mind stays level, equal in good times and bad.",
+    "check": {
+      "right": "She accepted the bad news with *equanimity*, sighed, and calmly made a new plan.",
+      "wrong": "He showed great *equanimity* by yelling, slamming the door, and throwing his books."
+    }
+  },
+  {
+    "word": "credulity",
+    "pos": "noun",
+    "definition": "a readiness to believe things without enough proof",
+    "definitionEdited": true,
+    "synonyms": [
+      "gullibility",
+      "naivety",
+      "trustfulness"
+    ],
+    "antonyms": [
+      "skepticism",
+      "doubt"
+    ],
+    "sentences": [
+      "The scam relied on the *credulity* of people who would believe any email promising a free vacation.",
+      "His *credulity* embarrassed him when he realized he had passed along a hoax without checking a single fact.",
+      "Unlike her skeptical sister, Priya's *credulity* meant she believed every rumor, even the silliest ones."
+    ],
+    "hook": "CREDULITY → 'credit': you give credit to every story, even false ones.",
+    "check": {
+      "right": "The con artist took advantage of the old man's *credulity* and sold him a fake painting.",
+      "wrong": "Her *credulity* showed when she demanded proof and double-checked every claim before believing it."
+    }
+  },
+  {
+    "word": "sycophant",
+    "pos": "noun",
+    "definition": "a person who flatters important people to win favor",
+    "definitionEdited": true,
+    "synonyms": [
+      "toady",
+      "flatterer",
+      "lackey"
+    ],
+    "antonyms": [
+      "critic",
+      "rebel"
+    ],
+    "sentences": [
+      "The CEO surrounded himself with a *sycophant* at every seat, each one laughing at his jokes and agreeing with every idea.",
+      "A true friend tells you the truth, while a *sycophant* only says what you want to hear in order to win favor.",
+      "Everyone knew the *sycophant* in the office, who brought the boss coffee daily and praised every email he sent."
+    ],
+    "hook": "SYCOPHANT → 'sick-o-fant': sickeningly fawning, like an elephant (fant) trailing the boss.",
+    "check": {
+      "right": "The king's court was full of every *sycophant* eager to praise his smallest decision.",
+      "wrong": "The honest editor was a *sycophant* who bluntly told the author exactly what was wrong with the book."
+    }
+  },
+  {
+    "word": "impudence",
+    "pos": "noun",
+    "definition": "rude boldness that shows disrespect, especially toward someone older or in charge",
+    "definitionEdited": true,
+    "synonyms": [
+      "insolence",
+      "cheek",
+      "sauce"
+    ],
+    "antonyms": [
+      "respect",
+      "politeness"
+    ],
+    "sentences": [
+      "The boy's *impudence* shocked the class when he told the substitute teacher to 'sit down and relax.'",
+      "She had the *impudence* to roll her eyes at the judge while he was speaking.",
+      "Unlike his respectful siblings, Leo showed *impudence* by talking back to every adult at the party."
+    ],
+    "hook": "IMPUDENCE → 'im-PUDDLE-ence': like stomping in a puddle to splash your elders.",
+    "check": {
+      "right": "His *impudence* got him sent to the principal after he mocked the teacher's accent.",
+      "wrong": "She won the award for her *impudence*, always speaking with great respect and humility."
+    }
+  },
+  {
+    "word": "encumbrance",
+    "pos": "noun",
+    "definition": "a burden or obstacle that weighs you down and hinders your movement or progress",
+    "definitionEdited": true,
+    "synonyms": [
+      "burden",
+      "hindrance",
+      "impediment"
+    ],
+    "antonyms": [
+      "help",
+      "asset"
+    ],
+    "sentences": [
+      "The hiker's heavy tent became an *encumbrance* on the steep trail, slowing him until he finally left it behind.",
+      "For the young entrepreneur, a huge pile of debt was an *encumbrance* that blocked every new project.",
+      "A long, trailing gown can be an *encumbrance* when you are trying to run for the bus."
+    ],
+    "hook": "ENCUMBRANCE → 'in-CUMBER-some': so cumbersome that it weighs you down.",
+    "check": {
+      "right": "The old furniture was an *encumbrance* when we moved into the tiny apartment.",
+      "wrong": "The scholarship was a generous *encumbrance* that paid her tuition for all four years of college."
+    }
+  }
+]

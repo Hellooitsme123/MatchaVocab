@@ -1,0 +1,416 @@
+[
+ {
+  "word": "benevolent",
+  "pos": "adjective",
+  "definition": "kind and generous, wishing to do good for others",
+  "definitionEdited": true,
+  "synonyms": ["kindly", "charitable", "generous"],
+  "antonyms": ["malicious", "spiteful"],
+  "sentences": [
+    "The *benevolent* old baker quietly handed out leftover bread to anyone who looked hungry, never asking for a cent.",
+    "Instead of punishing the nervous new intern for the error, the *benevolent* manager spent an hour patiently showing her the right way.",
+    "A *benevolent* donor paid off every overdue lunch balance in the school district, wanting nothing in return, not even a thank-you."
+  ],
+  "hook": "BENEVOLENT → 'bene' = good, 'vol' = wish: a person who wishes you well.",
+  "check": {
+    "right": "The *benevolent* neighbor shoveled the whole street each winter so that no one would get stuck.",
+    "wrong": "The *benevolent* dictator seized the farmland and jailed anyone who complained about it."
+  }
+ },
+ {
+  "word": "amenable",
+  "pos": "adjective",
+  "definition": "willing to go along with a request or suggestion; easy to persuade",
+  "definitionEdited": true,
+  "synonyms": ["agreeable", "compliant", "receptive"],
+  "antonyms": ["defiant", "obstinate"],
+  "sentences": [
+    "Unlike her stubborn brother, Maya was *amenable* to changing the movie plan when the group voted for something else.",
+    "The landlord was *amenable* to a later rent date once the tenants explained their paychecks would be delayed.",
+    "Our coach, usually rigid about practice times, proved *amenable* when we asked to move the session so everyone could attend the science fair."
+  ],
+  "hook": "AMENABLE → sounds like 'I mean, able': 'I mean, I'm able to do it your way.'",
+  "check": {
+    "right": "The committee was *amenable* to the student's proposal and approved it with only minor changes.",
+    "wrong": "She was *amenable* to every insult, snapping back at anyone who criticized her."
+  }
+ },
+ {
+  "word": "lucrative",
+  "pos": "adjective",
+  "definition": "bringing in a large amount of money; very profitable",
+  "definitionEdited": true,
+  "synonyms": ["profitable", "moneymaking", "rewarding"],
+  "antonyms": ["unprofitable", "fruitless"],
+  "sentences": [
+    "Her small baking hobby turned into a *lucrative* business, earning more each month than her old office job ever paid.",
+    "Although being a street musician sounded fun, it was hardly *lucrative*: most days he went home with barely enough for dinner.",
+    "The video game studio signed a *lucrative* deal that made every member of the tiny team a millionaire."
+  ],
+  "hook": "LUCRATIVE → 'luck-rative': it feels like you got lucky with cash.",
+  "check": {
+    "right": "Selling rare sneakers online proved a *lucrative* side job, adding thousands of dollars to his savings.",
+    "wrong": "The charity's *lucrative* bake sale lost money and left the volunteers with a pile of unsold cookies."
+  }
+ },
+ {
+  "word": "aspire",
+  "pos": "verb",
+  "definition": "to have a strong desire to achieve something high or ambitious",
+  "definitionEdited": true,
+  "synonyms": ["strive", "yearn", "aim"],
+  "antonyms": ["abandon", "settle"],
+  "sentences": [
+    "Growing up in a tiny town with one stoplight, Dana would *aspire* to become an astronaut and study the stars from orbit.",
+    "Many young chefs *aspire* to earn a famous restaurant's top honor, practicing their knife skills for hours every night.",
+    "Do not merely dream: if you *aspire* to run a marathon, you must start training months before race day."
+  ],
+  "hook": "ASPIRE → 'a spire': reach up like a tall spire pointing to the sky.",
+  "check": {
+    "right": "Many students *aspire* to attend a top university and plan their studies years in advance.",
+    "wrong": "He decided to *aspire* the broken pipe so the water would stop leaking."
+  }
+ },
+ {
+  "word": "adversity",
+  "pos": "noun",
+  "definition": "serious hardship or misfortune that tests a person's strength",
+  "definitionEdited": true,
+  "synonyms": ["hardship", "misfortune", "trouble"],
+  "antonyms": ["prosperity", "good fortune"],
+  "sentences": [
+    "After losing her home in a flood, the family faced great *adversity*, yet they rebuilt step by step with help from neighbors.",
+    "Some champions are shaped by *adversity*: the swimmer trained through injury, poverty and doubt before winning her first medal.",
+    "It is easy to stay cheerful when life is smooth; true character shows up in times of *adversity*."
+  ],
+  "hook": "ADVERSITY → 'adverse' conditions: the universe is against you, so you must push back.",
+  "check": {
+    "right": "Her calm response to *adversity* inspired everyone when the team lost its funding and its field.",
+    "wrong": "The lottery winner celebrated his sudden *adversity* by buying a boat and a new house."
+  }
+ },
+ {
+  "word": "equitable",
+  "pos": "adjective",
+  "definition": "treating everyone fairly and impartially, giving each what is due",
+  "definitionEdited": true,
+  "synonyms": ["fair", "just", "impartial"],
+  "antonyms": ["biased", "unjust"],
+  "sentences": [
+    "To make the split *equitable*, the roommates divided the rent by room size so the person in the tiny closet-sized bedroom paid less.",
+    "The judge's ruling was *equitable*: both sides were heard, and each received what it deserved given what it had lost.",
+    "Fans called the new salary system *equitable* because every player, no matter how famous, was paid by the same rules."
+  ],
+  "hook": "EQUITABLE → starts like 'equal': everyone gets a fair share of the pizza.",
+  "check": {
+    "right": "The teachers wanted an *equitable* way to grade, so every student was judged by the same rubric.",
+    "wrong": "The *equitable* prize went entirely to the captain because he was the loudest player."
+  }
+ },
+ {
+  "word": "encompass",
+  "pos": "verb",
+  "definition": "to include or surround a wide range of things within its scope",
+  "definitionEdited": true,
+  "synonyms": ["include", "embrace", "span"],
+  "antonyms": ["exclude", "omit"],
+  "sentences": [
+    "The national park will *encompass* forests, two lakes, a desert canyon and several hundred miles of hiking trails.",
+    "A good history course should *encompass* more than dates and kings; it must also cover everyday life, trade and ideas.",
+    "The old city wall was built to *encompass* the whole town, with the market, the church and every farm inside its ring."
+  ],
+  "hook": "ENCOMPASS → 'en-' + 'compass': draw a circle with a compass around everything.",
+  "check": {
+    "right": "The final exam will *encompass* all the units we studied this year, from fractions to geometry.",
+    "wrong": "The magician's trick will *encompass* the audience by tricking them into thinking he vanished."
+  }
+ },
+ {
+  "word": "meticulous",
+  "pos": "adjective",
+  "definition": "extremely careful about small details; thorough and exact",
+  "definitionEdited": true,
+  "synonyms": ["thorough", "painstaking", "careful"],
+  "antonyms": ["careless", "sloppy"],
+  "sentences": [
+    "The watchmaker was *meticulous*, checking every tiny gear under a magnifying glass before closing the case.",
+    "Unlike her careless lab partner, Priya kept *meticulous* notes, recording each measurement to the last decimal.",
+    "A *meticulous* editor, he caught a missing comma on page 212 that three earlier readers had missed."
+  ],
+  "hook": "METICULOUS → 'meticulous' sounds like 'metic-you-less': you leave no detail less than perfect.",
+  "check": {
+    "right": "Her *meticulous* packing list included every charger, ticket and medicine, so nothing was forgotten.",
+    "wrong": "He was *meticulous* about the project, throwing it together in ten minutes without checking anything."
+  }
+ },
+ {
+  "word": "proponent",
+  "pos": "noun",
+  "definition": "a person who publicly supports and argues in favor of an idea or plan",
+  "definitionEdited": true,
+  "synonyms": ["advocate", "supporter", "champion"],
+  "antonyms": ["opponent", "critic"],
+  "sentences": [
+    "As a leading *proponent* of later school start times, Dr. Lee gave talks and wrote articles showing that teens need more sleep.",
+    "The mayor, a longtime *proponent* of bike lanes, spoke at three meetings in favor of building more of them.",
+    "While her rivals attacked the idea, the senator was its loudest *proponent* and defended it on every news show."
+  ],
+  "hook": "PROPONENT → PRO + opponent: the 'pro' side of the debate.",
+  "check": {
+    "right": "A *proponent* of recycling, she convinced her whole school to start sorting plastic and paper.",
+    "wrong": "As a *proponent* of the new rule, he protested loudly against it and urged everyone to vote no."
+  }
+ },
+ {
+  "word": "egalitarian",
+  "pos": "adjective",
+  "definition": "believing that all people should have equal rights and opportunities",
+  "definitionEdited": true,
+  "synonyms": ["democratic", "classless", "equal"],
+  "antonyms": ["elitist", "hierarchical"],
+  "sentences": [
+    "The startup had an *egalitarian* culture: the CEO answered to the same rules as the interns, and everyone shared one open office.",
+    "Rather than ranking members by wealth, the *egalitarian* village gave every household one vote and a matching portion of the harvest.",
+    "Her *egalitarian* view meant that she opposed special treatment for the rich and wanted every student to start with the same opportunities."
+  ],
+  "hook": "EGALITARIAN → sounds like 'equal-itarian': an equal-for-all believer.",
+  "check": {
+    "right": "The club's *egalitarian* rules gave new members the same voting power as longtime ones.",
+    "wrong": "The *egalitarian* king insisted that only nobles could vote, since commoners knew too little."
+  }
+ },
+ {
+  "word": "tenet",
+  "pos": "noun",
+  "definition": "a basic principle or belief held by a group, religion or philosophy",
+  "definitionEdited": true,
+  "synonyms": ["principle", "doctrine", "belief"],
+  "antonyms": ["heresy"],
+  "sentences": [
+    "A central *tenet* of the club was that every member must help clean up after every meeting, no exceptions.",
+    "Honesty is a core *tenet* of the school's honor code, and it applies to tests, essays and lab reports alike.",
+    "One *tenet* of the scientific method is that any claim must be backed by evidence others can test."
+  ],
+  "hook": "TENET → sounds like 'ten it': ten rules the group holds on to.",
+  "check": {
+    "right": "Respect for nature is a basic *tenet* of the group's philosophy, shaping everything they do.",
+    "wrong": "He rented a small *tenet* in the city, with a bedroom and a tiny kitchen."
+  }
+ },
+ {
+  "word": "irreverent",
+  "pos": "adjective",
+  "definition": "disrespectful toward things that are usually treated seriously, often in a joking way",
+  "definitionEdited": true,
+  "synonyms": ["disrespectful", "flippant", "cheeky"],
+  "antonyms": ["reverent", "respectful"],
+  "sentences": [
+    "The comedian's *irreverent* jokes about the school assembly had the students laughing and the principal frowning.",
+    "While the rest of the class sat silent at the solemn ceremony, Theo made an *irreverent* comment that earned a stern look.",
+    "The magazine was known for its *irreverent* tone, poking fun at presidents, scholars and everything else people take seriously."
+  ],
+  "hook": "IRREVERENT → 'ir-' (not) + 'reverent': no bowing, just joking.",
+  "check": {
+    "right": "His *irreverent* parody of the formal speech made even the speaker laugh.",
+    "wrong": "She was *irreverent* about the injured hiker, tending him with great care and worry."
+  }
+ },
+ {
+  "word": "squander",
+  "pos": "verb",
+  "definition": "to waste money, time or chances foolishly instead of using them well",
+  "definitionEdited": true,
+  "synonyms": ["waste", "fritter", "blow"],
+  "antonyms": ["conserve", "save"],
+  "sentences": [
+    "He was handed a large inheritance but chose to *squander* it on fancy cars and parties, and within a year it was gone.",
+    "Don't *squander* your study hour scrolling on your phone when the test is tomorrow.",
+    "The team seemed likely to *squander* its ten-point lead by making careless mistakes in the final minutes."
+  ],
+  "hook": "SQUANDER → 'squander' sounds like 'square under': money falls under the square and disappears.",
+  "check": {
+    "right": "Don't *squander* your allowance on candy if you want to save for a bike.",
+    "wrong": "The family decided to *squander* a little each week to build up their savings."
+  }
+ },
+ {
+  "word": "deplete",
+  "pos": "verb",
+  "definition": "to use up so much of a supply that little remains",
+  "definitionEdited": true,
+  "synonyms": ["drain", "exhaust", "use up"],
+  "antonyms": ["replenish", "restock"],
+  "sentences": [
+    "Pumping water from the well all summer will *deplete* it, leaving the farm with nothing for the fall.",
+    "A week of heavy hiking can *deplete* your energy, so pack extra snacks for the final climb.",
+    "The sudden rush of shoppers will *deplete* the store's stock of flashlights before the storm even arrives."
+  ],
+  "hook": "DEPLETE → 'de-' (down) + 'plete' (full): take full down to empty.",
+  "check": {
+    "right": "Overfishing can *deplete* the ocean's fish, leaving few for future years.",
+    "wrong": "The farmers will *deplete* the pond by adding more fish and water every spring."
+  }
+ },
+ {
+  "word": "extraneous",
+  "pos": "adjective",
+  "definition": "not part of the subject at hand; unnecessary or irrelevant",
+  "definitionEdited": true,
+  "synonyms": ["irrelevant", "unnecessary", "superfluous"],
+  "antonyms": ["essential", "relevant"],
+  "sentences": [
+    "The editor deleted every *extraneous* detail from the essay, such as the long story about the author's lunch, so the main argument stood out.",
+    "Turn off *extraneous* noise, like the TV in the background, so you can focus on the problem.",
+    "The detective ignored the *extraneous* clues, like the muddy boots, and focused on the one fingerprint that mattered."
+  ],
+  "hook": "EXTRANEOUS → 'extra' + 'neous': extra stuff you don't need.",
+  "check": {
+    "right": "Cut the *extraneous* sentences from your report so only the key points remain.",
+    "wrong": "The *extraneous* ingredient, flour, was the main part of the cake recipe."
+  }
+ },
+ {
+  "word": "ascribe",
+  "pos": "verb",
+  "definition": "to say that something is caused by or belongs to a particular person or thing",
+  "definitionEdited": true,
+  "synonyms": ["attribute", "credit", "assign"],
+  "antonyms": ["disclaim"],
+  "sentences": [
+    "Scholars *ascribe* the poem to a writer from the twelfth century, although no name appears on the manuscript.",
+    "It is unfair to *ascribe* the whole team's victory to one player when everyone worked hard.",
+    "Doctors *ascribe* the patient's recovery to the new medicine, since he improved right after taking it."
+  ],
+  "hook": "ASCRIBE → 'a-scribe': a scribe writes a name on it, saying 'this came from you.'",
+  "check": {
+    "right": "Many people *ascribe* the old proverb to a famous philosopher, though no one is certain.",
+    "wrong": "Please *ascribe* the document by signing the bottom of the page in pen."
+  }
+ },
+ {
+  "word": "surmise",
+  "pos": "verb",
+  "definition": "to guess or conclude something from limited evidence, without proof",
+  "definitionEdited": true,
+  "synonyms": ["guess", "infer", "suppose"],
+  "antonyms": ["know", "verify"],
+  "sentences": [
+    "Seeing the muddy paw prints and an empty plate, we could only *surmise* that the dog had been in the kitchen.",
+    "From the closed curtains and silent house, I *surmise* that no one is home, but I can't be certain.",
+    "Without any record of the ship's fate, historians can only *surmise* what happened to it from a few scattered clues."
+  ],
+  "hook": "SURMISE → 'sir, my size': 'Sir, I guess my size is medium.'",
+  "check": {
+    "right": "From her tired eyes, I *surmise* that she stayed up all night studying.",
+    "wrong": "The lawyer had the signed contract and video, so he could *surmise* the verdict with total certainty."
+  }
+ },
+ {
+  "word": "anachronism",
+  "pos": "noun",
+  "definition": "something out of its proper time period, especially in a story or setting",
+  "definitionEdited": true,
+  "synonyms": ["misplacement", "mistiming"],
+  "antonyms": ["contemporary"],
+  "sentences": [
+    "A wristwatch on a Roman soldier in the movie was an *anachronism* that made the history teacher groan.",
+    "The play set in medieval times included a knight checking a smartphone, a clumsy *anachronism* that confused the audience.",
+    "Using a typewriter in the age of laptops seems an *anachronism*, yet some novelists still love it."
+  ],
+  "hook": "ANACHRONISM → 'ana' + 'chron' (time): wrong time, like a clock in a cave painting.",
+  "check": {
+    "right": "A horse-drawn carriage in a modern city feels like an *anachronism* from another century.",
+    "wrong": "The film's *anachronism* was its perfect, careful accuracy about the era's clothing and buildings."
+  }
+ },
+ {
+  "word": "verbose",
+  "pos": "adjective",
+  "definition": "using far more words than needed, in a wordy and tiring way",
+  "definitionEdited": true,
+  "synonyms": ["wordy", "long-winded", "rambling"],
+  "antonyms": ["concise", "brief"],
+  "sentences": [
+    "The speaker was so *verbose* that a simple answer took twenty minutes and half the audience fell asleep.",
+    "Instead of a *verbose* essay that rambled for ten pages, the teacher wanted a crisp two-page summary.",
+    "His emails were *verbose*, stuffed with long sentences and repeated points, so I skimmed them for the one line that mattered."
+  ],
+  "hook": "VERBOSE → 'verb' + 'ose': a flood of verbs and words pouring out.",
+  "check": {
+    "right": "The *verbose* manual used five pages to explain how to press one button.",
+    "wrong": "Her *verbose* reply, a single word, left the class confused about what she meant."
+  }
+ },
+ {
+  "word": "cacophonous",
+  "pos": "adjective",
+  "definition": "harsh, jarring and unpleasant to hear, like many clashing noises at once",
+  "definitionEdited": true,
+  "synonyms": ["discordant", "harsh", "noisy"],
+  "antonyms": ["euphonious", "melodious"],
+  "sentences": [
+    "The *cacophonous* band, with its screeching violins and clashing drums, sent the neighbors running to close their windows.",
+    "At lunch the cafeteria was *cacophonous*: trays crashing, voices shouting and chairs scraping all at once.",
+    "Unlike the sweet, gentle morning birdsong, the traffic outside produced a *cacophonous* roar of horns and engines."
+  ],
+  "hook": "CACOPHONOUS → 'caca' + 'phone': a phone full of awful, bad sounds.",
+  "check": {
+    "right": "The *cacophonous* orchestra tuning up filled the hall with squeaks and honks.",
+    "wrong": "The choir's *cacophonous* harmony was so sweet and smooth that the crowd was moved to tears."
+  }
+ },
+ {
+  "word": "promulgate",
+  "pos": "verb",
+  "definition": "to make a law, belief or idea widely known by announcing it officially",
+  "definitionEdited": true,
+  "synonyms": ["proclaim", "announce", "publicize"],
+  "antonyms": ["conceal", "suppress"],
+  "sentences": [
+    "The new government will *promulgate* the law next week, posting it in every town square so no citizen can claim ignorance.",
+    "Early missionaries traveled far to *promulgate* their faith, preaching in villages across the region.",
+    "Some websites *promulgate* false rumors so quickly that millions see them before anyone can correct the facts."
+  ],
+  "hook": "PROMULGATE → 'pro-mull-gate': mull it over, then open the gate and shout it out.",
+  "check": {
+    "right": "The council will *promulgate* the new rules by posting them on every school door.",
+    "wrong": "The spy was ordered to *promulgate* the secret plan by keeping it hidden from everyone."
+  }
+ },
+ {
+  "word": "tractable",
+  "pos": "adjective",
+  "definition": "easy to control, guide or shape; willing to be led",
+  "definitionEdited": true,
+  "synonyms": ["manageable", "docile", "obedient"],
+  "antonyms": ["unruly", "stubborn"],
+  "sentences": [
+    "The young horse was *tractable* and calm, letting even a beginner lead it around the ring without a fuss.",
+    "Unlike the stubborn old mule, the new puppy was *tractable* and learned to sit after only two lessons.",
+    "Soft, *tractable* clay is easy to shape, but hard metal needs heat and force before it will bend."
+  ],
+  "hook": "TRACTABLE → sounds like 'tractor-able': you can pull it along like a tractor.",
+  "check": {
+    "right": "The *tractable* students followed the instructions and finished the lab quickly.",
+    "wrong": "The *tractable* mule refused to move, kicking at anyone who tried to lead it."
+  }
+ },
+ {
+  "word": "soporific",
+  "pos": "adjective",
+  "definition": "causing drowsiness or sleep; making people want to nod off",
+  "definitionEdited": true,
+  "synonyms": ["sleep-inducing", "drowsy", "tedious"],
+  "antonyms": ["stimulating", "invigorating"],
+  "sentences": [
+    "The teacher's slow, monotone lecture had a *soporific* effect, and by minute ten half the class had their heads down.",
+    "Warm tea and a quiet room can be *soporific*, which is why I never read my hardest chapter after dinner.",
+    "Some medicines are *soporific*, so doctors warn patients not to drive after taking them."
+  ],
+  "hook": "SOPORIFIC → 'sofa-rific': a sofa makes you sleepy.",
+  "check": {
+    "right": "The *soporific* hum of the train sent several passengers drifting off to sleep.",
+    "wrong": "The *soporific* energy drink kept the whole team wide awake and bouncing off the walls."
+  }
+ }
+]

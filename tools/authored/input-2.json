@@ -1,0 +1,430 @@
+[
+ {
+  "word": "pragmatic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "concerned with practical matters",
+  "synonyms": [
+   "matter-of-fact",
+   "practical"
+  ],
+  "antonyms": [
+   "impractical"
+  ],
+  "flags": []
+ },
+ {
+  "word": "disingenuous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not straightforward or candid; giving a false appearance of frankness",
+  "synonyms": [
+   "artful",
+   "distorted",
+   "misrepresented"
+  ],
+  "antonyms": [
+   "ingenuous"
+  ],
+  "flags": [
+   "definition contains bank word(s): candid",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "caustic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "harsh or corrosive in tone",
+  "synonyms": [
+   "acerb",
+   "acerbic",
+   "acid",
+   "acrid"
+  ],
+  "antonyms": [
+   "pleasant"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "exorbitant",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "greatly exceeding bounds of reason or moderation",
+  "synonyms": [
+   "extortionate",
+   "outrageous",
+   "steep",
+   "unconscionable"
+  ],
+  "antonyms": [
+   "moderate"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "belligerent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "characteristic of an enemy or one eager to fight",
+  "synonyms": [
+   "aggressive",
+   "hostile"
+  ],
+  "antonyms": [
+   "amicable"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "innocuous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not injurious to physical or mental health",
+  "synonyms": [
+   "innoxious"
+  ],
+  "antonyms": [
+   "noxious"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "auspicious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "auguring favorable circumstances and good luck",
+  "synonyms": [
+   "bright",
+   "hopeful",
+   "fortunate",
+   "rosy"
+  ],
+  "antonyms": [
+   "inauspicious"
+  ],
+  "flags": []
+ },
+ {
+  "word": "enigmatic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not clear to the understanding",
+  "synonyms": [
+   "puzzling",
+   "incomprehensible",
+   "uncomprehensible"
+  ],
+  "antonyms": [
+   "comprehensible"
+  ],
+  "flags": []
+ },
+ {
+  "word": "complacent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "contented to a fault with oneself or one's actions",
+  "synonyms": [
+   "self-satisfied",
+   "self-complacent",
+   "contented",
+   "content"
+  ],
+  "antonyms": [
+   "discontented"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "precarious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not secure; beset with difficulties",
+  "synonyms": [
+   "shaky",
+   "insecure",
+   "unsafe"
+  ],
+  "antonyms": [
+   "secure"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "sporadic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "recurring in scattered and irregular or unpredictable instances",
+  "synonyms": [
+   "fitful",
+   "spasmodic",
+   "intermittent",
+   "periodic"
+  ],
+  "antonyms": [
+   "continual"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "eclectic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "selecting what seems best of various styles or ideas",
+  "synonyms": [
+   "discriminating"
+  ],
+  "antonyms": [
+   "undiscriminating"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "mitigate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "lessen or to try to lessen the seriousness or extent of",
+  "synonyms": [
+   "extenuate",
+   "palliate"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as palliate"
+  ]
+ },
+ {
+  "word": "preclude",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "keep from happening or arising; make impossible",
+  "synonyms": [
+   "prevent",
+   "forestall",
+   "foreclose",
+   "forbid"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dispel",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "force to go away; used both with concrete and metaphoric meanings",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "relinquish",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "part with a possession or right",
+  "synonyms": [
+   "release",
+   "resign",
+   "free"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "circumvent",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "surround so as to force to give up",
+  "synonyms": [
+   "besiege",
+   "beleaguer",
+   "surround"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "discern",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "detect with the senses",
+  "synonyms": [
+   "spot",
+   "recognize",
+   "recognise",
+   "distinguish"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "hamper",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "prevent the progress or free movement of",
+  "synonyms": [
+   "halter",
+   "cramp",
+   "strangle"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "allocate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "distribute according to a plan or set apart for a special purpose",
+  "synonyms": [
+   "apportion"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "penchant",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a strong liking",
+  "synonyms": [
+   "preference",
+   "predilection",
+   "taste"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tenacity",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "persistent determination",
+  "synonyms": [
+   "doggedness",
+   "perseverance",
+   "persistence",
+   "persistency"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "epiphany",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a divine manifestation",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "pretext",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "something serving to conceal plans; a fictitious reason that is concocted in order to conceal the real reason",
+  "synonyms": [
+   "stalking-horse"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "epitome",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a standard or typical example",
+  "synonyms": [
+   "prototype",
+   "paradigm",
+   "image"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "deterrent",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "something immaterial that interferes with or delays action or progress",
+  "synonyms": [
+   "hindrance",
+   "hinderance",
+   "impediment",
+   "balk"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rapport",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a relationship of mutual understanding or trust and agreement between people",
+  "synonyms": [
+   "resonance"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ }
+]

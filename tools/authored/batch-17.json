@@ -1,0 +1,666 @@
+[
+ {
+  "word": "unprecedented",
+  "pos": "adjective",
+  "definition": "never done or known before; without any earlier example",
+  "definitionEdited": true,
+  "synonyms": [
+   "unheard-of",
+   "unparalleled",
+   "groundbreaking"
+  ],
+  "antonyms": [
+   "ordinary",
+   "routine",
+   "common"
+  ],
+  "sentences": [
+   "No team in the school's hundred-year history had ever won every game, so the perfect season was *unprecedented*.",
+   "Historians could find no earlier case of a river flooding in that desert, calling the disaster *unprecedented*.",
+   "The app's launch was *unprecedented* in our office: nothing like it had ever happened here, so nobody knew what to do."
+  ],
+  "hook": "UNPRECEDENTED → 'un-PRESIDENT-ed': no president ever did it before.",
+  "check": {
+   "right": "The scientists were stunned by the *unprecedented* heat, which broke every record ever kept for that city.",
+   "wrong": "The cafeteria served the same *unprecedented* grilled cheese it had made every Friday for years."
+  }
+ },
+ {
+  "word": "vehement",
+  "pos": "adjective",
+  "definition": "showing intense, forceful emotion or conviction, especially when arguing or objecting",
+  "definitionEdited": true,
+  "synonyms": [
+   "fervent",
+   "passionate",
+   "fierce"
+  ],
+  "antonyms": [
+   "mild",
+   "apathetic",
+   "restrained"
+  ],
+  "sentences": [
+   "Calm during most meetings, Dana grew red-faced and loud with *vehement* objections when the club tried to cut the art budget.",
+   "The senator's *vehement* denial, delivered with pounding fists and a raised voice, left no doubt how strongly she felt.",
+   "Her *vehement* protest, shouted across the whole gym, made the referee reconsider the call."
+  ],
+  "hook": "VEHEMENT → 'VEE-hement': a Very HE-MEN-like blast of feeling.",
+  "check": {
+   "right": "Mia gave a *vehement* defense of her friend, insisting loudly that the accusation was completely false.",
+   "wrong": "He gave a *vehement* shrug and quietly said he had no opinion either way."
+  }
+ },
+ {
+  "word": "vilify",
+  "pos": "verb",
+  "definition": "to speak or write about someone in a cruelly negative way to ruin their reputation",
+  "definitionEdited": true,
+  "synonyms": [
+   "slander",
+   "smear",
+   "denigrate"
+  ],
+  "antonyms": [
+   "praise",
+   "extol",
+   "defend"
+  ],
+  "sentences": [
+   "Rival campaigns tried to *vilify* the mayor by spreading rumors that painted her as a thief and a liar.",
+   "Online trolls will often *vilify* a gamer over one mistake, flooding his page with nasty posts until his good name is gone.",
+   "Newspapers of the era would *vilify* anyone who criticized the king, portraying them as traitors and monsters."
+  ],
+  "hook": "VILIFY → 'VILE-ify': to make someone sound VILE.",
+  "check": {
+   "right": "The tabloid set out to *vilify* the coach, printing exaggerated stories to turn fans against him.",
+   "wrong": "The class decided to *vilify* the retiring principal with a party and a heartfelt thank-you speech."
+  }
+ },
+ {
+  "word": "whimsical",
+  "pos": "adjective",
+  "definition": "playfully quaint or fanciful, in an odd and charming way",
+  "definitionEdited": true,
+  "synonyms": [
+   "quirky",
+   "playful",
+   "fanciful"
+  ],
+  "antonyms": [
+   "serious",
+   "practical",
+   "sensible"
+  ],
+  "sentences": [
+   "Instead of a plain mailbox, he built a *whimsical* one shaped like a smiling frog wearing a top hat.",
+   "The author's *whimsical* illustrations, with teacups that had legs and clouds that wore glasses, delighted the children.",
+   "Unlike the grim office next door, her *whimsical* studio was full of polka-dot curtains and a ceiling painted like a night sky."
+  ],
+  "hook": "WHIMSICAL → 'whim-sick-al': a mind full of silly WHIMs and dreams.",
+  "check": {
+   "right": "The bakery's *whimsical* cakes, shaped like sleeping cats and tiny castles, made everyone smile.",
+   "wrong": "The accountant's *whimsical* spreadsheet was so strict and exact that nobody could find a single error."
+  }
+ },
+ {
+  "word": "zenith",
+  "pos": "noun",
+  "definition": "the highest point or peak of something, such as a career or an empire's power",
+  "definitionEdited": true,
+  "synonyms": [
+   "peak",
+   "summit",
+   "pinnacle",
+   "apex"
+  ],
+  "antonyms": [
+   "nadir",
+   "bottom"
+  ],
+  "sentences": [
+   "Winning the national title at age twenty-two marked the *zenith* of her swimming career; every year after that she slowed down.",
+   "At its *zenith* in the 1100s, the empire controlled trade routes across three continents, before slowly declining.",
+   "For the band, the sold-out stadium show was the *zenith* of their fame, and nothing they did afterward ever matched it."
+  ],
+  "hook": "ZENITH → 'ZEE-nith': the end of the alphabet, Z, is the very top of the climb.",
+  "check": {
+   "right": "The novel's *zenith* comes in chapter ten, the most powerful scene in the whole book.",
+   "wrong": "After losing his job and his savings, he hit the *zenith* of his life and had nowhere to go but up."
+  },
+  "altSenses": [
+   {
+    "definition": "the point in the sky directly above an observer",
+    "sentence": "At noon in the tropics, the sun sits almost at the *zenith*, so upright sticks cast hardly any shadow.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "abjure",
+  "pos": "verb",
+  "definition": "to solemnly give up a belief or practice, often with a public vow",
+  "definitionEdited": true,
+  "synonyms": [
+   "renounce",
+   "forswear",
+   "disavow"
+  ],
+  "antonyms": [
+   "embrace",
+   "adopt",
+   "espouse"
+  ],
+  "sentences": [
+   "Before joining the monastery, he had to *abjure* his love of luxury and swear to live simply for the rest of his life.",
+   "The old king made his son *abjure* any claim to the throne in a ceremony watched by the whole court.",
+   "After the scandal, the athlete stood before reporters and vowed to *abjure* the drug and every shortcut for good."
+  ],
+  "hook": "ABJURE → 'ab-JURE': swear (JURor, JURy) AWAY from something.",
+  "check": {
+   "right": "As part of the treaty, the rebels promised to *abjure* violence and never again take up arms.",
+   "wrong": "The senator chose to *abjure* her opponent's insult by taking back one sentence she had said earlier."
+  }
+ },
+ {
+  "word": "anathema",
+  "pos": "noun",
+  "definition": "something or someone intensely hated or shunned",
+  "definitionEdited": true,
+  "synonyms": [
+   "abomination",
+   "bane",
+   "pariah"
+  ],
+  "antonyms": [
+   "blessing",
+   "favorite",
+   "delight"
+  ],
+  "sentences": [
+   "To a lifelong vegetarian, a steakhouse dinner was *anathema*, something she would flee rather than sit through.",
+   "Cheating is *anathema* to the honor society; any member caught doing it is thrown out at once.",
+   "In the town's small-minded view, new ideas were *anathema*, and anyone who proposed change was shunned."
+  ],
+  "hook": "ANATHEMA → 'ANA-THEMA': 'Ana's theme' is a song she can't stand.",
+  "check": {
+   "right": "Noise is *anathema* to the librarian, who cannot bear even a whisper in the reading room.",
+   "wrong": "The chef's famous soup was *anathema* to diners, who lined up for hours to taste it."
+  }
+ },
+ {
+  "word": "apocryphal",
+  "pos": "adjective",
+  "definition": "widely told as true but probably invented",
+  "definitionEdited": true,
+  "synonyms": [
+   "dubious",
+   "fictitious",
+   "spurious"
+  ],
+  "antonyms": [
+   "authentic",
+   "genuine",
+   "verified"
+  ],
+  "sentences": [
+   "The story that the inventor got his idea from a falling apple is likely *apocryphal*; no record from his lifetime mentions it.",
+   "Many of the tales about the town's founder are *apocryphal*, repeated for generations though no document supports them.",
+   "That famous quote is *apocryphal*: researchers searched every speech she gave and never found the line."
+  ],
+  "hook": "APOCRYPHAL → 'a-POCK-rifle': a tale shot full of holes.",
+  "check": {
+   "right": "The tale that the chef invented the sandwich in a single night is probably *apocryphal*, since no one has proof.",
+   "wrong": "The museum's *apocryphal* diary was certified by experts as genuine and fully documented."
+  }
+ },
+ {
+  "word": "approbation",
+  "pos": "noun",
+  "definition": "a show of praise and favorable recognition for someone's work or choices",
+  "definitionEdited": true,
+  "synonyms": [
+   "praise",
+   "acclaim",
+   "commendation"
+  ],
+  "antonyms": [
+   "censure",
+   "condemnation",
+   "criticism"
+  ],
+  "sentences": [
+   "The young chef waited nervously for a nod of *approbation* from the famous critic, and beamed when she smiled and praised the dish.",
+   "Her speech won the *approbation* of the crowd, who rose to their feet in warm applause.",
+   "Seeking his coach's *approbation*, the rookie ran extra laps, hoping to hear one kind word about his effort."
+  ],
+  "hook": "APPROBATION → 'a PROBe-ation': a good probe of your work earns a gold star.",
+  "check": {
+   "right": "The students received the principal's *approbation* for the fundraiser, and she praised their hard work.",
+   "wrong": "The judges expressed their *approbation* of the plan by tearing it up and declaring it worthless."
+  }
+ },
+ {
+  "word": "cabal",
+  "pos": "noun",
+  "definition": "a small secret group plotting together for power or political gain",
+  "definitionEdited": true,
+  "synonyms": [
+   "clique",
+   "faction",
+   "junta"
+  ],
+  "antonyms": [
+   "public",
+   "assembly"
+  ],
+  "sentences": [
+   "A *cabal* of three advisors met in secret each night, quietly steering the weak king toward decisions that enriched them.",
+   "The student council president suspected a *cabal* was rigging the election, since the same few people whispered behind closed doors.",
+   "In the novel, a hidden *cabal* of bankers secretly manipulates the government from behind the scenes."
+  ],
+  "hook": "CABAL → 'cab-AL': a cab full of plotters whispering in the back seat.",
+  "check": {
+   "right": "The mayor feared a *cabal* of rivals was meeting privately to remove him from office.",
+   "wrong": "The *cabal* of volunteers announced their plan to the whole town at a public rally."
+  }
+ },
+ {
+  "word": "calumny",
+  "pos": "noun",
+  "definition": "a false statement made to damage someone's reputation",
+  "definitionEdited": true,
+  "synonyms": [
+   "slander",
+   "defamation",
+   "libel"
+  ],
+  "antonyms": [
+   "praise",
+   "tribute",
+   "truth"
+  ],
+  "sentences": [
+   "The rumor that he had stolen from the charity was pure *calumny*, invented by a rival to ruin his good name.",
+   "She refused to answer the *calumny* in the tabloids, trusting her friends to know the lies were false.",
+   "History has shown the accusations against the queen to be *calumny*, spread by enemies who wanted her gone."
+  ],
+  "hook": "CALUMNY → 'CALL-um-nee': someone CALLs you a name that isn't true.",
+  "check": {
+   "right": "The senator sued over the *calumny*, a false story invented to wreck his career.",
+   "wrong": "The principal's *calumny* of the students, an honest speech full of praise, made the whole team proud."
+  }
+ },
+ {
+  "word": "capitulate",
+  "pos": "verb",
+  "definition": "to stop resisting and give in to an opponent's demands",
+  "definitionEdited": true,
+  "synonyms": [
+   "surrender",
+   "yield",
+   "submit"
+  ],
+  "antonyms": [
+   "resist",
+   "defy",
+   "fight"
+  ],
+  "sentences": [
+   "After a week of siege, with food gone and walls broken, the city had to *capitulate* to the invading army.",
+   "The toddler held out for an hour, but at last the parents were forced to *capitulate* and buy the toy.",
+   "The company would not *capitulate* to the union's demands at first, but after a long strike it finally gave in."
+  ],
+  "hook": "CAPITULATE → 'CAP-it-you-late': you put your CAP down and give up.",
+  "check": {
+   "right": "Tired of the endless argument, Jo decided to *capitulate* and let her brother pick the movie.",
+   "wrong": "The army chose to *capitulate* by launching a surprise counterattack that crushed the enemy."
+  }
+ },
+ {
+  "word": "cavalier",
+  "pos": "adjective",
+  "definition": "showing a careless, offhand attitude toward serious matters or other people's feelings",
+  "definitionEdited": true,
+  "synonyms": [
+   "flippant",
+   "offhand",
+   "nonchalant"
+  ],
+  "antonyms": [
+   "serious",
+   "careful",
+   "respectful"
+  ],
+  "sentences": [
+   "His *cavalier* reply to the warning, a shrug and a joke, showed he did not take the danger seriously.",
+   "The pilot's *cavalier* attitude toward safety checks, waving them off with a laugh, worried the whole crew.",
+   "She was hurt by her friend's *cavalier* treatment of her secret, which he blurted out to everyone as if it were nothing."
+  ],
+  "hook": "CAVALIER → a CAVALIER knight rides off without a care, not looking back.",
+  "check": {
+   "right": "The manager's *cavalier* dismissal of the complaint, a wave of his hand, angered the customers.",
+   "wrong": "The surgeon's *cavalier* preparation, checking every tool three times, calmed the nervous patient."
+  },
+  "altSenses": [
+   {
+    "definition": "a royalist soldier who fought for King Charles I in the English Civil War",
+    "sentence": "A *cavalier* in the king's army, he fled to France after Parliament won the war.",
+    "pos": "noun",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "craven",
+  "pos": "adjective",
+  "definition": "shamefully cowardly, giving in completely to fear",
+  "definitionEdited": true,
+  "synonyms": [
+   "cowardly",
+   "spineless",
+   "timid"
+  ],
+  "antonyms": [
+   "brave",
+   "bold",
+   "courageous"
+  ],
+  "sentences": [
+   "The *craven* guard dropped his post and ran at the first sound of danger, leaving his comrades to face it alone.",
+   "Too *craven* to admit his mistake, he blamed the broken window on his little sister.",
+   "While others stood up to the bully, the *craven* onlooker hid behind a locker and pretended not to see."
+  ],
+  "hook": "CRAVEN → 'CRAVE-in': he craves a place to hide, shaking.",
+  "check": {
+   "right": "It was *craven* of him to let his friend take the punishment for something he had done.",
+   "wrong": "The *craven* firefighter rushed into the burning building to save the trapped child."
+  }
+ },
+ {
+  "word": "decry",
+  "pos": "verb",
+  "definition": "to publicly condemn something as bad or harmful",
+  "definitionEdited": true,
+  "synonyms": [
+   "denounce",
+   "condemn",
+   "criticize"
+  ],
+  "antonyms": [
+   "praise",
+   "laud",
+   "endorse"
+  ],
+  "sentences": [
+   "Doctors gathered on the steps of city hall to *decry* the plan to close the only hospital in the county.",
+   "Teachers *decry* the new schedule in letters to the newspaper, arguing it leaves students exhausted and unfocused.",
+   "Environmental groups will often *decry* a factory's pollution in public statements and loud protests."
+  ],
+  "hook": "DECRY → 'DE-cry': a loud CRY against something wrong.",
+  "check": {
+   "right": "Critics *decry* the movie as shallow and cruel, and they said so loudly in their reviews.",
+   "wrong": "The mayor chose to *decry* the new library by cutting the ribbon and thanking all the donors."
+  }
+ },
+ {
+  "word": "demur",
+  "pos": "verb",
+  "definition": "to politely raise an objection or hesitate to agree",
+  "definitionEdited": true,
+  "synonyms": [
+   "object",
+   "balk",
+   "hesitate"
+  ],
+  "antonyms": [
+   "agree",
+   "consent",
+   "comply"
+  ],
+  "sentences": [
+   "When the boss asked her to work another weekend, Priya chose to *demur*, politely explaining she had family plans.",
+   "The team nodded at the plan, but one engineer wanted to *demur*, wondering aloud whether the schedule was realistic.",
+   "Offered a third slice of cake, he decided to *demur* with a smile, saying he was already full."
+  ],
+  "hook": "DEMUR → 'de-MURmur': a quiet MURmur of doubt.",
+  "check": {
+   "right": "Asked to sign the petition, Leo wanted to *demur*, gently saying he wasn't sure he agreed with it.",
+   "wrong": "When the teacher praised her essay, Ana was quick to *demur* by thanking her and happily accepting the compliment."
+  }
+ },
+ {
+  "word": "desultory",
+  "pos": "adjective",
+  "definition": "jumping from one thing to another without a plan or real enthusiasm",
+  "definitionEdited": true,
+  "synonyms": [
+   "aimless",
+   "half-hearted",
+   "random"
+  ],
+  "antonyms": [
+   "methodical",
+   "focused",
+   "purposeful"
+  ],
+  "sentences": [
+   "Late on a Friday, the class made *desultory* conversation, drifting from homework to music to lunch without any real point.",
+   "His *desultory* studying, a page of math, then some scrolling, then a few vocab cards, got him nowhere before the exam.",
+   "The meeting was *desultory*: no agenda, no goal, and people checking their phones between sentences."
+  ],
+  "hook": "DESULTORY → Latin \"desultor\", a circus rider who leapt from horse to horse: jumping around with no plan.",
+  "check": {
+   "right": "His *desultory* attempts to clean his room, a few socks here and a stray book there, accomplished nothing.",
+   "wrong": "The runner's *desultory* training plan, with exact times, distances and goals, took her to the national finals."
+  }
+ },
+ {
+  "word": "diatribe",
+  "pos": "noun",
+  "definition": "a long, bitter and forceful verbal attack on a person or idea",
+  "definitionEdited": true,
+  "synonyms": [
+   "tirade",
+   "rant",
+   "harangue"
+  ],
+  "antonyms": [
+   "praise",
+   "compliment",
+   "tribute"
+  ],
+  "sentences": [
+   "When the printer jammed for the fifth time, he launched into a loud *diatribe* against the whole office, lasting ten minutes.",
+   "Her blog post was less a review than a *diatribe*, angrily bashing the restaurant's food, staff and decor.",
+   "The coach's halftime *diatribe*, a furious speech about laziness, left the locker room silent."
+  ],
+  "hook": "DIATRIBE → 'DIE-a-tribe': a rant that makes the whole TRIBE want to DIE of embarrassment.",
+  "check": {
+   "right": "The columnist's *diatribe* against the new law ran for pages, full of angry accusations.",
+   "wrong": "The graduation speaker's *diatribe*, a short and cheerful toast, made the crowd smile."
+  }
+ },
+ {
+  "word": "tendentious",
+  "pos": "adjective",
+  "definition": "slanted to promote a particular point of view instead of being neutral",
+  "definitionEdited": true,
+  "synonyms": [
+   "biased",
+   "partisan",
+   "slanted"
+  ],
+  "antonyms": [
+   "impartial",
+   "objective",
+   "neutral"
+  ],
+  "sentences": [
+   "The documentary was *tendentious*: it showed only interviews with the factory's critics and carefully left out everything in its favor.",
+   "Her history essay was too *tendentious* to earn top marks, since she picked only the facts that supported her opinion.",
+   "Unlike the balanced textbook, the pamphlet's *tendentious* account pushed one side and ignored every counterargument."
+  ],
+  "hook": "TENDENTIOUS → 'TEND-en-tious': it TENDs to lean toward one side.",
+  "check": {
+   "right": "The *tendentious* article quoted only supporters, pushing readers toward one conclusion.",
+   "wrong": "The judge's *tendentious* ruling, weighing both sides fairly, won praise for its balance."
+  }
+ },
+ {
+  "word": "egregious",
+  "pos": "adjective",
+  "definition": "outstandingly bad in a way that is shockingly obvious",
+  "definitionEdited": true,
+  "synonyms": [
+   "flagrant",
+   "glaring",
+   "blatant"
+  ],
+  "antonyms": [
+   "minor",
+   "slight",
+   "trivial"
+  ],
+  "sentences": [
+   "Leaving the lab door open with dangerous chemicals inside was such an *egregious* mistake that the whole school heard about it.",
+   "The referee's *egregious* error, awarding a goal when the ball had clearly gone out, made the stadium erupt in anger.",
+   "Typos are common, but printing the company's name wrong on ten thousand brochures was an *egregious* blunder."
+  ],
+  "hook": "EGREGIOUS → 'e-GREG-ious': even GREG would notice such a huge flaw.",
+  "check": {
+   "right": "Forgetting to lock the bank vault overnight was an *egregious* lapse that shocked everyone.",
+   "wrong": "She made an *egregious* little spelling slip that nobody noticed or cared about."
+  }
+ },
+ {
+  "word": "enervate",
+  "pos": "verb",
+  "definition": "to drain of energy or strength, leaving weak and tired",
+  "definitionEdited": true,
+  "synonyms": [
+   "exhaust",
+   "sap",
+   "weaken"
+  ],
+  "antonyms": [
+   "invigorate",
+   "energize",
+   "strengthen"
+  ],
+  "sentences": [
+   "The long, humid afternoon seemed to *enervate* the hikers, who dragged their feet and slumped against the rocks.",
+   "Days of flu can *enervate* even a strong athlete, leaving her too drained to climb the stairs.",
+   "Endless meetings *enervate* the staff, who leave each one exhausted and unable to focus."
+  ],
+  "hook": "ENERVATE → sounds like 'energy' but means the opposite: it takes your ENERgy AWAY (E-NERVE-ate: out of nerve).",
+  "check": {
+   "right": "The summer heat can *enervate* anyone who stays out too long, leaving them limp and sleepy.",
+   "wrong": "A strong cup of coffee and a brisk jog will *enervate* you and get you ready for the day."
+  }
+ },
+ {
+  "word": "evanescent",
+  "pos": "adjective",
+  "definition": "quickly fading away; lasting only a very short time",
+  "definitionEdited": true,
+  "synonyms": [
+   "fleeting",
+   "ephemeral",
+   "transient"
+  ],
+  "antonyms": [
+   "lasting",
+   "permanent",
+   "enduring"
+  ],
+  "sentences": [
+   "The rainbow was *evanescent*, glowing for a minute and then melting into the grey sky.",
+   "Fame on social media can be *evanescent*: a video goes viral on Monday and is forgotten by Friday.",
+   "Her memory of the dream was *evanescent*, slipping away like mist as soon as she opened her eyes."
+  ],
+  "hook": "EVANESCENT → shares its root with VANISH: here for a moment, then gone like a scent.",
+  "check": {
+   "right": "The *evanescent* morning fog was gone within an hour of sunrise.",
+   "wrong": "The sculptor chose granite for its *evanescent* quality, since it would stand for thousands of years."
+  }
+ },
+ {
+  "word": "exculpate",
+  "pos": "verb",
+  "definition": "to clear of blame by showing evidence that someone is innocent",
+  "definitionEdited": true,
+  "synonyms": [
+   "absolve",
+   "vindicate",
+   "acquit"
+  ],
+  "antonyms": [
+   "blame",
+   "convict",
+   "incriminate"
+  ],
+  "sentences": [
+   "The security video would *exculpate* the student, since it showed him in the library at the exact moment of the prank.",
+   "Her lawyer found new DNA evidence that could *exculpate* her client after ten years in prison.",
+   "The captain's logbook was enough to *exculpate* the crew, proving the storm, not their mistake, had sunk the boat."
+  ],
+  "hook": "EXCULPATE → 'EX-CULPrit': you are no longer the culprit.",
+  "check": {
+   "right": "The photographs helped *exculpate* the driver by proving the other car had run the red light.",
+   "wrong": "The new evidence did *exculpate* the suspect, showing that he was surely guilty of the theft."
+  }
+ },
+ {
+  "word": "fecund",
+  "pos": "adjective",
+  "definition": "very fertile, producing abundant offspring, crops or ideas",
+  "definitionEdited": true,
+  "synonyms": [
+   "fertile",
+   "productive",
+   "fruitful"
+  ],
+  "antonyms": [
+   "barren",
+   "sterile",
+   "unproductive"
+  ],
+  "sentences": [
+   "The river valley's *fecund* soil produced three harvests a year, feeding villages for miles around.",
+   "Rabbits are famously *fecund*, and one pair can multiply into dozens within a single season.",
+   "The 1920s were a *fecund* time for poets, with new books and magazines appearing nearly every week."
+  ],
+  "hook": "FECUND → a relative of \"fetus\": so fertile it keeps bringing new life into the world.",
+  "check": {
+   "right": "The *fecund* garden gave the family more tomatoes than they could eat or give away.",
+   "wrong": "The desert was so *fecund* that nothing grew there for hundreds of miles."
+  }
+ },
+ {
+  "word": "gainsay",
+  "pos": "verb",
+  "definition": "to deny or contradict a statement or claim",
+  "definitionEdited": true,
+  "synonyms": [
+   "contradict",
+   "dispute",
+   "deny"
+  ],
+  "antonyms": [
+   "affirm",
+   "confirm",
+   "support"
+  ],
+  "sentences": [
+   "With the signed receipt in her hand, no one could *gainsay* her claim that she had paid for the ticket.",
+   "The evidence was so clear that even his rivals could not *gainsay* his version of events.",
+   "Nobody dared *gainsay* the old general, whose word was never questioned in the camp."
+  ],
+  "hook": "GAINSAY → 'GAIN-say': you GAIN ground by saying 'no, that's not true.'",
+  "check": {
+   "right": "The facts were so strong that nobody could *gainsay* her argument.",
+   "wrong": "He chose to *gainsay* his friend's story by nodding and adding more details to support it."
+  }
+ }
+]

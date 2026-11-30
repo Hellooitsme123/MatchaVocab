@@ -1,0 +1,507 @@
+[
+ {
+  "word": "impartial",
+  "rarity": 3.38,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "showing lack of favoritism",
+  "synonyms": [
+   "disinterested",
+   "dispassionate",
+   "cold-eyed",
+   "indifferent"
+  ],
+  "antonyms": [
+   "partial"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "inevitable",
+  "rarity": 4.08,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "incapable of being avoided or prevented",
+  "synonyms": [
+   "fatal",
+   "fateful",
+   "ineluctable",
+   "inescapable"
+  ],
+  "antonyms": [
+   "evitable"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "integrity",
+  "rarity": 4.22,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "an undivided or unbroken completeness or totality with nothing wanting",
+  "synonyms": [
+   "unity",
+   "wholeness"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "intricate",
+  "rarity": 3.55,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "having many complexly arranged elements; elaborate",
+  "synonyms": [
+   "complex"
+  ],
+  "antonyms": [
+   "simple"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "inherent",
+  "rarity": 3.83,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "existing as an essential constituent or characteristic",
+  "synonyms": [
+   "built-in",
+   "constitutional",
+   "inbuilt",
+   "integral"
+  ],
+  "antonyms": [
+   "extrinsic"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "lament",
+  "rarity": 3.25,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "express grief verbally",
+  "synonyms": [
+   "keen"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ],
+  "note": "VERB: express sorrow or regret about.",
+  "altSense": "NOUN: a song or poem expressing grief"
+ },
+ {
+  "word": "meager",
+  "rarity": 3.05,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "deficient in amount or quality or extent",
+  "synonyms": [
+   "meagre",
+   "stingy",
+   "scrimpy"
+  ],
+  "antonyms": [
+   "ample"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "obscure",
+  "rarity": 3.85,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "make less visible or unclear",
+  "synonyms": [
+   "befog",
+   "becloud",
+   "obnubilate",
+   "fog"
+  ],
+  "antonyms": [],
+  "senses": 5,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ],
+  "altSense": "VERB: hide from view or make unclear (main = adjective, not well known)"
+ },
+ {
+  "word": "obsolete",
+  "rarity": 3.65,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "no longer in use",
+  "synonyms": [
+   "disused",
+   "noncurrent"
+  ],
+  "antonyms": [
+   "current"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "paradox",
+  "rarity": 3.63,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "(logic) a statement that contradicts itself",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "plausible",
+  "rarity": 3.64,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "apparently reasonable and credible, and therefore convincing",
+  "synonyms": [
+   "arguable",
+   "glib",
+   "pat"
+  ],
+  "antonyms": [
+   "implausible"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "conspicuous",
+  "rarity": 3.35,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "obvious to the eye or mind",
+  "synonyms": [
+   "attention-getting",
+   "eye-catching",
+   "big",
+   "large"
+  ],
+  "antonyms": [
+   "inconspicuous"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "profound",
+  "rarity": 3.94,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "showing intellectual penetration or emotional depth",
+  "synonyms": [
+   "deep",
+   "thoughtful"
+  ],
+  "antonyms": [
+   "superficial"
+  ],
+  "senses": 6,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "altSense": "very great or intense (a profound effect, profound silence) (main = showing deep insight)"
+ },
+ {
+  "word": "prudent",
+  "rarity": 3.41,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "careful and sensible; marked by sound judgment",
+  "synonyms": [
+   "circumspect",
+   "discreet",
+   "judicious",
+   "wise"
+  ],
+  "antonyms": [
+   "imprudent"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "reluctant",
+  "rarity": 3.81,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "unwillingness to do something contrary to your custom",
+  "synonyms": [
+   "loath",
+   "loth",
+   "unwilling"
+  ],
+  "antonyms": [
+   "willing"
+  ],
+  "senses": 3,
+  "tagged": 3,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "resolute",
+  "rarity": 3.12,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "firm in purpose or belief; characterized by firmness and determination",
+  "synonyms": [
+   "bent",
+   "determined",
+   "desperate",
+   "do-or-die"
+  ],
+  "antonyms": [
+   "irresolute"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "skeptical",
+  "rarity": 3.68,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "denying or questioning the tenets of especially a religion",
+  "synonyms": [
+   "disbelieving",
+   "sceptical",
+   "unbelieving",
+   "incredulous"
+  ],
+  "antonyms": [
+   "credulous"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "speculate",
+  "rarity": 3.48,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "to believe especially on uncertain or tentative grounds",
+  "synonyms": [
+   "theorize",
+   "theorise",
+   "conjecture",
+   "hypothesize"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms",
+   "same definition as conjecture"
+  ]
+ },
+ {
+  "word": "tedious",
+  "rarity": 3.5,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "so lacking in interest as to cause mental weariness",
+  "synonyms": [
+   "boring",
+   "deadening",
+   "dull",
+   "ho-hum"
+  ],
+  "antonyms": [
+   "interesting"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "undermine",
+  "rarity": 3.65,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "destroy property or hinder normal operations",
+  "synonyms": [
+   "sabotage",
+   "countermine",
+   "counteract",
+   "subvert"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "versatile",
+  "rarity": 3.66,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "having great diversity or variety",
+  "synonyms": [
+   "various",
+   "varied"
+  ],
+  "antonyms": [
+   "unvaried"
+  ],
+  "senses": 4,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "vindicate",
+  "rarity": 2.54,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "show to be right by providing justification or proof",
+  "synonyms": [
+   "justify"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ],
+  "note": "Sense: prove (someone or a claim) right after doubt. Distinguish from exonerate and exculpate (clearing of blame)."
+ },
+ {
+  "word": "volatile",
+  "rarity": 3.72,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "evaporating readily at normal temperatures and pressures",
+  "synonyms": [
+   "evaporable",
+   "vaporific"
+  ],
+  "antonyms": [
+   "nonvolatile"
+  ],
+  "senses": 4,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [],
+  "altSense": "(chemistry) evaporating easily at normal temperatures"
+ },
+ {
+  "word": "wary",
+  "rarity": 3.57,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "marked by keen caution and watchful prudence",
+  "synonyms": [
+   "shy"
+  ],
+  "antonyms": [
+   "unwary"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "exacerbate",
+  "rarity": 2.92,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "make worse",
+  "synonyms": [
+   "worsen",
+   "aggravate",
+   "exasperate"
+  ],
+  "antonyms": [
+   "better"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ }
+]

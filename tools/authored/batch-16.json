@@ -1,0 +1,675 @@
+[
+ {
+  "word": "iconoclast",
+  "pos": "noun",
+  "definition": "a person who attacks cherished beliefs or traditions that most others accept",
+  "definitionEdited": true,
+  "synonyms": [
+   "rebel",
+   "maverick",
+   "nonconformist",
+   "dissenter"
+  ],
+  "antonyms": [
+   "conformist",
+   "traditionalist"
+  ],
+  "sentences": [
+   "While every other painter in town copied the old masters, the young *iconoclast* mocked them and smashed her teacher's favorite plaster casts.",
+   "The scientist was a true *iconoclast*: she publicly challenged a theory that textbooks had treated as sacred for fifty years.",
+   "Our school's newspaper needed an *iconoclast*, someone willing to question the traditions everyone else was afraid to touch."
+  ],
+  "hook": "IKON-o-CLAST → 'icon' + 'clash': someone who clashes with, and breaks, the sacred icons.",
+  "check": {
+   "right": "The comedian, an *iconoclast* by nature, delighted in poking fun at beliefs his audience held dear.",
+   "wrong": "Always eager to follow the crowd, she was a typical *iconoclast* who never questioned the rules."
+  }
+ },
+ {
+  "word": "idiosyncratic",
+  "pos": "adjective",
+  "definition": "peculiar to one particular person; unlike how most others do things",
+  "definitionEdited": true,
+  "synonyms": [
+   "quirky",
+   "distinctive",
+   "unconventional"
+  ],
+  "antonyms": [
+   "typical",
+   "conventional"
+  ],
+  "sentences": [
+   "Her *idiosyncratic* study method involved reading aloud to her cat while standing on one foot, and somehow it worked for her.",
+   "Every chef in the kitchen followed the recipe, but the head cook's *idiosyncratic* habit of adding cinnamon to everything was entirely his own.",
+   "The old professor's *idiosyncratic* grading system, which no colleague had ever seen, confused every new teaching assistant."
+  ],
+  "hook": "IDIOSYNCRATIC → 'idio' = own: your own personal quirky way, like an 'idiot's' habit, but harmless.",
+  "check": {
+   "right": "His *idiosyncratic* handwriting, all backward slants and tiny loops, was impossible for anyone else to copy.",
+   "wrong": "The assembly line produced thousands of *idiosyncratic* toys, each one identical to the last."
+  }
+ },
+ {
+  "word": "impetuous",
+  "pos": "adjective",
+  "definition": "acting quickly on sudden impulse without stopping to think about consequences",
+  "definitionEdited": true,
+  "synonyms": [
+   "rash",
+   "impulsive",
+   "hasty",
+   "hotheaded"
+  ],
+  "antonyms": [
+   "cautious",
+   "deliberate"
+  ],
+  "sentences": [
+   "Unlike his careful sister, who researched every purchase for weeks, the *impetuous* Leo bought a used motorcycle after a two-minute chat.",
+   "The general's *impetuous* decision to attack at dawn, made without scouting the hills, cost him half his army.",
+   "She regretted her *impetuous* text, sent in a flash of anger before she had time to think."
+  ],
+  "hook": "IMPETUOUS → 'imp' + 'tuous': an imp that jumps first and thinks never.",
+  "check": {
+   "right": "His *impetuous* leap into the cold lake, without testing the depth, nearly ended in disaster.",
+   "wrong": "After months of careful planning and budgeting, her *impetuous* move to a new city went smoothly."
+  }
+ },
+ {
+  "word": "implacable",
+  "pos": "adjective",
+  "definition": "impossible to calm or satisfy; refusing to give up anger or opposition",
+  "definitionEdited": true,
+  "synonyms": [
+   "relentless",
+   "unforgiving",
+   "merciless",
+   "unyielding"
+  ],
+  "antonyms": [
+   "forgiving",
+   "lenient"
+  ],
+  "sentences": [
+   "No apology, gift or years of waiting could soften the *implacable* rival, who still glared at him across the room.",
+   "The *implacable* storm battered the coast for three days, deaf to every hope that it might ease.",
+   "Though the committee begged for compromise, the senator remained *implacable*, rejecting every offer without a second look."
+  ],
+  "hook": "IMPLACABLE → 'im-' (not) + 'placate': cannot be placated, like a bull that never calms.",
+  "check": {
+   "right": "The *implacable* critic refused to change her harsh opinion, no matter how the author pleaded.",
+   "wrong": "The *implacable* host welcomed every guest warmly and forgave all the spilled drinks."
+  }
+ },
+ {
+  "word": "indignant",
+  "pos": "adjective",
+  "definition": "feeling angry because something seems unfair, insulting or wrong",
+  "definitionEdited": true,
+  "synonyms": [
+   "outraged",
+   "incensed",
+   "resentful"
+  ],
+  "antonyms": [
+   "content",
+   "pleased"
+  ],
+  "sentences": [
+   "When the referee ignored the obvious foul, the *indignant* crowd rose to its feet, booing and shouting that the call was unfair.",
+   "She was *indignant* at being accused of cheating, since she had spent every night studying.",
+   "The restaurant owner turned *indignant* when the reviewer, who had never visited, wrote about the food."
+  ],
+  "hook": "INDIGNANT → 'in-DIG-nant': dignity was dug at, so you're hot with anger.",
+  "check": {
+   "right": "The *indignant* customer demanded a refund after being charged twice for the same meal.",
+   "wrong": "He was *indignant* about winning the prize and thanked everyone with a huge smile."
+  }
+ },
+ {
+  "word": "insular",
+  "pos": "adjective",
+  "definition": "narrow-minded and cut off from outside people, ideas or experiences",
+  "definitionEdited": true,
+  "synonyms": [
+   "narrow-minded",
+   "isolated",
+   "parochial"
+  ],
+  "antonyms": [
+   "cosmopolitan",
+   "worldly",
+   "open-minded"
+  ],
+  "sentences": [
+   "The town's *insular* residents had never left the valley and viewed any newcomer's ideas with suspicion.",
+   "Unlike her worldly cousins, who traveled and read widely, Dana lived in an *insular* circle where nobody questioned anything.",
+   "The club grew *insular*, rejecting every new member and every fresh idea until it slowly faded."
+  ],
+  "hook": "INSULAR → 'island': a mind stranded on its own little island.",
+  "check": {
+   "right": "Because the family stayed in their *insular* community, the children knew little of other cultures.",
+   "wrong": "Her *insular* travels to forty countries made her the most worldly person in school."
+  },
+  "altSenses": [
+   {
+    "definition": "relating to an island or the people who live on one",
+    "sentence": "The *insular* climate of the small Pacific island kept the temperature mild all year, cooled by ocean breezes.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "lethargic",
+  "pos": "adjective",
+  "definition": "sluggish and drowsy, with no energy or interest in doing anything",
+  "definitionEdited": true,
+  "synonyms": [
+   "sluggish",
+   "listless",
+   "drowsy",
+   "torpid"
+  ],
+  "antonyms": [
+   "energetic",
+   "lively"
+  ],
+  "sentences": [
+   "After the huge holiday meal, the whole family lay *lethargic* on the couches, too sleepy to even change the channel.",
+   "The *lethargic* patient, who barely lifted his head or spoke, worried the nurses.",
+   "Unlike the bouncing puppies, the old dog was *lethargic* all afternoon, dozing in the shade."
+  ],
+  "hook": "LETHARGIC → from Lethe, the Greek river of forgetfulness: one sip and you are too drowsy to move.",
+  "check": {
+   "right": "The heat left the hikers *lethargic*, dragging their feet and barely talking.",
+   "wrong": "The *lethargic* toddler raced around the yard, shrieking and bouncing off every wall."
+  }
+ },
+ {
+  "word": "mollify",
+  "pos": "verb",
+  "definition": "to soften someone's anger or upset by making gentle efforts or concessions",
+  "definitionEdited": true,
+  "synonyms": [
+   "soothe",
+   "appease",
+   "pacify"
+  ],
+  "antonyms": [
+   "provoke",
+   "enrage"
+  ],
+  "sentences": [
+   "The waiter tried to *mollify* the fuming customer with a free dessert and a sincere apology.",
+   "Offering her little brother a turn on the game, she hoped to *mollify* him after she had broken his favorite controller.",
+   "The mayor sought to *mollify* the angry crowd by promising to repair the road within a week."
+  ],
+  "hook": "MOLLIFY → 'mollify' sounds like 'mellow-fy': make someone mellow.",
+  "check": {
+   "right": "A handwritten note and a small gift helped *mollify* her offended friend.",
+   "wrong": "His rude remark only served to *mollify* the room, and everyone left in a good mood."
+  }
+ },
+ {
+  "word": "morose",
+  "pos": "adjective",
+  "definition": "sullen, gloomy and silent, as if brooding over something",
+  "definitionEdited": true,
+  "synonyms": [
+   "gloomy",
+   "sullen",
+   "glum",
+   "sulky"
+  ],
+  "antonyms": [
+   "cheerful",
+   "jovial"
+  ],
+  "sentences": [
+   "While his friends laughed and swapped jokes, Marco sat in the corner, *morose* and silent, staring at his untouched plate.",
+   "After the team's third straight loss, the coach became *morose*, barely speaking at practice.",
+   "The usually cheerful cashier was *morose* all week, answering customers with grunts and a downcast stare."
+  ],
+  "hook": "MOROSE → \"no MORE ROSES\": everything looks gray, so he sulks in gloomy silence.",
+  "check": {
+   "right": "The *morose* teenager spent the whole party sulking on the porch.",
+   "wrong": "The *morose* comedian had the crowd roaring with laughter, bursting with joy all night."
+  }
+ },
+ {
+  "word": "myopic",
+  "pos": "adjective",
+  "definition": "lacking foresight; focused on short-term concerns while ignoring long-term consequences",
+  "definitionEdited": true,
+  "synonyms": [
+   "shortsighted",
+   "narrow",
+   "unimaginative"
+  ],
+  "antonyms": [
+   "farsighted",
+   "visionary"
+  ],
+  "sentences": [
+   "The company's *myopic* strategy of slashing research to boost this quarter's profits left it with no new products a few years later.",
+   "Cutting down the whole forest for quick cash was a *myopic* plan, since the floods that followed ruined the farms downstream.",
+   "A *myopic* student, he skipped practice problems to save time and then failed the final exam."
+  ],
+  "hook": "MYOPIC → 'my-opic': 'my eyes only see what's right under my nose.'",
+  "check": {
+   "right": "The *myopic* mayor ignored future flooding to save money this year.",
+   "wrong": "Her *myopic* plan carefully accounted for the next fifty years of growth."
+  },
+  "altSenses": [
+   {
+    "definition": "unable to see distant objects clearly; nearsighted",
+    "sentence": "Because she was *myopic*, the girl squinted at the whiteboard from the back row until she finally got glasses.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "opulent",
+  "pos": "adjective",
+  "definition": "displaying great wealth through expensive, luxurious and showy surroundings",
+  "definitionEdited": true,
+  "synonyms": [
+   "luxurious",
+   "sumptuous",
+   "extravagant",
+   "grand"
+  ],
+  "antonyms": [
+   "modest",
+   "humble",
+   "austere"
+  ],
+  "sentences": [
+   "The *opulent* ballroom blazed with crystal chandeliers, gold trim and marble floors that glittered under thousands of candles.",
+   "In contrast to his friends' tiny apartment, the billionaire's *opulent* mansion had twelve bathrooms and a private theater.",
+   "The tour guide described the king's *opulent* banquets, with gold plates and fountains of wine."
+  ],
+  "hook": "OPULENT → 'oh pull-lent': 'Oh, pull in the lent gold!' Everything dripping with riches.",
+  "check": {
+   "right": "Guests gasped at the *opulent* lobby, with its gilded ceiling and velvet sofas.",
+   "wrong": "The family lived in an *opulent* shack with a leaky roof and barely any furniture."
+  }
+ },
+ {
+  "word": "partisan",
+  "pos": "adjective",
+  "definition": "strongly loyal to one party or cause, often unfairly ignoring other views",
+  "definitionEdited": true,
+  "synonyms": [
+   "biased",
+   "one-sided",
+   "committed"
+  ],
+  "antonyms": [
+   "nonpartisan",
+   "neutral",
+   "impartial"
+  ],
+  "sentences": [
+   "The debate turned *partisan* as each side refused to credit the other with a single good idea.",
+   "Unlike the neutral judge, the *partisan* commentator cheered every point for his favorite party and dismissed the others.",
+   "The *partisan* crowd booed the rival's speech without even listening to it."
+  ],
+  "hook": "PARTISAN → 'party-san': a 'party' fan who sides only with their party.",
+  "check": {
+   "right": "Her *partisan* newspaper column praised one party and attacked the other in every article.",
+   "wrong": "A fair, *partisan* judge, she weighed both sides evenly before ruling."
+  },
+  "altSenses": [
+   {
+    "pos": "noun",
+    "definition": "a member of an armed group secretly resisting an occupying army",
+    "sentence": "During the occupation, each *partisan* hid in the forest by day and cut enemy telephone lines by night.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "pernicious",
+  "pos": "adjective",
+  "definition": "causing serious harm in a gradual, often hidden way",
+  "definitionEdited": true,
+  "synonyms": [
+   "harmful",
+   "destructive",
+   "toxic",
+   "deadly"
+  ],
+  "antonyms": [
+   "harmless",
+   "beneficial",
+   "innocuous"
+  ],
+  "sentences": [
+   "The *pernicious* rumor spread quietly through the school, slowly wrecking the new student's reputation before anyone noticed.",
+   "Doctors warned that the *pernicious* habit of skipping sleep eats away at health over many years.",
+   "Mold crept unseen behind the walls, a *pernicious* threat that weakened the whole house before the family noticed."
+  ],
+  "hook": "PERNICIOUS → 'per-NISH-us': a nasty thing that slowly eats away at you.",
+  "check": {
+   "right": "The *pernicious* weed slowly choked every flower in the garden.",
+   "wrong": "The *pernicious* breeze was so gentle that everyone enjoyed it and felt wonderful."
+  }
+ },
+ {
+  "word": "precocious",
+  "pos": "adjective",
+  "definition": "showing mature skills or understanding at a much younger age than usual",
+  "definitionEdited": true,
+  "synonyms": [
+   "advanced",
+   "gifted",
+   "mature",
+   "brilliant"
+  ],
+  "antonyms": [
+   "immature",
+   "backward"
+  ],
+  "sentences": [
+   "The *precocious* six-year-old was solving algebra problems and quoting poetry while her classmates were still learning to read.",
+   "Mozart was a *precocious* child who composed music at an age when most kids are learning to tie their shoes.",
+   "The *precocious* intern impressed the executives with insight far beyond his teenage years."
+  ],
+  "hook": "PRECOCIOUS → 'pre-' (before) + 'cook': cooked before its time, ready early.",
+  "check": {
+   "right": "Her *precocious* writing skills amazed teachers, who thought a high-schooler had penned her stories.",
+   "wrong": "The *precocious* boy, who still could not read at age ten, struggled in every class."
+  }
+ },
+ {
+  "word": "prodigal",
+  "pos": "adjective",
+  "definition": "spending money or resources recklessly and wastefully, with no thought for the future",
+  "definitionEdited": true,
+  "synonyms": [
+   "wasteful",
+   "extravagant",
+   "spendthrift"
+  ],
+  "antonyms": [
+   "thrifty",
+   "frugal"
+  ],
+  "sentences": [
+   "The *prodigal* heir burned through his inheritance in two years on fast cars and parties, and then had nothing left.",
+   "Unlike his careful brother, who saved every coin, the *prodigal* son spent his whole paycheck the day it arrived.",
+   "A *prodigal* use of water, such as hosing the driveway daily, looks shameful in a drought."
+  ],
+  "hook": "PRODIGAL → 'pro-dig-all': 'dig all' your money out and throw it away.",
+  "check": {
+   "right": "The *prodigal* lottery winner spent everything within months and was broke again.",
+   "wrong": "The *prodigal* shopper clipped coupons and saved every penny for years."
+  }
+ },
+ {
+  "word": "propriety",
+  "pos": "noun",
+  "definition": "proper, polite behavior that follows accepted social rules and manners",
+  "definitionEdited": true,
+  "synonyms": [
+   "decorum",
+   "etiquette",
+   "decency"
+  ],
+  "antonyms": [
+   "impropriety",
+   "rudeness"
+  ],
+  "sentences": [
+   "Raised to value *propriety*, she always wrote thank-you notes and never put her elbows on the dinner table.",
+   "The students were reminded that *propriety* required quiet, respectful behavior during the funeral service.",
+   "Out of *propriety*, he waited for the host to sit before taking his own seat."
+  ],
+  "hook": "PROPRIETY → 'proper' + 'tea': proper behavior at a tea party.",
+  "check": {
+   "right": "A sense of *propriety* kept the guests from arguing at the wedding.",
+   "wrong": "His *propriety* was shown when he shouted rude jokes across the quiet church."
+  }
+ },
+ {
+  "word": "provincial",
+  "pos": "adjective",
+  "definition": "narrow and unsophisticated in outlook, as though unaware of the wider world",
+  "definitionEdited": true,
+  "synonyms": [
+   "narrow-minded",
+   "unsophisticated",
+   "parochial"
+  ],
+  "antonyms": [
+   "cosmopolitan",
+   "worldly",
+   "sophisticated"
+  ],
+  "sentences": [
+   "Her *provincial* attitude showed when she scoffed at foods she had never tried and styles she had never seen.",
+   "After a year abroad, Jin was embarrassed by his old *provincial* belief that his hometown was the center of the world.",
+   "The big-city critic dismissed the show as *provincial*, since it assumed everyone shared the narrow tastes of one small town."
+  ],
+  "hook": "PROVINCIAL → 'province': small-town thinking, far from the big capital.",
+  "check": {
+   "right": "The tourist's *provincial* remarks showed how little he knew of other cultures.",
+   "wrong": "With her *provincial* wisdom from years of living in six countries, she impressed everyone."
+  },
+  "altSenses": [
+   {
+    "definition": "relating to one of the regional divisions of a country, not the nation as a whole",
+    "sentence": "The *provincial* government, rather than the national one, handles school funding in the region.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "querulous",
+  "pos": "adjective",
+  "definition": "complaining in a whining, irritable way about minor things",
+  "definitionEdited": true,
+  "synonyms": [
+   "whiny",
+   "fretful",
+   "grumbling",
+   "petulant"
+  ],
+  "antonyms": [
+   "content",
+   "easygoing",
+   "uncomplaining"
+  ],
+  "sentences": [
+   "The *querulous* passenger groused about the seat, the snacks, the temperature and the length of the flight.",
+   "Her *querulous* voice, forever whining that the soup was cold and the chair was hard, wore on the nurses.",
+   "Unlike the cheerful grandmother, the *querulous* uncle found something to grumble about at every holiday dinner."
+  ],
+  "hook": "QUERULOUS → 'quarrel-ous': always quarreling in a whiny voice.",
+  "check": {
+   "right": "The *querulous* customer complained about everything from the napkins to the music.",
+   "wrong": "The *querulous* camper cheerfully thanked everyone and enjoyed the rainy weekend."
+  }
+ },
+ {
+  "word": "reprehensible",
+  "pos": "adjective",
+  "definition": "deserving strong disapproval because of being morally wrong or shameful",
+  "definitionEdited": true,
+  "synonyms": [
+   "deplorable",
+   "shameful",
+   "disgraceful",
+   "blameworthy"
+  ],
+  "antonyms": [
+   "admirable",
+   "praiseworthy",
+   "commendable"
+  ],
+  "sentences": [
+   "Stealing donations from a children's hospital is a *reprehensible* act that shocked the entire town.",
+   "Everyone agreed that lying to protect himself while a friend took the blame was *reprehensible*.",
+   "The company's *reprehensible* practice of dumping waste into the river drew angry protests from neighbors."
+  ],
+  "hook": "REPREHENSIBLE → sounds like 'repri-hend-sible': so bad you'd want to reprimand it.",
+  "check": {
+   "right": "Cheating on the exam while blaming a classmate was truly *reprehensible*.",
+   "wrong": "The volunteers' *reprehensible* kindness to the stranded travelers earned them a medal."
+  }
+ },
+ {
+  "word": "rebuke",
+  "pos": "verb",
+  "definition": "to criticize someone sharply and sternly for a fault or mistake",
+  "definitionEdited": true,
+  "synonyms": [
+   "reprimand",
+   "scold",
+   "reproach"
+  ],
+  "antonyms": [
+   "praise",
+   "commend"
+  ],
+  "sentences": [
+   "The principal called the two students in to *rebuke* them sternly for the prank, then sent them back to class.",
+   "A coach should *rebuke* a player who mocks a teammate, saying plainly that such behavior is unacceptable.",
+   "When he forgot his lines, the director chose to *rebuke* him quietly rather than shout in front of the cast."
+  ],
+  "hook": "REBUKE → \"re-BOOK\": the referee books you again, a sharp public scolding for the foul.",
+  "check": {
+   "right": "The librarian had to *rebuke* the noisy students for disturbing the readers.",
+   "wrong": "The teacher chose to *rebuke* the winning team, lavishing them with praise and prizes."
+  }
+ },
+ {
+  "word": "stoic",
+  "pos": "adjective",
+  "definition": "enduring pain or hardship calmly, without complaining or showing emotion",
+  "definitionEdited": true,
+  "synonyms": [
+   "impassive",
+   "unflinching",
+   "uncomplaining"
+  ],
+  "antonyms": [
+   "emotional",
+   "excitable"
+  ],
+  "sentences": [
+   "Though his ankle was badly sprained, the *stoic* runner finished the race without a single cry.",
+   "Facing the shocking news, the *stoic* captain simply nodded and calmly told the crew to keep working.",
+   "Her *stoic* silence at the dentist surprised the nurse, since even grown adults often wince and groan."
+  ],
+  "hook": "STOIC → 'stow it' inside: stow your feelings away and carry on.",
+  "check": {
+   "right": "The *stoic* soldier endured the freezing night without a word of complaint.",
+   "wrong": "The *stoic* actor sobbed loudly and wailed at every small setback."
+  }
+ },
+ {
+  "word": "redundant",
+  "pos": "adjective",
+  "definition": "unnecessary because it repeats something already said or provided",
+  "definitionEdited": true,
+  "synonyms": [
+   "repetitive",
+   "superfluous",
+   "unneeded"
+  ],
+  "antonyms": [
+   "necessary",
+   "essential",
+   "concise"
+  ],
+  "sentences": [
+   "Writing 'free gift' is *redundant*, since a gift is already free.",
+   "The editor crossed out the second sentence as *redundant*, because it said exactly what the first one had said.",
+   "Having three backup copies of the same file on one drive is *redundant* and wastes space."
+  ],
+  "hook": "REDUNDANT → 're-' (again) + 'undant': saying it again and again, so it's not needed.",
+  "check": {
+   "right": "Saying 'tiny little ant' is *redundant*, since both words mean small.",
+   "wrong": "The *redundant* new idea was fresh, original and totally different from anything before."
+  }
+ },
+ {
+  "word": "tacit",
+  "pos": "adjective",
+  "definition": "understood or implied without being said out loud",
+  "definitionEdited": true,
+  "synonyms": [
+   "implied",
+   "unspoken",
+   "implicit"
+  ],
+  "antonyms": [
+   "explicit",
+   "stated"
+  ],
+  "sentences": [
+   "No one ever announced a dress code, but there was a *tacit* understanding that everyone wore blue on Fridays.",
+   "Her silence was taken as *tacit* approval of the plan, although she never said yes.",
+   "Between the two friends there was a *tacit* agreement never to mention the argument again."
+  ],
+  "hook": "TACIT → 'tacit' sounds like 'tack it': say nothing, keep quiet.",
+  "check": {
+   "right": "His nod was a *tacit* agreement, though he never said a word.",
+   "wrong": "The *tacit* announcement was shouted through a megaphone so everyone could hear."
+  }
+ },
+ {
+  "word": "tangential",
+  "pos": "adjective",
+  "definition": "only slightly connected to the main subject; off the point",
+  "definitionEdited": true,
+  "synonyms": [
+   "peripheral",
+   "irrelevant",
+   "incidental"
+  ],
+  "antonyms": [
+   "relevant",
+   "central",
+   "pertinent"
+  ],
+  "sentences": [
+   "The teacher said the student's question, about a movie he'd seen, was *tangential* to the lesson on the French Revolution.",
+   "Her essay lost focus when it drifted into a *tangential* story about her dog that had little to do with the topic.",
+   "The lawyer objected that the witness's remarks were *tangential* to the case and wasted the court's time."
+  ],
+  "hook": "TANGENTIAL → 'tangent': touches the circle at one point, then flies off.",
+  "check": {
+   "right": "Mentioning your vacation in the lab report was *tangential* to the experiment.",
+   "wrong": "The key evidence in the trial was *tangential* and decided the whole verdict."
+  }
+ },
+ {
+  "word": "tirade",
+  "pos": "noun",
+  "definition": "a long, angry speech that harshly criticizes or accuses",
+  "definitionEdited": true,
+  "synonyms": [
+   "rant",
+   "outburst",
+   "harangue"
+  ],
+  "antonyms": [
+   "compliment",
+   "praise"
+  ],
+  "sentences": [
+   "After missing the bus for the third time, he launched into a ten-minute *tirade* about the city's broken schedules.",
+   "The coach's furious *tirade* at halftime shook the locker room, and nobody dared to speak.",
+   "Her online *tirade* about slow delivery ran on for several paragraphs of angry capital letters."
+  ],
+  "hook": "TIRADE → 'tire-aid': you tire everyone out with your angry rant.",
+  "check": {
+   "right": "His angry *tirade* about the noisy neighbors lasted the whole dinner.",
+   "wrong": "She gave a calm, brief *tirade* thanking the team for their help."
+  }
+ }
+]

@@ -1,0 +1,587 @@
+[
+ {
+  "word": "cosmopolitan",
+  "pos": "adjective",
+  "definition": "at home in many cultures; worldly and sophisticated from wide travel or varied experience",
+  "definitionEdited": true,
+  "synonyms": [
+   "worldly",
+   "sophisticated",
+   "cultured"
+  ],
+  "antonyms": [
+   "provincial",
+   "narrow-minded"
+  ],
+  "sentences": [
+   "Unlike her classmates who had never left town, Priya was *cosmopolitan*, having lived in Lagos, Seoul, and Toronto before age fifteen.",
+   "The city's *cosmopolitan* food scene offers Ethiopian stew, Peruvian ceviche, and Korean barbecue within a single block.",
+   "A *cosmopolitan* traveler, he could haggle in three languages and still remember to bow at the right moment in Tokyo."
+  ],
+  "hook": "COSMOPOLITAN → 'cosmos' + 'polis': a citizen of the whole universe, comfortable anywhere.",
+  "check": {
+   "right": "After years of working abroad, the diplomat had a *cosmopolitan* outlook and felt comfortable at dinner tables on every continent.",
+   "wrong": "The village had a *cosmopolitan* charm because almost everyone had lived there their whole lives and shared the same customs."
+  },
+  "altSenses": [
+   {
+    "definition": "found in most parts of the world, as a plant or animal species",
+    "sentence": "Unlike the rare island orchid, the dandelion is a *cosmopolitan* weed, growing on every continent except Antarctica.",
+    "avoid": [
+     "ubiquitous",
+     "pervasive"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "deference",
+  "pos": "noun",
+  "definition": "polite respect shown by yielding to another person's wishes or judgment",
+  "definitionEdited": true,
+  "synonyms": [
+   "respect",
+   "regard",
+   "courtesy"
+  ],
+  "antonyms": [
+   "disrespect",
+   "defiance"
+  ],
+  "sentences": [
+   "Out of *deference* to his grandmother, Marcus put away his phone and stayed at the table until she finished her tea.",
+   "The junior lawyers spoke with *deference* to the senior partner, waiting for her to finish before offering any opinion.",
+   "In *deference* to the neighbors' request for quiet, the band moved its practice from midnight to the afternoon."
+  ],
+  "hook": "DEFERENCE → 'defer': you defer to someone, letting them go first, like a polite door-holder.",
+  "check": {
+   "right": "The new intern showed *deference* to the veteran engineer by asking for her advice before changing the design.",
+   "wrong": "The senator's *deference* was obvious when he angrily ignored the committee's advice and shouted over the chairwoman."
+  }
+ },
+ {
+  "word": "induce",
+  "pos": "verb",
+  "definition": "to bring about or cause something to happen, often by persuading or influencing",
+  "definitionEdited": true,
+  "synonyms": [
+   "cause",
+   "prompt",
+   "persuade"
+  ],
+  "antonyms": [
+   "prevent",
+   "deter"
+  ],
+  "sentences": [
+   "Nothing the coach said could *induce* Dana to quit; even after three losses, she showed up to practice early.",
+   "Doctors sometimes give a medicine to *induce* sleep in patients who have been awake for days.",
+   "The store hoped a half-price sale would *induce* shoppers to walk in off the street and buy something."
+  ],
+  "hook": "INDUCE → 'in-DUCE': lead (like 'deduce, produce') someone IN to a result; you lead them to do it.",
+  "check": {
+   "right": "The advertisement was designed to *induce* viewers to donate to the animal shelter.",
+   "wrong": "Heavy rain can *induce* a picnic by letting everyone stay home, which is why we ate indoors."
+  }
+ },
+ {
+  "word": "innate",
+  "pos": "adjective",
+  "definition": "present from birth; natural rather than learned",
+  "definitionEdited": true,
+  "synonyms": [
+   "inborn",
+   "natural",
+   "inherent"
+  ],
+  "antonyms": [
+   "learned",
+   "acquired"
+  ],
+  "sentences": [
+   "Babies have an *innate* ability to suck, no lessons needed; they do it within minutes of being born.",
+   "Mozart's musical gift seemed *innate*, since he composed pieces before he could have studied much theory.",
+   "Some people think leadership is *innate*; others insist it is built through years of practice and mistakes."
+  ],
+  "hook": "INNATE → 'in-' + 'nat' (born): born in you, like 'native' and 'nature'.",
+  "check": {
+   "right": "A duckling's instinct to swim is *innate*; no one has to teach it.",
+   "wrong": "Her skill at chess was *innate* because she had studied openings every night for ten years."
+  }
+ },
+ {
+  "word": "futile",
+  "pos": "adjective",
+  "definition": "certain to fail; pointless because it can accomplish nothing",
+  "definitionEdited": true,
+  "synonyms": [
+   "pointless",
+   "useless",
+   "fruitless"
+  ],
+  "antonyms": [
+   "productive",
+   "worthwhile"
+  ],
+  "sentences": [
+   "Bailing out the sinking boat with a thimble was *futile*; the water poured in far faster than he could remove it.",
+   "It is *futile* to argue with a recording: it will say the same thing no matter how loud you yell.",
+   "After the dam burst, every attempt to stack sandbags in the flooded street proved *futile*."
+  ],
+  "hook": "FUTILE → 'few-tile': trying to cover a whole roof with a few tiles. Pointless!",
+  "check": {
+   "right": "Pushing on the door marked 'PULL' was *futile*; it would never open that way.",
+   "wrong": "The experiment was *futile* because it succeeded brilliantly and earned the lab a major prize."
+  }
+ },
+ {
+  "word": "transient",
+  "pos": "adjective",
+  "definition": "lasting only a short time; passing quickly",
+  "definitionEdited": true,
+  "synonyms": [
+   "fleeting",
+   "temporary",
+   "brief"
+  ],
+  "antonyms": [
+   "permanent",
+   "lasting"
+  ],
+  "sentences": [
+   "The rainbow was *transient*: within two minutes the clouds shifted and the colors faded from the sky.",
+   "Fame on the internet can be *transient*; the video everyone shared on Monday is forgotten by Friday.",
+   "Because the hotel mostly served *transient* guests, the front desk rarely saw the same face two nights in a row."
+  ],
+  "hook": "TRANSIENT → 'train-sient': like a train, it just passes through and is gone.",
+  "check": {
+   "right": "The pain from the bee sting was *transient* and vanished in about an hour.",
+   "wrong": "The *transient* stone monument stood unchanged on the hill for over a thousand years."
+  }
+ },
+ {
+  "word": "stagnant",
+  "pos": "adjective",
+  "definition": "not moving or flowing; stale and inactive from lack of change",
+  "definitionEdited": true,
+  "synonyms": [
+   "stale",
+   "still",
+   "sluggish"
+  ],
+  "antonyms": [
+   "flowing",
+   "thriving"
+  ],
+  "sentences": [
+   "The *stagnant* pond smelled terrible, since no stream fed it and the water had sat undisturbed all summer.",
+   "Sales had been *stagnant* for three years, never rising or falling, so the owner finally tried a new product.",
+   "Opening the windows helped freshen the *stagnant* air that had been trapped in the attic for decades."
+  ],
+  "hook": "STAGNANT → 'stag-not-going': even a stag stands still in a pond that goes nowhere.",
+  "check": {
+   "right": "Mosquitoes breed in *stagnant* water, so empty the old bucket in the yard.",
+   "wrong": "The *stagnant* river rushed down the mountain, tumbling over rocks and carrying the rafters along."
+  }
+ },
+ {
+  "word": "denounce",
+  "pos": "verb",
+  "definition": "to publicly condemn something as wrong or evil",
+  "definitionEdited": true,
+  "synonyms": [
+   "condemn",
+   "criticize",
+   "decry"
+  ],
+  "antonyms": [
+   "praise",
+   "endorse"
+  ],
+  "sentences": [
+   "Student leaders stood on the steps to *denounce* the cuts to the music program, calling them a betrayal of the school's values.",
+   "The newspaper's editorial will *denounce* the factory's dumping of waste in the river, naming the company in its headline.",
+   "Civil rights speakers would *denounce* unfair laws in public, even when doing so put them in danger."
+  ],
+  "hook": "DENOUNCE → 'de-NOUNCE': you announce loudly that something is bad, like 'announce' but angry.",
+  "check": {
+   "right": "The mayor stood up to *denounce* the vandalism as a disgrace to the whole town.",
+   "wrong": "The fans gathered to *denounce* the team's championship win, cheering and praising every player."
+  }
+ },
+ {
+  "word": "procure",
+  "pos": "verb",
+  "definition": "to obtain something through effort or careful planning",
+  "definitionEdited": true,
+  "synonyms": [
+   "obtain",
+   "acquire",
+   "secure"
+  ],
+  "antonyms": [
+   "lose",
+   "forfeit"
+  ],
+  "sentences": [
+   "It took the museum two years to *procure* the rare manuscript from a private collector overseas.",
+   "Because the concert sold out in minutes, my sister had to *procure* tickets through a long chain of friends.",
+   "The camp director worked all spring to *procure* enough canoes for sixty campers."
+  ],
+  "hook": "PROCURE → sounds like 'pro-cure': a pro finds you the cure, or whatever you need.",
+  "check": {
+   "right": "The chef called three farms to *procure* fresh basil for the party.",
+   "wrong": "The company chose to *procure* its old equipment by throwing it out and closing the warehouse."
+  }
+ },
+ {
+  "word": "credence",
+  "pos": "noun",
+  "definition": "belief that something is true or trustworthy",
+  "definitionEdited": true,
+  "synonyms": [
+   "belief",
+   "trust",
+   "faith"
+  ],
+  "antonyms": [
+   "doubt",
+   "disbelief"
+  ],
+  "sentences": [
+   "Few people gave *credence* to the rumor that the school would close, since the principal had denied it twice.",
+   "The photograph lent *credence* to her story; before it surfaced, nobody had believed she had met the famous author.",
+   "Scientists would not give *credence* to the claim until other labs repeated the experiment and got the same results."
+  ],
+  "hook": "CREDENCE → 'cred' = believe (credit, credible): give it credit, give it credence.",
+  "check": {
+   "right": "The detective gave no *credence* to the suspect's alibi after finding his receipt in another city.",
+   "wrong": "The magician's trick gained *credence* because everyone laughed at how silly and obviously fake it was."
+  }
+ },
+ {
+  "word": "alienate",
+  "pos": "verb",
+  "definition": "to make someone feel unfriendly or distant by causing them to turn away",
+  "definitionEdited": true,
+  "synonyms": [
+   "estrange",
+   "isolate",
+   "antagonize"
+  ],
+  "antonyms": [
+   "befriend",
+   "win over"
+  ],
+  "sentences": [
+   "By bragging constantly, Theo managed to *alienate* the teammates who once cheered for him.",
+   "The candidate's insulting joke threatened to *alienate* the very voters whose support she needed most.",
+   "Posting spoilers for the finale will *alienate* your friends, who were saving the episode for the weekend."
+  ],
+  "hook": "ALIENATE → 'alien-ate': you make someone feel like an alien, an outsider.",
+  "check": {
+   "right": "Constant criticism can *alienate* a friend, who may stop calling you altogether.",
+   "wrong": "The generous gift helped *alienate* the neighbors, bringing the whole street together at the party."
+  }
+ },
+ {
+  "word": "substantiate",
+  "pos": "verb",
+  "definition": "to prove a claim true by giving solid evidence",
+  "definitionEdited": true,
+  "synonyms": [
+   "prove",
+   "verify",
+   "back up"
+  ],
+  "antonyms": [
+   "disprove",
+   "refute"
+  ],
+  "sentences": [
+   "The reporter could not *substantiate* the rumor, because no documents or witnesses supported the story.",
+   "Show your work to *substantiate* your answer; a correct number alone will not earn full credit on the exam.",
+   "Fossils found in both Africa and South America helped *substantiate* the theory that the continents were once joined."
+  ],
+  "hook": "SUBSTANTIATE → 'substance': give your claim real substance, solid proof you can touch.",
+  "check": {
+   "right": "Lab results helped *substantiate* the doctor's suspicion that the patient had an allergy.",
+   "wrong": "The lawyer tried to *substantiate* the witness's story by showing that it contained several lies."
+  }
+ },
+ {
+  "word": "nonchalant",
+  "pos": "adjective",
+  "definition": "calm and casually unconcerned, as if nothing were worrying or exciting",
+  "definitionEdited": true,
+  "synonyms": [
+   "casual",
+   "unconcerned",
+   "carefree"
+  ],
+  "antonyms": [
+   "anxious",
+   "concerned"
+  ],
+  "sentences": [
+   "While the rest of the team paced nervously before the final, Mia stayed *nonchalant*, scrolling through her phone.",
+   "He tried to look *nonchalant* as he walked past his crush's locker, though his racing heart said otherwise.",
+   "The pilot's *nonchalant* voice announced a bumpy ride, as though turbulence were no more serious than a pothole."
+  ],
+  "hook": "NONCHALANT → 'non-CHILL-ant': totally chill, doesn't care.",
+  "check": {
+   "right": "Her *nonchalant* shrug made the near-disaster seem like a small thing.",
+   "wrong": "He was *nonchalant* about the exam, chewing his nails and checking the clock every minute."
+  }
+ },
+ {
+  "word": "judicious",
+  "pos": "adjective",
+  "definition": "showing good sense and sound judgment in making decisions",
+  "definitionEdited": true,
+  "synonyms": [
+   "wise",
+   "sensible",
+   "prudent"
+  ],
+  "antonyms": [
+   "foolish",
+   "reckless"
+  ],
+  "sentences": [
+   "A *judicious* shopper compares prices and reads reviews before spending her whole paycheck on one gadget.",
+   "Choosing a *judicious* moment to ask for a raise, right after a successful project, helped Dev win the argument.",
+   "The coach's *judicious* decision to rest her star player in a minor game kept him healthy for the playoffs."
+  ],
+  "hook": "JUDICIOUS → 'judge': a good judge weighs things carefully before deciding.",
+  "check": {
+   "right": "It was *judicious* of the hikers to turn back when storm clouds gathered.",
+   "wrong": "The *judicious* driver sped through the red light because he was in a hurry."
+  }
+ },
+ {
+  "word": "trite",
+  "pos": "adjective",
+  "definition": "overused and unoriginal, so it has lost its freshness",
+  "definitionEdited": true,
+  "synonyms": [
+   "hackneyed",
+   "overused",
+   "clichéd"
+  ],
+  "antonyms": [
+   "original",
+   "fresh"
+  ],
+  "sentences": [
+   "The greeting card's message, 'Time flies when you're having fun,' felt *trite* after the thousandth time anyone had heard it.",
+   "Critics complained that the film's plot was *trite*: a poor orphan, a secret inheritance, and a villain who twirls his mustache.",
+   "Her essay began with a *trite* line about 'the dawn of time,' which every reader had seen in hundreds of other essays."
+  ],
+  "hook": "TRITE → rhymes with 'write': what you write when you copy everyone else's line.",
+  "check": {
+   "right": "The speaker's *trite* advice, 'just believe in yourself,' taught the audience nothing new.",
+   "wrong": "The poet's *trite* imagery startled readers with metaphors that nobody had ever used before."
+  }
+ },
+ {
+  "word": "incisive",
+  "pos": "adjective",
+  "definition": "sharp and clear in thinking or expression, cutting straight to the key point",
+  "definitionEdited": true,
+  "synonyms": [
+   "sharp",
+   "penetrating",
+   "perceptive"
+  ],
+  "antonyms": [
+   "vague",
+   "dull"
+  ],
+  "sentences": [
+   "Her *incisive* question exposed the one flaw in the plan that everyone else had missed.",
+   "The editor's *incisive* comments cut a rambling chapter down to its three most important ideas.",
+   "Unlike the vague speeches of the other candidates, her *incisive* analysis pinpointed exactly why the budget failed."
+  ],
+  "hook": "INCISIVE → 'incision': like a surgeon's cut, clean and sharp, going right to the point.",
+  "check": {
+   "right": "The lawyer's *incisive* cross-examination revealed the contradiction in the witness's story within minutes.",
+   "wrong": "The *incisive* lecture wandered for an hour, and nobody could tell what the point was."
+  }
+ },
+ {
+  "word": "laudable",
+  "pos": "adjective",
+  "definition": "deserving praise and admiration, even if the results are not perfect",
+  "definitionEdited": true,
+  "synonyms": [
+   "commendable",
+   "admirable",
+   "praiseworthy"
+  ],
+  "antonyms": [
+   "shameful",
+   "blameworthy"
+  ],
+  "sentences": [
+   "Raising money for the shelter was a *laudable* goal, and the principal thanked the students at assembly.",
+   "Though his team lost, his *laudable* effort, playing hurt for the whole game, earned him the respect of the crowd.",
+   "The company's decision to plant a tree for every product sold is *laudable*, whatever its profit motives."
+  ],
+  "hook": "LAUDABLE → 'loud-able': worth being loud about, you applaud it. Think 'applaud'.",
+  "check": {
+   "right": "Volunteering every weekend at the food bank is a *laudable* habit.",
+   "wrong": "His *laudable* behavior got him suspended after he cheated on the final exam."
+  }
+ },
+ {
+  "word": "vestige",
+  "pos": "noun",
+  "definition": "a small remaining trace of something that once existed",
+  "definitionEdited": true,
+  "synonyms": [
+   "trace",
+   "remnant",
+   "remains"
+  ],
+  "antonyms": [
+   "entirety",
+   "whole"
+  ],
+  "sentences": [
+   "The crumbling wall was the last *vestige* of the castle that once stood on the hill.",
+   "After the fire, not a *vestige* of the old barn remained, only a patch of blackened grass.",
+   "The appendix is a *vestige* of an organ our ancestors once used to digest tough plants."
+  ],
+  "hook": "VESTIGE → 'investigate': detectives look for the small trace left behind.",
+  "check": {
+   "right": "A faint *vestige* of perfume lingered in the room long after she left.",
+   "wrong": "The museum proudly displayed a complete, shining *vestige* of the ancient temple, with every column intact."
+  }
+ },
+ {
+  "word": "posit",
+  "pos": "verb",
+  "definition": "to put forward an idea as a basis for argument or reasoning",
+  "definitionEdited": true,
+  "synonyms": [
+   "propose",
+   "assume",
+   "suggest"
+  ],
+  "antonyms": [
+   "disprove",
+   "reject"
+  ],
+  "sentences": [
+   "Let us *posit* that every student has a laptop, and then work out how the new homework system would run.",
+   "Einstein would *posit* an unusual idea first, then test whether the math supported it.",
+   "Some historians *posit* that a long drought brought down the ancient city, though they have little proof yet."
+  ],
+  "hook": "POSIT → 'position': you position an idea on the table so everyone can look at it.",
+  "check": {
+   "right": "The scientist will *posit* a theory and then design an experiment to test it.",
+   "wrong": "The carpenter will *posit* the long boards on the floor and bolt them tightly in place."
+  }
+ },
+ {
+  "word": "peremptory",
+  "pos": "adjective",
+  "definition": "commanding in a bossy way that expects instant obedience and allows no argument",
+  "definitionEdited": true,
+  "synonyms": [
+   "bossy",
+   "domineering",
+   "imperious"
+  ],
+  "antonyms": [
+   "meek",
+   "submissive"
+  ],
+  "sentences": [
+   "With a *peremptory* wave of his hand, the manager dismissed the staff without letting anyone explain.",
+   "Her *peremptory* tone, 'Do it now, and no questions,' left the new employees afraid to speak.",
+   "The captain's *peremptory* orders left no room for discussion, so the crew scrambled to obey."
+  ],
+  "hook": "PEREMPTORY → 'perhaps-tory': a tyrant who never says 'perhaps', only 'Now!'",
+  "check": {
+   "right": "The king's *peremptory* command that all lights go out by nine was never questioned.",
+   "wrong": "She made a *peremptory* offer, politely asking for the group's ideas and welcoming every suggestion."
+  }
+ },
+ {
+  "word": "irascible",
+  "pos": "adjective",
+  "definition": "easily angered and often in a bad temper",
+  "definitionEdited": true,
+  "synonyms": [
+   "cranky",
+   "grumpy",
+   "hot-tempered"
+  ],
+  "antonyms": [
+   "easygoing",
+   "good-natured"
+  ],
+  "sentences": [
+   "The *irascible* old gardener yelled at anyone who stepped on his lawn, even if it was only a toe.",
+   "Unlike his calm and cheerful brother, Walt was *irascible*, snapping at the slightest delay or noise.",
+   "Everyone avoided the *irascible* coach before games, because he could erupt over a misplaced cone."
+  ],
+  "hook": "IRASCIBLE → 'ire' means anger: an irascible person is full of ire and ready to blow.",
+  "check": {
+   "right": "The *irascible* customer shouted at the cashier over a ten-cent mistake.",
+   "wrong": "He was an *irascible* host, greeting each guest with a warm smile and a patient, gentle laugh."
+  }
+ },
+ {
+  "word": "jocular",
+  "pos": "adjective",
+  "definition": "fond of joking; playful and humorous",
+  "definitionEdited": true,
+  "synonyms": [
+   "playful",
+   "joking",
+   "humorous"
+  ],
+  "antonyms": [
+   "serious",
+   "humorless"
+  ],
+  "sentences": [
+   "The *jocular* bus driver greeted every rider with a pun, and the morning commute became everyone's favorite part of the day.",
+   "Even during the long, tense meeting, her *jocular* remark made everyone laugh and loosened their shoulders.",
+   "Grandpa was in a *jocular* mood at dinner, teasing us about our haircuts and telling terrible riddles."
+  ],
+  "hook": "JOCULAR → sounds like 'joke-ular': a joke-ular person is always joking.",
+  "check": {
+   "right": "His *jocular* speech had the wedding guests laughing from the first line.",
+   "wrong": "The *jocular* judge sternly warned the courtroom that any laughter would be punished."
+  }
+ },
+ {
+  "word": "obviate",
+  "pos": "verb",
+  "definition": "to make something unnecessary by dealing with it ahead of time",
+  "definitionEdited": true,
+  "synonyms": [
+   "prevent",
+   "preclude",
+   "avert"
+  ],
+  "antonyms": [
+   "necessitate",
+   "require"
+  ],
+  "sentences": [
+   "Installing a smoke alarm cannot *obviate* every fire danger, but it can remove the need to rely on luck.",
+   "A single text message could *obviate* the need for a long meeting, so Jin sent one and canceled the calendar invite.",
+   "Online ticketing helped *obviate* the long lines that once wound around the stadium before every game."
+  ],
+  "hook": "OBVIATE → 'obvious': when the fix is obvious, you don't need the problem anymore. Make the need go away.",
+  "check": {
+   "right": "Packing a spare key will *obviate* the need to call a locksmith.",
+   "wrong": "Breaking his glasses will *obviate* the need for an eye exam, since he now needs one urgently."
+  }
+ }
+]

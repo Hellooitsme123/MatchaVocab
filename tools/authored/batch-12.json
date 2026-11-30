@@ -1,0 +1,617 @@
+[
+ {
+  "word": "venerable",
+  "pos": "adjective",
+  "definition": "deserving great respect because of age, wisdom, or long history",
+  "definitionEdited": true,
+  "synonyms": [
+   "revered",
+   "esteemed",
+   "ancient"
+  ],
+  "antonyms": [
+   "young",
+   "disrespected"
+  ],
+  "sentences": [
+   "The *venerable* oak in the town square had shaded seven generations, and visitors still touched its bark with quiet respect.",
+   "Students hushed as the *venerable* professor, white-haired and admired for sixty years of teaching, walked to the podium.",
+   "Founded in 1636, the school is a *venerable* institution whose old brick halls inspire awe in every new freshman."
+  ],
+  "hook": "VENERABLE → 'venerate' means to honor; a venerable elder is one you bow to, like a wise grandparent.",
+  "check": {
+   "right": "The *venerable* temple, standing for a thousand years, drew pilgrims who spoke in whispers.",
+   "wrong": "The *venerable* intern, hired just yesterday, was eager to learn everyone's names."
+  }
+ },
+ {
+  "word": "cynical",
+  "pos": "adjective",
+  "definition": "distrusting people's motives and assuming they act only out of selfishness",
+  "definitionEdited": true,
+  "synonyms": [
+   "distrustful",
+   "skeptical",
+   "jaded"
+  ],
+  "antonyms": [
+   "trusting",
+   "idealistic",
+   "optimistic"
+  ],
+  "sentences": [
+   "When the mayor promised free lunches, the *cynical* voter muttered that it was just a trick to win votes.",
+   "Unlike her hopeful twin, who believed every charity was sincere, Maya was *cynical* and searched each one for a hidden profit.",
+   "After years of broken promises, the workers grew *cynical* and rolled their eyes at every new company slogan."
+  ],
+  "hook": "CYNICAL → 'sin-ical': he assumes everyone is secretly up to some sin.",
+  "check": {
+   "right": "His *cynical* remark, 'Nobody volunteers unless they want praise,' stung the cheerful organizer.",
+   "wrong": "She was *cynical* about the party and felt excited and delighted to attend."
+  }
+ },
+ {
+  "word": "resilient",
+  "pos": "adjective",
+  "definition": "able to bounce back quickly after hardship, injury, or disappointment",
+  "definitionEdited": true,
+  "synonyms": [
+   "tough",
+   "hardy",
+   "flexible"
+  ],
+  "antonyms": [
+   "fragile",
+   "brittle",
+   "vulnerable"
+  ],
+  "sentences": [
+   "After losing the first two sets, the *resilient* tennis player shook off the setback and won the match.",
+   "Coral reefs can be surprisingly *resilient*: given clean water, they often regrow within a few years after a storm.",
+   "The *resilient* small business, hit by a flood in spring, reopened by summer and was busier than ever."
+  ],
+  "hook": "RESILIENT → 'rebound': picture a rubber ball that springs back up every time it is squashed.",
+  "check": {
+   "right": "Children are often *resilient*, quickly laughing again after a scraped knee or a lost game.",
+   "wrong": "The *resilient* glass vase shattered at the slightest touch, proving how delicate it was."
+  }
+ },
+ {
+  "word": "stringent",
+  "pos": "adjective",
+  "definition": "extremely strict and demanding, leaving little room for exceptions",
+  "definitionEdited": true,
+  "synonyms": [
+   "strict",
+   "rigorous",
+   "severe"
+  ],
+  "antonyms": [
+   "lenient",
+   "lax",
+   "relaxed"
+  ],
+  "sentences": [
+   "The lab enforces *stringent* safety rules: no food, no open shoes, and absolutely no exceptions, even for the director.",
+   "Because the bank faced *stringent* regulations, every loan needed three signatures and a full audit.",
+   "Unlike her easygoing last teacher, Ms. Ortiz has *stringent* deadlines, and even five minutes late costs you a full letter grade."
+  ],
+  "hook": "STRINGENT → 'string tight': rules pulled as tight as a guitar string, ready to snap.",
+  "check": {
+   "right": "The airline's *stringent* baggage limits meant even one extra ounce brought a fee.",
+   "wrong": "The coach's *stringent* attitude let the players skip practice whenever they pleased."
+  }
+ },
+ {
+  "word": "affluent",
+  "pos": "adjective",
+  "definition": "having plenty of money and comfortable material possessions",
+  "definitionEdited": true,
+  "synonyms": [
+   "wealthy",
+   "prosperous",
+   "rich"
+  ],
+  "antonyms": [
+   "poor",
+   "impoverished",
+   "needy"
+  ],
+  "sentences": [
+   "The *affluent* suburb had three golf courses, a private lake, and a driveway for every house that held four cars.",
+   "Her parents grew up poor, but thanks to hard work she was raised in an *affluent* home with a pool and a piano.",
+   "Fundraisers hoped *affluent* neighbors, with plenty of spare cash, would pay for the new library wing."
+  ],
+  "hook": "AFFLUENT → 'a-FLOW-ent': money flows to them like a river that never runs dry.",
+  "check": {
+   "right": "In the *affluent* district, even the bus stops had heated benches and fancy artwork.",
+   "wrong": "The *affluent* family could barely afford groceries and worried about each month's rent."
+  }
+ },
+ {
+  "word": "invoke",
+  "pos": "verb",
+  "definition": "to call upon a law, authority, or spirit for support or protection",
+  "definitionEdited": true,
+  "synonyms": [
+   "cite",
+   "appeal to",
+   "call upon"
+  ],
+  "antonyms": [
+   "ignore",
+   "disregard"
+  ],
+  "sentences": [
+   "To avoid testifying against himself, the defendant chose to *invoke* his constitutional right to remain silent.",
+   "In the old story, the villagers would *invoke* the river spirit by chanting at dawn, hoping it would protect their boats.",
+   "Whenever the debate got heated, Jordan would *invoke* the club's bylaws to prove the vote was out of order."
+  ],
+  "hook": "INVOKE → 'in-VOICE': you use your voice to call something in, like calling on a higher power or law.",
+  "check": {
+   "right": "The senator tried to *invoke* the authority of the founders to support her argument.",
+   "wrong": "Maria decided to *invoke* her old phone by throwing it in the trash and forgetting about it."
+  }
+ },
+ {
+  "word": "fathom",
+  "pos": "verb",
+  "definition": "to understand something difficult or mysterious after deep thought",
+  "definitionEdited": true,
+  "synonyms": [
+   "comprehend",
+   "grasp",
+   "decipher"
+  ],
+  "antonyms": [
+   "misunderstand",
+   "misread"
+  ],
+  "sentences": [
+   "I cannot *fathom* why anyone would line up for hours to buy a sandwich that tastes just like the one at home.",
+   "Scientists still struggle to *fathom* how the tiny brain of a bee can navigate across miles of unfamiliar land.",
+   "Reading the poem a fifth time, she finally began to *fathom* its hidden message about grief."
+  ],
+  "hook": "FATHOM → a fathom is six feet of ocean depth; to fathom something is to sound its depths.",
+  "check": {
+   "right": "It is hard to *fathom* how a single seed becomes a towering redwood.",
+   "wrong": "She tried to *fathom* the heavy box up the stairs, but it was too bulky to carry."
+  },
+  "altSenses": [
+   {
+    "definition": "a unit for measuring water depth, equal to six feet",
+    "sentence": "The old chart showed the harbor was only two *fathom* deep, too shallow for the big ships.",
+    "pos": "noun",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "augment",
+  "pos": "verb",
+  "definition": "to make something greater by adding to it",
+  "definitionEdited": true,
+  "synonyms": [
+   "increase",
+   "boost",
+   "expand"
+  ],
+  "antonyms": [
+   "reduce",
+   "diminish",
+   "decrease"
+  ],
+  "sentences": [
+   "To *augment* his allowance, Theo started walking the neighbors' dogs every afternoon and saved the extra pay.",
+   "The orchestra hired six more violinists to *augment* its string section before the big concert.",
+   "She took night classes to *augment* her skills, adding coding to the design training she already had."
+  ],
+  "hook": "AUGMENT → 'August': in the month of August, the days still add up to a big summer; augment means to add on.",
+  "check": {
+   "right": "Pizza night will *augment* our small salad dinner with plenty of extra food.",
+   "wrong": "The school plans to *augment* the budget by cutting every club in half."
+  }
+ },
+ {
+  "word": "shrewd",
+  "pos": "adjective",
+  "definition": "clever at judging situations and using that insight for personal advantage",
+  "definitionEdited": true,
+  "synonyms": [
+   "astute",
+   "canny",
+   "sharp"
+  ],
+  "antonyms": [
+   "naive",
+   "foolish",
+   "gullible"
+  ],
+  "sentences": [
+   "The *shrewd* shopper waited until the week after the holiday, when the same coats cost half as much.",
+   "Though he looked sleepy and harmless, the chess champion was a *shrewd* player who always spotted his opponent's weakness.",
+   "A *shrewd* negotiator, Dana asked for double the salary she wanted, so that the compromise gave her exactly that."
+  ],
+  "hook": "SHREWD → 'shrew': a tiny, sharp-eyed animal that always seems to know where the next meal is.",
+  "check": {
+   "right": "It was a *shrewd* move to sell the stock just before the price collapsed.",
+   "wrong": "He was *shrewd* with his money, handing it to every stranger who asked."
+  }
+ },
+ {
+  "word": "utilitarian",
+  "pos": "adjective",
+  "definition": "designed to be practical and useful rather than beautiful or decorative",
+  "definitionEdited": true,
+  "synonyms": [
+   "practical",
+   "functional",
+   "no-frills"
+  ],
+  "antonyms": [
+   "decorative",
+   "ornamental",
+   "fancy"
+  ],
+  "sentences": [
+   "The cabin's *utilitarian* furniture, with stiff wooden chairs and a bare metal table, had no frills at all.",
+   "Instead of a fancy bag, she chose a *utilitarian* backpack with strong zippers and lots of pockets for hiking.",
+   "The apartment block was ugly and *utilitarian*, built only to house as many people as cheaply as possible."
+  ],
+  "hook": "UTILITARIAN → 'utility': like a utility knife, it does the job and skips the decoration.",
+  "check": {
+   "right": "The cafeteria's *utilitarian* trays were sturdy and bare, made to be used and washed, not admired.",
+   "wrong": "The *utilitarian* gown, covered in jewels and lace, was meant only for display."
+  },
+  "altSenses": [
+   {
+    "definition": "holding that the right act is the one that does the most good for the most people",
+    "sentence": "Her *utilitarian* view of ethics held that the right choice is whichever brings the greatest happiness to the largest number of people.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "deluge",
+  "pos": "noun",
+  "definition": "a sudden, overwhelming flood, either of water or of things arriving all at once",
+  "definitionEdited": true,
+  "synonyms": [
+   "flood",
+   "torrent",
+   "avalanche"
+  ],
+  "antonyms": [
+   "trickle",
+   "drought",
+   "shortage"
+  ],
+  "sentences": [
+   "After the contest announcement, a *deluge* of emails buried the teacher's inbox, with over two thousand arriving in one hour.",
+   "A sudden *deluge* turned the soccer field into a pond within minutes, and the game was called off.",
+   "When the singer posted the video, a *deluge* of comments poured in faster than anyone could read them."
+  ],
+  "hook": "DELUGE → 'de-LUGE': picture a luge sled sliding down a flood of water, or a flood of mail.",
+  "check": {
+   "right": "A *deluge* of orders overwhelmed the small bakery after it went viral online.",
+   "wrong": "Only a *deluge* of three or four raindrops fell on the dusty road all day."
+  }
+ },
+ {
+  "word": "incredulous",
+  "pos": "adjective",
+  "definition": "unwilling or unable to believe something that seems too strange to be true",
+  "definitionEdited": true,
+  "synonyms": [
+   "disbelieving",
+   "doubtful",
+   "skeptical"
+  ],
+  "antonyms": [
+   "gullible",
+   "trusting",
+   "believing"
+  ],
+  "sentences": [
+   "When Ana said she had won the lottery, her brother gave her an *incredulous* stare and asked if she was joking.",
+   "The crowd was *incredulous* when the tiny underdog team, ranked last, beat the champions by thirty points.",
+   "He raised an eyebrow, *incredulous* that anyone could finish the huge pizza alone in five minutes."
+  ],
+  "hook": "INCREDULOUS → 'in-CREDIT-ulous': you give it no credit, so you do not believe it.",
+  "check": {
+   "right": "The teacher was *incredulous* when the student claimed a goat ate his homework.",
+   "wrong": "The *incredulous* audience accepted every word of the speech without a single doubt."
+  }
+ },
+ {
+  "word": "incongruous",
+  "pos": "adjective",
+  "definition": "strangely out of place because it does not fit with its surroundings",
+  "definitionEdited": true,
+  "synonyms": [
+   "out of place",
+   "mismatched",
+   "inappropriate"
+  ],
+  "antonyms": [
+   "fitting",
+   "harmonious",
+   "consistent"
+  ],
+  "sentences": [
+   "A neon-pink sports car looked *incongruous* parked among the black horse carriages in the quiet Amish village.",
+   "His cheerful ringtone, a silly polka, sounded *incongruous* in the silent, solemn funeral hall.",
+   "The glass-and-steel skyscraper seemed *incongruous* next to the crumbling stone cottages of the old fishing town."
+  ],
+  "hook": "INCONGRUOUS → 'in-CON-gruous': it does not 'con-form' to the group, like a penguin at a luau.",
+  "check": {
+   "right": "A cowboy hat looked *incongruous* with his formal tuxedo at the wedding.",
+   "wrong": "The matching colors of the curtains and sofa made the room look *incongruous*."
+  }
+ },
+ {
+  "word": "prosaic",
+  "pos": "adjective",
+  "definition": "dull and ordinary, lacking imagination, poetry, or excitement",
+  "definitionEdited": true,
+  "synonyms": [
+   "dull",
+   "ordinary",
+   "mundane"
+  ],
+  "antonyms": [
+   "imaginative",
+   "poetic",
+   "exciting"
+  ],
+  "sentences": [
+   "Her poem described a thrilling storm, but his *prosaic* report listed only the rainfall total and the wind speed.",
+   "Though the adventure novel was packed with dragons, the author's *prosaic* style made even the battles sound like a grocery list.",
+   "A *prosaic* man with a daily routine of toast, train, and desk, he never imagined traveling the world."
+  ],
+  "hook": "PROSAIC → 'prose-aic': plain prose with no poetry, just flat everyday words.",
+  "check": {
+   "right": "After the dazzling opening scene, the rest of the film felt *prosaic* and flat.",
+   "wrong": "The *prosaic* fireworks lit the sky in dazzling, fantastic bursts of color."
+  }
+ },
+ {
+  "word": "bulwark",
+  "pos": "noun",
+  "definition": "a strong wall or defense that protects against attack or harm",
+  "definitionEdited": true,
+  "synonyms": [
+   "rampart",
+   "fortification",
+   "safeguard"
+  ],
+  "antonyms": [
+   "weakness",
+   "vulnerability"
+  ],
+  "sentences": [
+   "The thick stone sea wall served as a *bulwark* against the waves that battered the harbor every winter.",
+   "For the struggling town, the local newspaper was a *bulwark* against lies, always checking facts and exposing corruption.",
+   "Her loyal family was a *bulwark* in hard times, shielding her from stress while she recovered."
+  ],
+  "hook": "BULWARK → 'bull-wall': a wall as tough as a bull, charging back any attacker.",
+  "check": {
+   "right": "A free press is often called a *bulwark* of democracy because it shields citizens from abuse of power.",
+   "wrong": "The crumbling fence was a *bulwark* that any invader could knock down with a single push."
+  }
+ },
+ {
+  "word": "debunk",
+  "pos": "verb",
+  "definition": "to show that a popular belief or claim is false or exaggerated",
+  "definitionEdited": true,
+  "synonyms": [
+   "disprove",
+   "expose",
+   "refute"
+  ],
+  "antonyms": [
+   "confirm",
+   "validate",
+   "prove"
+  ],
+  "sentences": [
+   "In his video, the science teacher set out to *debunk* the myth that we use only ten percent of our brains.",
+   "Reporters worked all night to *debunk* the viral rumor, tracing the fake photo back to a video game screenshot.",
+   "Experiments by the club helped *debunk* the old claim that cracking your knuckles causes arthritis."
+  ],
+  "hook": "DEBUNK → 'de-bunk': take the bunk (nonsense) out of a claim, like pulling the junk out of a story.",
+  "check": {
+   "right": "The magician's rival tried to *debunk* his trick by revealing the hidden wire.",
+   "wrong": "The scientist used her new evidence to *debunk* her own proven theory by repeating the same facts."
+  }
+ },
+ {
+  "word": "eschew",
+  "pos": "verb",
+  "definition": "to deliberately avoid or keep away from something, often on principle",
+  "definitionEdited": true,
+  "synonyms": [
+   "avoid",
+   "shun",
+   "forgo"
+  ],
+  "antonyms": [
+   "embrace",
+   "seek",
+   "adopt"
+  ],
+  "sentences": [
+   "Our vegan neighbor will *eschew* all dairy and meat, even at birthday parties where everyone else eats cake.",
+   "The author chose to *eschew* social media entirely, believing it would only distract her from writing.",
+   "Unlike his classmates who loved flashy gadgets, Marcus liked to *eschew* technology and write his notes by hand."
+  ],
+  "hook": "ESCHEW → sounds like 'ess-chew': you refuse to even chew it, so you stay away.",
+  "check": {
+   "right": "Monks often *eschew* luxury, living with only the simplest possessions.",
+   "wrong": "He chose to *eschew* the invitation, so he showed up first and stayed till the end."
+  }
+ },
+ {
+  "word": "acquiesce",
+  "pos": "verb",
+  "definition": "to give in and accept something, usually without arguing or enthusiasm",
+  "definitionEdited": true,
+  "synonyms": [
+   "comply",
+   "yield",
+   "submit"
+  ],
+  "antonyms": [
+   "resist",
+   "object",
+   "refuse"
+  ],
+  "sentences": [
+   "After an hour of begging from his little sister, Leo finally decided to *acquiesce* and let her pick the movie.",
+   "The board did not like the new plan, yet they would *acquiesce* because the founder insisted and nobody wanted a fight.",
+   "Instead of protesting the unfair rule, the workers chose to *acquiesce*, grumbling quietly as they signed."
+  ],
+  "hook": "ACQUIESCE → 'a-QUIET-sce': you go quiet and stop resisting, just giving in.",
+  "check": {
+   "right": "Tired of arguing, the mayor chose to *acquiesce* to the voters' demand.",
+   "wrong": "The rebels refused to *acquiesce* and gladly accepted every order the king gave."
+  }
+ },
+ {
+  "word": "indolent",
+  "pos": "adjective",
+  "definition": "habitually unwilling to work or make any effort",
+  "definitionEdited": true,
+  "synonyms": [
+   "lazy",
+   "idle",
+   "slothful"
+  ],
+  "antonyms": [
+   "industrious",
+   "diligent",
+   "energetic"
+  ],
+  "sentences": [
+   "The *indolent* cat spent every afternoon sprawled on the sofa and never so much as chased a mouse.",
+   "While his hardworking brother mowed lawns all summer, the *indolent* Ben slept until noon and avoided every chore.",
+   "The manager grew angry at the *indolent* employee who spent each shift scrolling his phone instead of working."
+  ],
+  "hook": "INDOLENT → 'in-DOLE-ent': someone who lives on the 'dole' and never lifts a finger.",
+  "check": {
+   "right": "The *indolent* teenager left his dishes in the sink for a week rather than lift a finger.",
+   "wrong": "The *indolent* chef worked eighteen hours a day, never taking a single break."
+  }
+ },
+ {
+  "word": "admonish",
+  "pos": "verb",
+  "definition": "to warn or scold someone gently but seriously about their behavior",
+  "definitionEdited": true,
+  "synonyms": [
+   "warn",
+   "caution",
+   "reprimand"
+  ],
+  "antonyms": [
+   "praise",
+   "commend",
+   "applaud"
+  ],
+  "sentences": [
+   "The librarian had to *admonish* the noisy group, reminding them quietly that others were trying to study.",
+   "My coach likes to *admonish* us before big games, warning that a careless foul could cost the whole season.",
+   "The doctor did *admonish* him, kindly but firmly, to stop skipping his medicine."
+  ],
+  "hook": "ADMONISH → 'ad-MONISH': like a 'monitor' giving you a firm but friendly warning.",
+  "check": {
+   "right": "Her mother would *admonish* her to wear a helmet every time she rode a bike.",
+   "wrong": "The teacher stood up to *admonish* the class for their excellent behavior with a big cheer."
+  }
+ },
+ {
+  "word": "fatuous",
+  "pos": "adjective",
+  "definition": "foolish and pointless in a smug, self-satisfied way",
+  "definitionEdited": true,
+  "synonyms": [
+   "inane",
+   "silly",
+   "foolish"
+  ],
+  "antonyms": [
+   "sensible",
+   "intelligent",
+   "wise"
+  ],
+  "sentences": [
+   "The *fatuous* host grinned and told the grieving crowd to 'just look on the bright side,' missing the mood entirely.",
+   "Her *fatuous* comment that homework was 'basically free fun' earned a groan from the whole class.",
+   "He gave a *fatuous* smile and a pointless speech that said nothing, yet seemed proud of every empty word."
+  ],
+  "hook": "FATUOUS → 'fat-head': a fat head full of nothing but silly, pleased-with-itself air.",
+  "check": {
+   "right": "The senator's *fatuous* reply, 'Problems solve themselves,' offered no real answer.",
+   "wrong": "The *fatuous* scientist solved the problem with a brilliant and careful plan."
+  }
+ },
+ {
+  "word": "ruminate",
+  "pos": "verb",
+  "definition": "to think about something slowly and deeply, turning it over repeatedly in the mind",
+  "definitionEdited": true,
+  "synonyms": [
+   "ponder",
+   "mull",
+   "reflect"
+  ],
+  "antonyms": [
+   "ignore",
+   "forget"
+  ],
+  "sentences": [
+   "After failing the audition, she would *ruminate* for hours, replaying every missed note in her head.",
+   "The old farmer sat on the porch each evening to *ruminate* about the harvest, the weather, and the years gone by.",
+   "Instead of deciding quickly, Tomas would *ruminate* over the college offer for days before he answered."
+  ],
+  "hook": "RUMINATE → cows 'ruminate' by chewing cud over and over; you chew a thought over and over.",
+  "check": {
+   "right": "He liked to *ruminate* on big questions during long walks by the river.",
+   "wrong": "She decided to *ruminate* the problem instantly and moved on without another thought."
+  },
+  "altSenses": [
+   {
+    "definition": "to bring up swallowed food and chew it again, as cows do",
+    "sentence": "Cattle spend hours lying in the shade to *ruminate*, bringing up partly digested grass and chewing it a second time.",
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "word": "sagacious",
+  "pos": "adjective",
+  "definition": "showing sound judgment and deep wisdom, especially gained from experience",
+  "definitionEdited": true,
+  "synonyms": [
+   "wise",
+   "discerning",
+   "judicious"
+  ],
+  "antonyms": [
+   "foolish",
+   "unwise",
+   "naive"
+  ],
+  "sentences": [
+   "The *sagacious* old coach saw the opposing team's plan before the first whistle and changed our lineup, saving the game.",
+   "Unlike the hotheaded advisers, the queen's *sagacious* counselor weighed every choice and gave calm, careful advice.",
+   "Her *sagacious* answer, 'Sleep on it before you reply,' spared me from sending an angry email."
+  ],
+  "hook": "SAGACIOUS → 'sage': a sage is a wise old person, and sagacious is how a sage thinks.",
+  "check": {
+   "right": "Her *sagacious* advice about saving money helped the family avoid debt.",
+   "wrong": "The *sagacious* gambler lost his savings on a foolish bet he never thought through."
+  }
+ }
+]

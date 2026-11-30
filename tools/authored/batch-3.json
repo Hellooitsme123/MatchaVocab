@@ -1,0 +1,704 @@
+[
+  {
+    "word": "laconic",
+    "pos": "adjective",
+    "definition": "using very few words, in a way that can seem blunt",
+    "definitionEdited": true,
+    "synonyms": [
+      "terse",
+      "curt",
+      "succinct"
+    ],
+    "antonyms": [
+      "verbose",
+      "garrulous",
+      "wordy"
+    ],
+    "sentences": [
+      "Known for her *laconic* replies, the coach answered the reporter's rambling two-minute question with a single nod.",
+      "After our fight, his *laconic* text ('k.') told me he was still annoyed.",
+      "The *laconic* note on the fridge said only: 'Gone. Back Tues.'"
+    ],
+    "hook": "LACONIC → 'lack-a-talk': someone who lacks talk.",
+    "check": {
+      "right": "Her *laconic* answer, a flat 'Fine,' ended the conversation.",
+      "wrong": "He gave a *laconic* three-hour speech about his summer vacation."
+    }
+  },
+  {
+    "word": "ephemeral",
+    "pos": "adjective",
+    "definition": "lasting only a very short time before disappearing",
+    "definitionEdited": true,
+    "synonyms": [
+      "fleeting",
+      "transient",
+      "short-lived"
+    ],
+    "antonyms": [
+      "permanent",
+      "lasting",
+      "enduring"
+    ],
+    "sentences": [
+      "Unlike the stone statues around it, the sculptor's sand castle was *ephemeral*, gone with the first high tide.",
+      "Online fame can be *ephemeral*: a video gets a million views on Monday and is forgotten by Friday.",
+      "The mayfly's adult life is *ephemeral*, lasting just a day or so."
+    ],
+    "hook": "EPHEMERAL → 'a FEM-eral': a mayfly's whole adult life fits in one day, here and gone.",
+    "check": {
+      "right": "The *ephemeral* rainbow vanished within minutes of appearing.",
+      "wrong": "The ancient oak was *ephemeral*, towering over the village for centuries."
+    }
+  },
+  {
+    "word": "urbane",
+    "pos": "adjective",
+    "definition": "smooth, polished, and confident in manner, as if at ease in fine society",
+    "definitionEdited": true,
+    "synonyms": [
+      "suave",
+      "polished",
+      "refined"
+    ],
+    "antonyms": [
+      "crude",
+      "boorish",
+      "uncouth"
+    ],
+    "sentences": [
+      "The *urbane* host greeted every guest by name, made witty small talk, and smoothly steered the awkward ones to better conversations.",
+      "Where his brother stomped around the gala in muddy boots, the *urbane* cousin glided through it in a perfectly tailored suit.",
+      "Though raised in a tiny village, she became so *urbane* after years abroad that people assumed she was born in a grand city."
+    ],
+    "hook": "URBANE → sounds like 'URBAN': a smooth city person who knows which fork to use.",
+    "check": {
+      "right": "The *urbane* diplomat charmed the room with graceful manners and easy wit.",
+      "wrong": "The *urbane* hiker shouted rude jokes and wiped his hands on the tablecloth."
+    }
+  },
+  {
+    "word": "ostensible",
+    "pos": "adjective",
+    "definition": "appearing true on the surface, though the real reason may be different",
+    "definitionEdited": true,
+    "synonyms": [
+      "apparent",
+      "supposed",
+      "professed"
+    ],
+    "antonyms": [
+      "genuine",
+      "actual",
+      "real"
+    ],
+    "sentences": [
+      "The *ostensible* reason for the meeting was to plan the picnic, but everyone knew Dana really wanted to discuss the budget cuts.",
+      "His *ostensible* trip to the library turned out to be a cover for a surprise visit to the arcade.",
+      "The company's *ostensible* goal was to help customers; its real aim, the memos showed, was to raise prices."
+    ],
+    "hook": "OSTENSIBLE → 'ostensibly' = 'on the stage': it's what's put on display, not necessarily the truth.",
+    "check": {
+      "right": "The *ostensible* purpose of the trip was research, though most of the schedule was beach time.",
+      "wrong": "Her *ostensible* mansion, with gold gates and a fountain, was built to show off her wealth."
+    }
+  },
+  {
+    "word": "inscrutable",
+    "pos": "adjective",
+    "definition": "impossible to understand, especially when a person's face hides their thoughts",
+    "definitionEdited": true,
+    "synonyms": [
+      "mysterious",
+      "cryptic",
+      "unreadable"
+    ],
+    "antonyms": [
+      "transparent",
+      "obvious",
+      "clear"
+    ],
+    "sentences": [
+      "Her poker face was *inscrutable*: not one twitch revealed whether she held a winning hand.",
+      "The cat's *inscrutable* stare gave no hint of whether it wanted food or planned to knock over the lamp.",
+      "Ancient scribes left behind *inscrutable* symbols that no scholar has yet been able to decode."
+    ],
+    "hook": "INSCRUTABLE → 'in-SCREW-table': you can't screw open his mind to look inside.",
+    "check": {
+      "right": "The judge's *inscrutable* expression gave the defendant no clue about the verdict.",
+      "wrong": "The *inscrutable* chef shouted and slammed pots, so everyone knew exactly how he felt."
+    }
+  },
+  {
+    "word": "sanctimonious",
+    "pos": "adjective",
+    "definition": "making a show of being morally better than other people",
+    "definitionEdited": true,
+    "synonyms": [
+      "self-righteous",
+      "preachy",
+      "holier-than-thou"
+    ],
+    "antonyms": [
+      "humble",
+      "modest",
+      "tolerant"
+    ],
+    "sentences": [
+      "He gave a *sanctimonious* lecture on honesty, then was caught copying a friend's homework the next day.",
+      "Nobody enjoyed sitting beside the *sanctimonious* neighbor who sighed loudly at everyone else's choices.",
+      "The *sanctimonious* tone of her post, which scolded followers for not being as kind as she was, drew eye rolls."
+    ],
+    "hook": "SANCTIMONIOUS → 'saint-i-MONEY-ous': acts like a saint, and wants you to notice.",
+    "check": {
+      "right": "The *sanctimonious* speaker praised his own virtue while looking down on everyone in the audience.",
+      "wrong": "The *sanctimonious* boy quietly helped his classmates and never mentioned it."
+    }
+  },
+  {
+    "word": "vicarious",
+    "pos": "adjective",
+    "definition": "felt through someone else's experience rather than your own",
+    "definitionEdited": true,
+    "synonyms": [
+      "secondhand",
+      "indirect",
+      "shared"
+    ],
+    "antonyms": [
+      "firsthand",
+      "direct",
+      "personal"
+    ],
+    "sentences": [
+      "Grandpa got a *vicarious* thrill from hearing about my skydiving lesson, though he would never jump himself.",
+      "Fans get *vicarious* joy when their team wins, as if they had scored the goal themselves.",
+      "Reading travel blogs gave her *vicarious* adventure while she saved up for a real trip."
+    ],
+    "hook": "VICARIOUS → 'VICAR' stands in for you at church: someone else does it, you feel it.",
+    "check": {
+      "right": "She took *vicarious* pleasure in her sister's graduation, beaming as if she had earned the diploma herself.",
+      "wrong": "Her *vicarious* excitement came from riding the roller coaster herself, hands in the air."
+    }
+  },
+  {
+    "word": "fastidious",
+    "pos": "adjective",
+    "definition": "extremely hard to please because every tiny flaw and speck of dirt bothers them",
+    "definitionEdited": true,
+    "synonyms": [
+      "picky",
+      "finicky",
+      "meticulous"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "easygoing"
+    ],
+    "sentences": [
+      "The *fastidious* chef rejected three plates of perfectly good food because a single sprig of parsley was crooked.",
+      "My roommate is so *fastidious* that she wipes the counters twice and straightens the spice jars by height.",
+      "Unlike his messy brother, the *fastidious* editor checked every comma and flagged each stray space."
+    ],
+    "hook": "FASTIDIOUS → 'fast-TIDY-ous': fast to notice anything that isn't tidy.",
+    "check": {
+      "right": "The *fastidious* traveler scrubbed the hotel desk before unpacking a single sock.",
+      "wrong": "The *fastidious* cyclist raced across the finish line faster than anyone else."
+    }
+  },
+  {
+    "word": "fortuitous",
+    "pos": "adjective",
+    "definition": "happening by chance, often with a lucky result",
+    "definitionEdited": true,
+    "synonyms": [
+      "chance",
+      "accidental",
+      "lucky"
+    ],
+    "antonyms": [
+      "planned",
+      "deliberate",
+      "intentional"
+    ],
+    "sentences": [
+      "Missing the bus led to a *fortuitous* meeting: the stranger beside me at the next stop turned out to be my future boss.",
+      "It was purely *fortuitous* that the doctor happened to be sitting in the restaurant when the man collapsed.",
+      "A *fortuitous* typo in the lab notes pointed the chemist toward the discovery nobody had planned."
+    ],
+    "hook": "FORTUITOUS → sounds like 'FORTUNE-itous': fortune just fell in your lap by accident (not money!).",
+    "check": {
+      "right": "Their *fortuitous* encounter at the airport, which neither had planned, led to a lifelong friendship.",
+      "wrong": "Her *fortuitous* success came from years of careful planning and practice, with nothing left to chance."
+    }
+  },
+  {
+    "word": "sanguine",
+    "pos": "adjective",
+    "definition": "cheerfully confident that things will turn out well",
+    "definitionEdited": true,
+    "synonyms": [
+      "optimistic",
+      "hopeful",
+      "upbeat"
+    ],
+    "antonyms": [
+      "pessimistic",
+      "gloomy",
+      "despairing"
+    ],
+    "sentences": [
+      "Despite three losses in a row, the coach stayed *sanguine*, insisting the team would make the playoffs.",
+      "While his friends fretted about the storm, Leo was *sanguine* and predicted the picnic would go on.",
+      "The investors were *sanguine* about the startup, expecting profits to climb even though early sales were weak."
+    ],
+    "hook": "SANGUINE → 'sang-WIN': he sang a song about winning before the game even started.",
+    "check": {
+      "right": "She felt *sanguine* about the interview, sure that it had gone well.",
+      "wrong": "The *sanguine* student was convinced she would fail and cried before the test."
+    }
+  },
+  {
+    "word": "nebulous",
+    "pos": "adjective",
+    "definition": "vague and hazy, with no clear outline",
+    "definitionEdited": true,
+    "synonyms": [
+      "vague",
+      "hazy",
+      "fuzzy"
+    ],
+    "antonyms": [
+      "clear",
+      "distinct",
+      "precise"
+    ],
+    "sentences": [
+      "Her plan for the future was *nebulous*: something about 'doing creative stuff' somewhere, someday.",
+      "The instructions for the project were so *nebulous* that no two students understood the assignment the same way.",
+      "Through the fog, the lighthouse was only a *nebulous* glow, with no edges or detail."
+    ],
+    "hook": "NEBULOUS → 'NEBULA': a misty, shapeless cloud in space.",
+    "check": {
+      "right": "The politician's *nebulous* promises, such as 'a better tomorrow,' never named a single policy.",
+      "wrong": "The *nebulous* map showed every street, every house, and every tree with exact detail."
+    }
+  },
+  {
+    "word": "mercurial",
+    "pos": "adjective",
+    "definition": "changing moods suddenly and unpredictably",
+    "definitionEdited": true,
+    "synonyms": [
+      "volatile",
+      "erratic",
+      "fickle"
+    ],
+    "antonyms": [
+      "steady",
+      "constant",
+      "stable"
+    ],
+    "sentences": [
+      "Her *mercurial* temperament made dinner a gamble: she could be laughing at the appetizer and storming off by dessert.",
+      "The *mercurial* director was thrilled with a scene at noon and demanded it be scrapped by one o'clock.",
+      "Teen friendships can feel *mercurial*, best friends one week and strangers the next."
+    ],
+    "hook": "MERCURIAL → liquid mercury (quicksilver) slides around unpredictably, just like this person's moods.",
+    "check": {
+      "right": "The *mercurial* star was charming at breakfast and furious at lunch, with no clear reason for either.",
+      "wrong": "The *mercurial* accountant followed the same calm routine every single day."
+    }
+  },
+  {
+    "word": "belie",
+    "pos": "verb",
+    "definition": "to give a false impression of what is really true",
+    "definitionEdited": true,
+    "synonyms": [
+      "contradict",
+      "misrepresent",
+      "disguise"
+    ],
+    "antonyms": [
+      "confirm",
+      "reveal",
+      "support"
+    ],
+    "sentences": [
+      "His calm voice could not *belie* the way his hands shook as he held the microphone.",
+      "The brand's friendly slogans *belie* a history of shady business, according to the investigation.",
+      "The tiny bungalow looks plain outside, but its cozy rooms and garden *belie* that first impression."
+    ],
+    "hook": "BELIE → 'be-LIE': the thing itself tells a lie about what's underneath.",
+    "check": {
+      "right": "Her cheerful smile could not *belie* the exhaustion plainly written on her face.",
+      "wrong": "She tried to *belie* her friend's secret by telling the whole school."
+    }
+  },
+  {
+    "word": "relegate",
+    "pos": "verb",
+    "definition": "to move to a lower, less important position",
+    "definitionEdited": true,
+    "synonyms": [
+      "demote",
+      "downgrade",
+      "consign"
+    ],
+    "antonyms": [
+      "promote",
+      "elevate",
+      "advance"
+    ],
+    "sentences": [
+      "After the injury, the coach decided to *relegate* the star striker to the bench for the season.",
+      "Dad decided to *relegate* the old couch to the garage once the new sectional arrived.",
+      "Historians note that for centuries society tended to *relegate* women to roles with little public influence."
+    ],
+    "hook": "RELEGATE → 're-LEG-ate': sent down to the leg (bottom) of the ladder.",
+    "check": {
+      "right": "The manager chose to *relegate* the failing product line to a corner of the catalog.",
+      "wrong": "The coach decided to *relegate* the rookie to team captain after a great debut."
+    }
+  },
+  {
+    "word": "supplant",
+    "pos": "verb",
+    "definition": "to push out and take the place of something that came before",
+    "definitionEdited": true,
+    "synonyms": [
+      "replace",
+      "displace",
+      "supersede"
+    ],
+    "antonyms": [
+      "retain",
+      "preserve",
+      "keep"
+    ],
+    "sentences": [
+      "Smartphones came to *supplant* the flip phone, which almost nobody uses today.",
+      "Many fear that streaming will *supplant* movie theaters entirely.",
+      "The young quarterback hoped to *supplant* the veteran and take over the starting job by October."
+    ],
+    "hook": "SUPPLANT → 'sup-PLANT': a new plant pushes the old one out of the pot.",
+    "check": {
+      "right": "The new software could *supplant* the old system within a year.",
+      "wrong": "The camp will *supplant* every cabin with blankets and food for the winter."
+    }
+  },
+  {
+    "word": "extricate",
+    "pos": "verb",
+    "definition": "to carefully free from a difficult, tangled situation",
+    "definitionEdited": true,
+    "synonyms": [
+      "free",
+      "untangle",
+      "release"
+    ],
+    "antonyms": [
+      "entangle",
+      "trap",
+      "ensnare"
+    ],
+    "sentences": [
+      "The firefighters worked for an hour to *extricate* the driver from the crushed car.",
+      "Maya tried to *extricate* herself from the group project after realizing she had double-booked the weekend.",
+      "It took patience and tweezers to *extricate* the kitten's claws from the knotted yarn."
+    ],
+    "hook": "EXTRICATE → 'ex-TRICK-ate': you got out of a tricky spot.",
+    "check": {
+      "right": "He needed a clever excuse to *extricate* himself from the boring party.",
+      "wrong": "The lawyer's mistake only served to *extricate* her client deeper into the scandal."
+    }
+  },
+  {
+    "word": "abate",
+    "pos": "verb",
+    "definition": "to gradually become weaker and die down",
+    "definitionEdited": true,
+    "synonyms": [
+      "subside",
+      "ebb",
+      "diminish"
+    ],
+    "antonyms": [
+      "intensify",
+      "escalate",
+      "surge"
+    ],
+    "sentences": [
+      "We waited in the tent until the storm began to *abate*.",
+      "After the medicine kicked in, the pain started to *abate* and she finally fell asleep.",
+      "The crowd's anger did not *abate* until the mayor apologized."
+    ],
+    "hook": "ABATE → like 'bated breath': the breath, and the storm, grows less.",
+    "check": {
+      "right": "Hours after sunrise, the flood waters began to *abate* and the streets reappeared.",
+      "wrong": "Hoping to *abate* the fire, the campers tossed more dry logs on top."
+    }
+  },
+  {
+    "word": "usurp",
+    "pos": "verb",
+    "definition": "to take over a position of power that belongs to someone else, often by force",
+    "definitionEdited": true,
+    "synonyms": [
+      "seize",
+      "commandeer",
+      "overthrow"
+    ],
+    "antonyms": [
+      "surrender",
+      "yield",
+      "cede"
+    ],
+    "sentences": [
+      "The general plotted to *usurp* the throne from the young king while he was away at war.",
+      "Tired of waiting her turn, Jess tried to *usurp* the captain's role by giving orders before practice.",
+      "The vice president feared an ambitious rival would *usurp* his authority."
+    ],
+    "hook": "USURP → 'you SURP' = 'you sip': he sneakily sips the king's crown.",
+    "check": {
+      "right": "The rebel leader tried to *usurp* the mayor's authority by declaring himself in charge.",
+      "wrong": "The baby managed to *usurp* the whole box of tissues in a single afternoon."
+    }
+  },
+  {
+    "word": "instigate",
+    "pos": "verb",
+    "definition": "to cause trouble to begin by stirring others to act",
+    "definitionEdited": true,
+    "synonyms": [
+      "incite",
+      "provoke",
+      "spark"
+    ],
+    "antonyms": [
+      "prevent",
+      "suppress",
+      "halt"
+    ],
+    "sentences": [
+      "Police said two men tried to *instigate* a riot by throwing the first bottle.",
+      "A rumor spread by one classmate was enough to *instigate* a week of petty arguments.",
+      "She never meant to *instigate* a fight; she only asked who had eaten her lunch."
+    ],
+    "hook": "INSTIGATE → 'in-STING-gate': you sting the group into action.",
+    "check": {
+      "right": "The rumor was enough to *instigate* an angry protest outside the town hall.",
+      "wrong": "The peacemaker chose to *instigate* calm, bringing both teams together to shake hands."
+    }
+  },
+  {
+    "word": "rescind",
+    "pos": "verb",
+    "definition": "to officially take back a decision so it no longer applies",
+    "definitionEdited": true,
+    "synonyms": [
+      "revoke",
+      "repeal",
+      "annul"
+    ],
+    "antonyms": [
+      "enact",
+      "approve",
+      "enforce"
+    ],
+    "sentences": [
+      "After parents complained, the school board voted to *rescind* the new rule banning backpacks.",
+      "The college can *rescind* an offer of admission if a student's grades drop sharply.",
+      "The mayor was forced to *rescind* her order after a judge ruled it illegal."
+    ],
+    "hook": "RESCIND → 're-SCISSORS': you cut the rule up.",
+    "check": {
+      "right": "The company chose to *rescind* its job offer after finding false claims on the resume.",
+      "wrong": "She asked to *rescind* her appointment and move it to next Tuesday."
+    }
+  },
+  {
+    "word": "avarice",
+    "pos": "noun",
+    "definition": "an overwhelming, selfish hunger for money and possessions",
+    "definitionEdited": true,
+    "synonyms": [
+      "greed",
+      "covetousness",
+      "rapacity"
+    ],
+    "antonyms": [
+      "generosity",
+      "charity",
+      "altruism"
+    ],
+    "sentences": [
+      "The miser's *avarice* was so great that he counted his coins nightly and refused to buy firewood.",
+      "In the novel, the banker's *avarice* costs him his friends, his family, and finally his fortune.",
+      "Critics accused the executives of *avarice*, pointing to their huge bonuses during layoffs."
+    ],
+    "hook": "AVARICE → 'AVA-rice': Ava hoards all the rice for herself.",
+    "check": {
+      "right": "Her *avarice* showed when she demanded the last coin from every customer.",
+      "wrong": "His *avarice* showed when he gave half his salary to charity each year."
+    }
+  },
+  {
+    "word": "zealot",
+    "pos": "noun",
+    "definition": "a person who pursues a cause with extreme, uncompromising passion",
+    "definitionEdited": true,
+    "synonyms": [
+      "fanatic",
+      "extremist",
+      "radical"
+    ],
+    "antonyms": [
+      "moderate",
+      "skeptic",
+      "cynic"
+    ],
+    "sentences": [
+      "The diet *zealot* lectured everyone at the picnic and refused to sit near the potato salad.",
+      "A political *zealot*, he would break off friendships over a single disagreement about policy.",
+      "Some historians see Robespierre as a *zealot* so devoted to his cause that he allowed no compromise."
+    ],
+    "hook": "ZEALOT → 'ZEAL-lot': a lot of zeal, way too much.",
+    "check": {
+      "right": "The *zealot* refused to listen to any argument, insisting only his cause mattered.",
+      "wrong": "As a laid-back *zealot*, he shrugged and said he could take or leave the cause."
+    }
+  },
+  {
+    "word": "reticence",
+    "pos": "noun",
+    "definition": "a tendency to keep your thoughts and feelings to yourself",
+    "definitionEdited": true,
+    "synonyms": [
+      "reserve",
+      "restraint",
+      "taciturnity"
+    ],
+    "antonyms": [
+      "openness",
+      "frankness",
+      "talkativeness"
+    ],
+    "sentences": [
+      "Her *reticence* about her family made friends wonder what she was hiding, though she was only private.",
+      "The witness's *reticence* frustrated the lawyers, who had to pull each answer from him one by one.",
+      "Unlike his chatty cousins, Arun showed great *reticence* at dinner and answered only when asked."
+    ],
+    "hook": "RETICENCE → 'rarely-sense': he rarely sends out words about himself.",
+    "check": {
+      "right": "His *reticence* at the meeting meant that nobody learned what he really thought.",
+      "wrong": "The speaker's *reticence* was clear as she talked for an hour about every personal detail."
+    }
+  },
+  {
+    "word": "antipathy",
+    "pos": "noun",
+    "definition": "a deep, lasting feeling of hostility and dislike",
+    "definitionEdited": true,
+    "synonyms": [
+      "hostility",
+      "aversion",
+      "animosity"
+    ],
+    "antonyms": [
+      "affection",
+      "fondness",
+      "liking"
+    ],
+    "sentences": [
+      "The two rival families felt a long-standing *antipathy* that no wedding or holiday could soften.",
+      "Her *antipathy* toward broccoli was so strong that she would eat cold cereal rather than sit near it.",
+      "The senator's *antipathy* for his opponent was obvious from his sneer whenever the name came up."
+    ],
+    "hook": "ANTIPATHY → 'ANTI' = against + 'PATH' = feeling: feelings against.",
+    "check": {
+      "right": "His *antipathy* toward the new rule showed in the way he glared at the poster.",
+      "wrong": "He felt *antipathy* for the injured hiker and carried her to safety."
+    }
+  },
+  {
+    "word": "trepidation",
+    "pos": "noun",
+    "definition": "nervous fear about something that is about to happen",
+    "definitionEdited": true,
+    "synonyms": [
+      "dread",
+      "apprehension",
+      "anxiety"
+    ],
+    "antonyms": [
+      "calm",
+      "confidence",
+      "composure"
+    ],
+    "sentences": [
+      "With *trepidation*, Noor stepped onto the stage, her knees shaking as the curtain rose.",
+      "The soldiers waited in *trepidation* for the order to begin the attack at dawn.",
+      "I opened the envelope with *trepidation*, afraid the grade inside would crush my summer."
+    ],
+    "hook": "TREPIDATION → 'trip-a-nation': you're afraid you'll trip in front of a whole nation.",
+    "check": {
+      "right": "She felt *trepidation* as she walked up to the front of the room to present.",
+      "wrong": "He felt great *trepidation* about winning the prize and threw a party to celebrate."
+    }
+  },
+  {
+    "word": "chagrin",
+    "pos": "noun",
+    "definition": "embarrassed annoyance after your own failure",
+    "definitionEdited": true,
+    "synonyms": [
+      "mortification",
+      "embarrassment",
+      "humiliation"
+    ],
+    "antonyms": [
+      "pride",
+      "delight",
+      "satisfaction"
+    ],
+    "sentences": [
+      "To her *chagrin*, the dress she bought for the party was the same one the host was wearing.",
+      "Much to his *chagrin*, the magician's best trick flopped in front of the entire class.",
+      "The team's captain could only grimace in *chagrin* when his own fumble handed the other side the win."
+    ],
+    "hook": "CHAGRIN → 'SHA-grin': you give a sheepish grin to cover your embarrassment.",
+    "check": {
+      "right": "He read the corrected essay with *chagrin*, noticing he had spelled the title wrong.",
+      "wrong": "The champion smiled with *chagrin* as the crowd celebrated her record-breaking win."
+    }
+  },
+  {
+    "word": "dearth",
+    "pos": "noun",
+    "definition": "a serious lack of something that is needed",
+    "definitionEdited": true,
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "lack"
+    ],
+    "antonyms": [
+      "abundance",
+      "surplus",
+      "glut"
+    ],
+    "sentences": [
+      "A *dearth* of clean water forced the village to ration every drop.",
+      "The *dearth* of volunteers meant that the small club could not hold its yearly fair.",
+      "Despite my brother's endless talk, there was a *dearth* of actual facts in his argument."
+    ],
+    "hook": "DEARTH → 'dear-th': things get very dear (costly) when there's none to be found.",
+    "check": {
+      "right": "There is a *dearth* of parking downtown, so many drivers circle for half an hour.",
+      "wrong": "The cafeteria had a *dearth* of food, with stacks of full trays piled in every corner."
+    }
+  }
+]

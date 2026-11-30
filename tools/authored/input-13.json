@@ -1,0 +1,507 @@
+[
+ {
+  "word": "advocate",
+  "rarity": 4.21,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "push for something",
+  "synonyms": [
+   "recommend",
+   "urge"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "anomaly",
+  "rarity": 3.47,
+  "importance": 2,
+  "pos": "noun",
+  "definition": "deviation from the normal or common order or form or rule",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "arbitrary",
+  "rarity": 3.85,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "based on or subject to individual discretion or preference or sometimes impulse or caprice",
+  "synonyms": [
+   "absolute",
+   "capricious",
+   "impulsive",
+   "discretionary"
+  ],
+  "antonyms": [
+   "nonarbitrary"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "benign",
+  "rarity": 3.51,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "not dangerous to health; not recurrent or progressive (especially of a tumor)",
+  "synonyms": [],
+  "antonyms": [
+   "malignant"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ],
+  "altSense": "(medicine) not cancerous or dangerous (main = gentle, kindly)"
+ },
+ {
+  "word": "coherent",
+  "rarity": 3.63,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "marked by an orderly, logical, and aesthetically consistent relation of parts",
+  "synonyms": [
+   "consistent",
+   "logical",
+   "ordered",
+   "seamless"
+  ],
+  "antonyms": [
+   "incoherent"
+  ],
+  "senses": 4,
+  "tagged": 2,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "compelling",
+  "rarity": 3.98,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "driving or forcing",
+  "synonyms": [
+   "powerful"
+  ],
+  "antonyms": [
+   "powerless"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "succinct",
+  "rarity": 2.9,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "briefly giving the gist of something",
+  "synonyms": [
+   "compendious",
+   "compact",
+   "summary",
+   "concise"
+  ],
+  "antonyms": [
+   "prolix"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "consensus",
+  "rarity": 4.1,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "agreement in the judgment or opinion reached by a group as a whole",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "conventional",
+  "rarity": 4.25,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "following accepted customs and proprieties",
+  "synonyms": [
+   "received",
+   "customary",
+   "formulaic",
+   "stodgy"
+  ],
+  "antonyms": [
+   "unconventional"
+  ],
+  "senses": 7,
+  "tagged": 6,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "pervasive",
+  "rarity": 3.39,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "spreading or spread throughout",
+  "synonyms": [
+   "permeant",
+   "permeating",
+   "permeative",
+   "distributive"
+  ],
+  "antonyms": [
+   "collective"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "depict",
+  "rarity": 3.41,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "show in, or as in, a picture",
+  "synonyms": [
+   "picture",
+   "render",
+   "show"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "diligent",
+  "rarity": 3.23,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "quietly and steadily persevering especially in detail or exactness",
+  "synonyms": [
+   "persevering",
+   "patient"
+  ],
+  "antonyms": [
+   "impatient"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "diminish",
+  "rarity": 3.46,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "decrease in size, extent, or range",
+  "synonyms": [
+   "decrease",
+   "lessen",
+   "fall"
+  ],
+  "antonyms": [
+   "increase"
+  ],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "discrepancy",
+  "rarity": 3.29,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a difference between conflicting facts or claims or opinions",
+  "synonyms": [
+   "disagreement",
+   "divergence",
+   "variance"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "contentious",
+  "rarity": 3.31,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "inclined or showing an inclination to dispute or disagree, even to engage in law suits",
+  "synonyms": [
+   "combative",
+   "disputatious",
+   "disputative",
+   "litigious"
+  ],
+  "antonyms": [
+   "unargumentative"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as disputatious"
+  ]
+ },
+ {
+  "word": "dogmatic",
+  "rarity": 2.93,
+  "importance": 3,
+  "pos": "adjective",
+  "definition": "characterized by assertion of unproved or unprovable principles",
+  "synonyms": [
+   "narrow-minded",
+   "narrow"
+  ],
+  "antonyms": [
+   "broad-minded"
+  ],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "dubious",
+  "rarity": 3.49,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "fraught with uncertainty or doubt",
+  "synonyms": [
+   "doubtful",
+   "uncertain",
+   "unsure"
+  ],
+  "antonyms": [
+   "certain"
+  ],
+  "senses": 3,
+  "tagged": 2,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "empirical",
+  "rarity": 3.62,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "derived from experiment and observation rather than theory",
+  "synonyms": [
+   "confirmable",
+   "verifiable"
+  ],
+  "antonyms": [
+   "theoretical"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "endorse",
+  "rarity": 3.63,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "be behind; approve of",
+  "synonyms": [
+   "back",
+   "indorse",
+   "support"
+  ],
+  "antonyms": [],
+  "senses": 4,
+  "tagged": 3,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "explicit",
+  "rarity": 3.96,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "precisely and clearly expressed or readily observable; leaving nothing to implication",
+  "synonyms": [
+   "expressed",
+   "declared",
+   "stated",
+   "definitive"
+  ],
+  "antonyms": [
+   "implicit"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "implicit",
+  "rarity": 3.45,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "implied though not directly expressed; inherent in the nature of something",
+  "synonyms": [
+   "inexplicit",
+   "inherent",
+   "silent",
+   "tacit"
+  ],
+  "antonyms": [
+   "explicit"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition shares the word's root",
+   "definition contains bank word(s): inherent",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "facilitate",
+  "rarity": 3.99,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "make easier",
+  "synonyms": [
+   "ease",
+   "alleviate"
+  ],
+  "antonyms": [],
+  "senses": 3,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "feasible",
+  "rarity": 3.72,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "capable of being done with means at hand and circumstances as they are",
+  "synonyms": [
+   "executable",
+   "practicable",
+   "viable",
+   "workable"
+  ],
+  "antonyms": [
+   "impossible"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "fervent",
+  "rarity": 3.04,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "characterized by intense emotion",
+  "synonyms": [
+   "ardent",
+   "fervid",
+   "fiery",
+   "impassioned"
+  ],
+  "antonyms": [
+   "passionless"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 1,
+  "flags": []
+ },
+ {
+  "word": "hypothetical",
+  "rarity": 3.61,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "based primarily on surmise rather than adequate evidence",
+  "synonyms": [
+   "conjectural",
+   "divinatory",
+   "supposed"
+  ],
+  "antonyms": [
+   "empirical"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 1,
+  "flags": [
+   "definition contains bank word(s): surmise"
+  ]
+ }
+]

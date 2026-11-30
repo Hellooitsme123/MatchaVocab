@@ -1,0 +1,357 @@
+[
+ {
+  "word": "venerable",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "impressive by reason of age",
+  "synonyms": [
+   "old"
+  ],
+  "antonyms": [
+   "young"
+  ],
+  "flags": []
+ },
+ {
+  "word": "cynical",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "believing the worst of human nature and motives; having a sneering disbelief in e.g. selflessness of others",
+  "synonyms": [
+   "misanthropic",
+   "misanthropical",
+   "distrustful"
+  ],
+  "antonyms": [
+   "trustful"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "resilient",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "recovering readily from adversity, depression, or the like",
+  "synonyms": [
+   "spirited"
+  ],
+  "antonyms": [
+   "spiritless"
+  ],
+  "flags": [
+   "definition contains bank word(s): adversity",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "stringent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "demanding strict attention to rules and procedures",
+  "synonyms": [
+   "rigorous",
+   "tight",
+   "demanding"
+  ],
+  "antonyms": [
+   "undemanding"
+  ],
+  "flags": []
+ },
+ {
+  "word": "affluent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "having an abundant supply of money or possessions of value",
+  "synonyms": [
+   "flush",
+   "loaded",
+   "moneyed",
+   "wealthy"
+  ],
+  "antonyms": [
+   "poor"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "invoke",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "summon into action or bring into existence, often as if by magic",
+  "synonyms": [
+   "raise",
+   "conjure",
+   "evoke",
+   "stir"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fathom",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "come to understand",
+  "synonyms": [
+   "penetrate",
+   "bottom"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "augment",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "enlarge or increase",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "shrewd",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "marked by practical hardheaded intelligence",
+  "synonyms": [
+   "astute",
+   "sharp",
+   "smart"
+  ],
+  "antonyms": [
+   "stupid"
+  ],
+  "flags": []
+ },
+ {
+  "word": "utilitarian",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "having a useful function",
+  "synonyms": [
+   "useful",
+   "functional"
+  ],
+  "antonyms": [
+   "nonfunctional"
+  ],
+  "flags": []
+ },
+ {
+  "word": "deluge",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "an overwhelming number or amount",
+  "synonyms": [
+   "flood",
+   "inundation",
+   "torrent"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "incredulous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "not disposed or willing to believe; unbelieving",
+  "synonyms": [
+   "disbelieving",
+   "skeptical"
+  ],
+  "antonyms": [
+   "credulous"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "incongruous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "lacking in harmony or compatibility or appropriateness",
+  "synonyms": [
+   "discrepant",
+   "inappropriate",
+   "incompatible"
+  ],
+  "antonyms": [
+   "congruous"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "prosaic",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "not fanciful or imaginative",
+  "synonyms": [
+   "matter-of-fact",
+   "unrhetorical"
+  ],
+  "antonyms": [
+   "rhetorical"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "bulwark",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "defend with a bulwark",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition shares the word's root",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "debunk",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "expose while ridiculing; especially of pretentious or false claims and ideas",
+  "synonyms": [
+   "expose"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "eschew",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "avoid and stay away from deliberately; stay clear of",
+  "synonyms": [
+   "shun"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "acquiesce",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "to agree or express agreement",
+  "synonyms": [
+   "assent",
+   "accede"
+  ],
+  "antonyms": [
+   "dissent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "indolent",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "disinclined to work or exertion",
+  "synonyms": [
+   "faineant",
+   "lazy",
+   "otiose",
+   "slothful"
+  ],
+  "antonyms": [
+   "busy"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "admonish",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "advise or counsel in terms of someone's behavior",
+  "synonyms": [
+   "warn",
+   "discourage",
+   "monish"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "fatuous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "extremely silly or stupid",
+  "synonyms": [
+   "asinine",
+   "inane",
+   "stupid"
+  ],
+  "antonyms": [
+   "smart"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "ruminate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "chew the cuds",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "sagacious",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "acutely insightful and wise",
+  "synonyms": [
+   "perspicacious",
+   "sapient",
+   "wise"
+  ],
+  "antonyms": [
+   "foolish"
+  ],
+  "flags": []
+ }
+]

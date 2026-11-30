@@ -1,0 +1,420 @@
+[
+ {
+  "word": "ambivalent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "uncertain or unable to decide about what course to follow",
+  "synonyms": [
+   "uncertain",
+   "unsure"
+  ],
+  "antonyms": [
+   "certain"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "candid",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "characterized by directness in manner or speech; without subtlety or evasion",
+  "synonyms": [
+   "blunt",
+   "forthright",
+   "frank",
+   "free-spoken"
+  ],
+  "antonyms": [
+   "indirect"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "spurious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "ostensibly valid, but not actually valid",
+  "synonyms": [
+   "invalid"
+  ],
+  "antonyms": [
+   "valid"
+  ],
+  "flags": []
+ },
+ {
+  "word": "nefarious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "extremely wicked",
+  "synonyms": [
+   "villainous",
+   "wicked"
+  ],
+  "antonyms": [
+   "virtuous"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "tenuous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "lacking substance or significance",
+  "synonyms": [
+   "flimsy",
+   "fragile",
+   "slight",
+   "thin"
+  ],
+  "antonyms": [
+   "significant"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "intrepid",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "invulnerable to fear or intimidation",
+  "synonyms": [
+   "audacious",
+   "brave",
+   "dauntless",
+   "fearless"
+  ],
+  "antonyms": [
+   "timid"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "callous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "emotionally hardened",
+  "synonyms": [
+   "indurate",
+   "pachydermatous",
+   "insensitive"
+  ],
+  "antonyms": [
+   "sensitive"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "copious",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "large in number or quantity (especially of discourse)",
+  "synonyms": [
+   "voluminous",
+   "abundant"
+  ],
+  "antonyms": [
+   "scarce"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "frugal",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "avoiding waste",
+  "synonyms": [
+   "economical",
+   "scotch",
+   "sparing",
+   "stinting"
+  ],
+  "antonyms": [
+   "wasteful"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "clandestine",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "conducted with or marked by hidden aims or methods",
+  "synonyms": [
+   "cloak-and-dagger",
+   "hole-and-corner",
+   "hugger-mugger",
+   "hush-hush"
+  ],
+  "antonyms": [
+   "overt"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "adamant",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "impervious to pleas, persuasion, requests, reason",
+  "synonyms": [
+   "inexorable",
+   "intransigent",
+   "inflexible"
+  ],
+  "antonyms": [
+   "flexible"
+  ],
+  "flags": [
+   "same definition as intransigent"
+  ]
+ },
+ {
+  "word": "ubiquitous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "being present everywhere at once",
+  "synonyms": [
+   "omnipresent",
+   "present"
+  ],
+  "antonyms": [
+   "absent"
+  ],
+  "flags": []
+ },
+ {
+  "word": "scrutinize",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "to look at critically or searchingly, or in minute detail",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "disseminate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "cause to become widely known",
+  "synonyms": [
+   "circulate",
+   "circularize",
+   "circularise",
+   "distribute"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "quell",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "suppress or crush completely",
+  "synonyms": [
+   "squelch",
+   "quench"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "elicit",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "call forth (emotions, feelings, and responses)",
+  "synonyms": [
+   "arouse",
+   "enkindle",
+   "kindle",
+   "evoke"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms",
+   "same definition as evoke"
+  ]
+ },
+ {
+  "word": "refute",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "overthrow by argument, evidence, or proof",
+  "synonyms": [
+   "rebut"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "rectify",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "math: determine the length of",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "bolster",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "support and strengthen",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "evoke",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "call forth (emotions, feelings, and responses)",
+  "synonyms": [
+   "arouse",
+   "elicit",
+   "enkindle",
+   "kindle"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms",
+   "same definition as elicit"
+  ]
+ },
+ {
+  "word": "aberration",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a state or condition markedly different from the norm",
+  "synonyms": [
+   "deviance"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "nuance",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a subtle difference in meaning or opinion or attitude",
+  "synonyms": [
+   "nicety",
+   "shade",
+   "subtlety",
+   "refinement"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "propensity",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "an inclination to do something",
+  "synonyms": [
+   "leaning",
+   "tendency"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "plethora",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "extreme excess",
+  "synonyms": [
+   "overplus",
+   "superfluity",
+   "embarrassment"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "solace",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "comfort in disappointment or misery",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "folly",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "the trait of acting stupidly or rashly",
+  "synonyms": [
+   "foolishness",
+   "unwiseness"
+  ],
+  "antonyms": [
+   "wisdom"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "fortitude",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "strength of mind that enables one to endure adversity with courage",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ }
+]

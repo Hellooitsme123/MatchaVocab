@@ -1,0 +1,513 @@
+[
+ {
+  "word": "grandiloquent",
+  "rarity": 1.67,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "lofty in style",
+  "synonyms": [
+   "magniloquent",
+   "tall",
+   "rhetorical"
+  ],
+  "antonyms": [
+   "unrhetorical"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "harangue",
+  "rarity": 2.07,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "deliver a harangue to; address forcefully",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Use the VERB: lecture someone loudly and at length. Distinguish from tirade/diatribe/invective (nouns)."
+ },
+ {
+  "word": "inchoate",
+  "rarity": 2.06,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "only partly in existence; imperfectly formed",
+  "synonyms": [
+   "incipient",
+   "early"
+  ],
+  "antonyms": [
+   "late"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: only partly formed, not yet clear or organized."
+ },
+ {
+  "word": "inveterate",
+  "rarity": 2.34,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "habitual",
+  "synonyms": [
+   "chronic",
+   "usual"
+  ],
+  "antonyms": [
+   "unusual"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 1 words (want 4-20)"
+  ],
+  "note": "Sense: long-established and unlikely to change (an inveterate liar)."
+ },
+ {
+  "word": "invective",
+  "rarity": 2.41,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "abusive or venomous language used to express blame or censure or bitter deep-seated ill will",
+  "synonyms": [
+   "vituperation",
+   "vitriol"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): censure",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ],
+  "note": "Sense: insulting, abusive language itself."
+ },
+ {
+  "word": "loquacious",
+  "rarity": 2.11,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "full of trivial conversation",
+  "synonyms": [
+   "chatty",
+   "gabby",
+   "garrulous",
+   "talkative"
+  ],
+  "antonyms": [
+   "taciturn"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "same definition as garrulous"
+  ],
+  "note": "Sense: very talkative (not necessarily annoying). Distinguish from garrulous and verbose."
+ },
+ {
+  "word": "lugubrious",
+  "rarity": 2.02,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "excessively mournful",
+  "synonyms": [
+   "sorrowful"
+  ],
+  "antonyms": [
+   "joyful"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ],
+  "note": "Sense: exaggeratedly mournful. Distinguish from morose (sullen), maudlin and somber."
+ },
+ {
+  "word": "mendacious",
+  "rarity": 2.06,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "given to lying",
+  "synonyms": [
+   "untruthful"
+  ],
+  "antonyms": [
+   "truthful"
+  ],
+  "senses": 2,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ],
+  "note": "Sense: habitually lying. Distinguish from duplicity (two-faced deceit) and perfidious (betraying trust)."
+ },
+ {
+  "word": "misanthrope",
+  "rarity": 2.2,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "someone who dislikes people in general",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "munificent",
+  "rarity": 1.76,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "very generous",
+  "synonyms": [
+   "lavish",
+   "overgenerous",
+   "too-generous",
+   "unsparing"
+  ],
+  "antonyms": [
+   "stingy"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "same definition as lavish"
+  ],
+  "note": "Sense: extremely generous with gifts or money. Distinguish from magnanimous (generous in forgiving) and benevolent."
+ },
+ {
+  "word": "nascent",
+  "rarity": 3.08,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "being born or beginning",
+  "synonyms": [
+   "emergent",
+   "emerging",
+   "dissilient",
+   "parturient"
+  ],
+  "antonyms": [
+   "dying"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: just beginning to exist and develop. Distinguish from inchoate (not yet fully formed, disorganized)."
+ },
+ {
+  "word": "opprobrium",
+  "rarity": 2.11,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "state of disgrace resulting from public abuse",
+  "synonyms": [
+   "obloquy"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "no antonyms"
+  ],
+  "note": "Sense: harsh public criticism and disgrace."
+ },
+ {
+  "word": "parsimonious",
+  "rarity": 2.18,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "excessively unwilling to spend",
+  "synonyms": [
+   "penurious",
+   "stingy",
+   "ungenerous"
+  ],
+  "antonyms": [
+   "generous"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [],
+  "note": "Sense: extremely unwilling to spend, stingy. Distinguish from frugal (sensibly careful)."
+ },
+ {
+  "word": "perfidious",
+  "rarity": 2.09,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "tending to betray; especially having a treacherous character as attributed to the Carthaginians by the Romans",
+  "synonyms": [
+   "punic",
+   "treacherous",
+   "unfaithful"
+  ],
+  "antonyms": [
+   "faithful"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "phlegmatic",
+  "rarity": 2.07,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "showing little emotion",
+  "synonyms": [
+   "unemotional"
+  ],
+  "antonyms": [
+   "emotional"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ],
+  "note": "Sense: calm and unexcitable by temperament. Distinguish from stoic (enduring hardship without complaint) and nonchalant."
+ },
+ {
+  "word": "polemic",
+  "rarity": 2.64,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "of or involving dispute or controversy",
+  "synonyms": [
+   "controversial"
+  ],
+  "antonyms": [
+   "uncontroversial"
+  ],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Use the NOUN: a strongly worded attack on an idea or position."
+ },
+ {
+  "word": "prevaricate",
+  "rarity": 1.58,
+  "importance": 2,
+  "pos": "verb",
+  "definition": "be deliberately ambiguous or unclear in order to mislead or withhold information",
+  "synonyms": [
+   "equivocate",
+   "tergiversate",
+   "palter"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): ambiguous",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "probity",
+  "rarity": 2.39,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "complete and confirmed integrity; having strong moral principles",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): integrity",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "proclivity",
+  "rarity": 2.39,
+  "importance": 1,
+  "pos": "noun",
+  "definition": "a natural inclination",
+  "synonyms": [
+   "propensity",
+   "leaning"
+  ],
+  "antonyms": [],
+  "senses": 1,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no antonyms"
+  ],
+  "note": "Sense: a natural tendency, often toward something undesirable. Distinguish from propensity and penchant (bank words)."
+ },
+ {
+  "word": "propitious",
+  "rarity": 2.24,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "presenting favorable circumstances; likely to result in or show signs of success",
+  "synonyms": [
+   "golden",
+   "favorable",
+   "gracious"
+  ],
+  "antonyms": [
+   "unpropitious"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ],
+  "note": "Sense: favorable, giving good conditions for something. Distinguish from auspicious (a good sign of future success)."
+ },
+ {
+  "word": "puerile",
+  "rarity": 2.37,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "of or characteristic of a child",
+  "synonyms": [],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ],
+  "note": "Sense: childishly silly, immature."
+ },
+ {
+  "word": "rapacious",
+  "rarity": 2.39,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "living by preying on other animals especially by catching living prey",
+  "synonyms": [
+   "predatory",
+   "raptorial",
+   "ravening",
+   "vulturine"
+  ],
+  "antonyms": [
+   "unaggressive"
+  ],
+  "senses": 3,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [],
+  "note": "Main sense: aggressively greedy, grabbing.",
+  "altSense": "(of animals) preying on others"
+ },
+ {
+  "word": "sardonic",
+  "rarity": 2.58,
+  "importance": 2,
+  "pos": "adjective",
+  "definition": "disdainfully or ironically humorous; scornful and mocking",
+  "synonyms": [
+   "snarky",
+   "sarcastic"
+  ],
+  "antonyms": [
+   "unsarcastic"
+  ],
+  "senses": 1,
+  "tagged": 1,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "specious",
+  "rarity": 2.45,
+  "importance": 1,
+  "pos": "adjective",
+  "definition": "plausible but false",
+  "synonyms": [
+   "spurious",
+   "false"
+  ],
+  "antonyms": [
+   "true"
+  ],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "definition contains bank word(s): plausible",
+   "definition is 3 words (want 4-20)"
+  ],
+  "note": "Sense: seeming reasonable but actually false (an argument). Distinguish from spurious (fake, not genuine) and sophistry."
+ },
+ {
+  "word": "vacillate",
+  "rarity": 1.77,
+  "importance": 1,
+  "pos": "verb",
+  "definition": "be undecided about something; waver between conflicting positions or courses of action",
+  "synonyms": [
+   "hover",
+   "vibrate",
+   "oscillate"
+  ],
+  "antonyms": [],
+  "senses": 2,
+  "tagged": 0,
+  "tier": 3,
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ }
+]

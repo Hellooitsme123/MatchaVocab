@@ -1,0 +1,361 @@
+[
+ {
+  "word": "benevolent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "intending or showing kindness",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "amenable",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "disposed or willing to conform",
+  "synonyms": [
+   "conformable",
+   "compliant"
+  ],
+  "antonyms": [
+   "defiant"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "lucrative",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "producing a sizeable profit",
+  "synonyms": [
+   "moneymaking",
+   "remunerative",
+   "profitable"
+  ],
+  "antonyms": [
+   "unprofitable"
+  ],
+  "flags": []
+ },
+ {
+  "word": "aspire",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "have an ambitious plan or a lofty goal",
+  "synonyms": [
+   "aim"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "adversity",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a state of misfortune or affliction",
+  "synonyms": [
+   "hardship"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "equitable",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "fair to all parties as dictated by reason and conscience",
+  "synonyms": [
+   "just",
+   "honest",
+   "fair",
+   "evenhanded"
+  ],
+  "antonyms": [
+   "inequitable"
+  ],
+  "flags": []
+ },
+ {
+  "word": "encompass",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "include in scope; include as part of something broader; have as one's sphere or territory",
+  "synonyms": [
+   "embrace",
+   "comprehend",
+   "cover"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "meticulous",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "marked by precise accordance with details",
+  "synonyms": [
+   "punctilious",
+   "precise"
+  ],
+  "antonyms": [
+   "imprecise"
+  ],
+  "flags": [
+   "same definition as punctilious"
+  ]
+ },
+ {
+  "word": "proponent",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a person who pleads for a cause or propounds an idea",
+  "synonyms": [
+   "advocate",
+   "advocator",
+   "exponent"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "egalitarian",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "favoring social equality",
+  "synonyms": [
+   "classless",
+   "democratic"
+  ],
+  "antonyms": [
+   "undemocratic"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "tenet",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a religious doctrine that is proclaimed as true without proof",
+  "synonyms": [
+   "dogma"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "irreverent",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "showing lack of due respect or veneration",
+  "synonyms": [
+   "blasphemous",
+   "profane",
+   "aweless",
+   "awless"
+  ],
+  "antonyms": [
+   "reverent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "squander",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "spend thoughtlessly; throw away",
+  "synonyms": [
+   "waste",
+   "blow"
+  ],
+  "antonyms": [
+   "conserve"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "deplete",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "use up (resources or materials)",
+  "synonyms": [
+   "consume",
+   "eat",
+   "exhaust"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "extraneous",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "not pertinent to the matter under consideration",
+  "synonyms": [
+   "immaterial",
+   "impertinent",
+   "orthogonal",
+   "irrelevant"
+  ],
+  "antonyms": [
+   "relevant"
+  ],
+  "flags": []
+ },
+ {
+  "word": "ascribe",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "attribute or credit to",
+  "synonyms": [
+   "impute",
+   "assign",
+   "attribute"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "surmise",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "infer from incomplete evidence",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "anachronism",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "something located at a time when it could not have existed or occurred",
+  "synonyms": [
+   "mistiming",
+   "misdating"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "verbose",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "using or containing too many words",
+  "synonyms": [
+   "long-winded",
+   "tedious",
+   "windy",
+   "wordy"
+  ],
+  "antonyms": [
+   "concise"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "cacophonous",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "having an unpleasant sound",
+  "synonyms": [
+   "cackly",
+   "squawky",
+   "croaky"
+  ],
+  "antonyms": [
+   "euphonious"
+  ],
+  "flags": []
+ },
+ {
+  "word": "promulgate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "state or announce",
+  "synonyms": [
+   "proclaim",
+   "exclaim"
+  ],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "tractable",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "easily managed (controlled or taught or molded)",
+  "synonyms": [
+   "manipulable",
+   "ductile",
+   "malleable",
+   "docile"
+  ],
+  "antonyms": [
+   "intractable"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "soporific",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "sleep inducing",
+  "synonyms": [
+   "somniferous",
+   "somnific",
+   "hypnogogic"
+  ],
+  "antonyms": [
+   "stimulative"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ }
+]

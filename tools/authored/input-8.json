@@ -1,0 +1,360 @@
+[
+ {
+  "word": "cosmopolitan",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "growing or occurring in many parts of the world",
+  "synonyms": [],
+  "antonyms": [
+   "endemic"
+  ],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "deference",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "a courteous expression (by word or deed) of esteem or regard",
+  "synonyms": [
+   "respect"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "induce",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "cause to arise",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "innate",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not established by conditioning or learning",
+  "synonyms": [
+   "unconditioned",
+   "unlearned",
+   "naive"
+  ],
+  "antonyms": [
+   "conditioned"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "futile",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "producing no result or effect",
+  "synonyms": [
+   "ineffectual",
+   "otiose",
+   "unavailing",
+   "meaningless"
+  ],
+  "antonyms": [
+   "useful"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "transient",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "of a mental act; causing effects outside the mind",
+  "synonyms": [],
+  "antonyms": [
+   "immanent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms"
+  ]
+ },
+ {
+  "word": "stagnant",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "not circulating or flowing",
+  "synonyms": [
+   "dead",
+   "standing"
+  ],
+  "antonyms": [
+   "running"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "denounce",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "speak out against",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 3 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "procure",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "get by special effort",
+  "synonyms": [
+   "secure"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "credence",
+  "pos": "noun",
+  "tier": 1,
+  "definition": "the mental attitude that something is believable and should be accepted as true",
+  "synonyms": [
+   "acceptance"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "alienate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "arouse hostility or indifference in where there had formerly been love, affection, or friendliness",
+  "synonyms": [
+   "estrange",
+   "disaffect"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "substantiate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "establish or strengthen as with new evidence or facts",
+  "synonyms": [
+   "confirm",
+   "corroborate",
+   "sustain",
+   "support"
+  ],
+  "antonyms": [
+   "negate"
+  ],
+  "flags": [
+   "multi-sense definition: tighten",
+   "same definition as corroborate"
+  ]
+ },
+ {
+  "word": "nonchalant",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "marked by blithe unconcern",
+  "synonyms": [
+   "casual",
+   "insouciant",
+   "unconcerned"
+  ],
+  "antonyms": [
+   "concerned"
+  ],
+  "flags": []
+ },
+ {
+  "word": "judicious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "marked by the exercise of good judgment or common sense in practical matters",
+  "synonyms": [
+   "wise",
+   "heady",
+   "prudent"
+  ],
+  "antonyms": [
+   "imprudent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "trite",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "repeated too often; overfamiliar through overuse",
+  "synonyms": [
+   "banal",
+   "commonplace",
+   "hackneyed",
+   "old-hat"
+  ],
+  "antonyms": [
+   "original"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "incisive",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "having or demonstrating ability to recognize or draw fine distinctions",
+  "synonyms": [
+   "acute",
+   "discriminating",
+   "keen",
+   "knifelike"
+  ],
+  "antonyms": [
+   "unperceptive"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "laudable",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "worthy of high praise",
+  "synonyms": [
+   "applaudable",
+   "commendable",
+   "praiseworthy",
+   "worthy"
+  ],
+  "antonyms": [
+   "unworthy"
+  ],
+  "flags": []
+ },
+ {
+  "word": "vestige",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "an indication that something has been present",
+  "synonyms": [
+   "trace",
+   "tincture",
+   "shadow"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "posit",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "put (something somewhere) firmly",
+  "synonyms": [
+   "situate",
+   "fix",
+   "deposit"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "peremptory",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "offensively self-assured or given to exercising usually unwarranted power",
+  "synonyms": [
+   "autocratic",
+   "bossy",
+   "dominating",
+   "high-and-mighty"
+  ],
+  "antonyms": [
+   "submissive"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "irascible",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "quickly aroused to anger",
+  "synonyms": [
+   "choleric",
+   "hotheaded",
+   "hot-tempered",
+   "quick-tempered"
+  ],
+  "antonyms": [
+   "good-natured"
+  ],
+  "flags": []
+ },
+ {
+  "word": "jocular",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "characterized by jokes and good humor",
+  "synonyms": [
+   "jesting",
+   "jocose",
+   "joking",
+   "humorous"
+  ],
+  "antonyms": [
+   "humorless"
+  ],
+  "flags": []
+ },
+ {
+  "word": "obviate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "do away with",
+  "synonyms": [
+   "eliminate"
+  ],
+  "antonyms": [
+   "necessitate"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ }
+]

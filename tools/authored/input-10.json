@@ -1,0 +1,362 @@
+[
+ {
+  "word": "inhibit",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "prohibit, forbid, or prevent from doing something",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "culpable",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "deserving blame or censure as being wrong or evil or injurious",
+  "synonyms": [
+   "blameworthy",
+   "blamable",
+   "blameable",
+   "blameful"
+  ],
+  "antonyms": [
+   "innocent"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "rampant",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "unrestrained and violent",
+  "synonyms": [
+   "uncontrolled"
+  ],
+  "antonyms": [
+   "controlled"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "elusive",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "difficult to describe",
+  "synonyms": [
+   "unidentifiable"
+  ],
+  "antonyms": [
+   "identifiable"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "divergent",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "diverging from another or from a standard",
+  "synonyms": [
+   "different"
+  ],
+  "antonyms": [
+   "same"
+  ],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "erratic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "liable to sudden unpredictable change",
+  "synonyms": [
+   "fickle",
+   "mercurial",
+   "quicksilver",
+   "changeable"
+  ],
+  "antonyms": [
+   "unchangeable"
+  ],
+  "flags": [
+   "same definition as mercurial"
+  ]
+ },
+ {
+  "word": "lucid",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "(of language) transparently clear; easily understandable",
+  "synonyms": [
+   "limpid",
+   "luculent",
+   "pellucid",
+   "perspicuous"
+  ],
+  "antonyms": [
+   "unclear"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "cryptic",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "of an obscure nature",
+  "synonyms": [
+   "deep",
+   "inscrutable",
+   "mysterious"
+  ],
+  "antonyms": [
+   "explicable"
+  ],
+  "flags": [
+   "same definition as inscrutable"
+  ]
+ },
+ {
+  "word": "tranquil",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "(of a body of water) free from disturbance by heavy waves",
+  "synonyms": [
+   "placid",
+   "quiet",
+   "still",
+   "smooth"
+  ],
+  "antonyms": [
+   "stormy"
+  ],
+  "flags": []
+ },
+ {
+  "word": "flamboyant",
+  "pos": "adjective",
+  "tier": 1,
+  "definition": "marked by ostentation but often tasteless",
+  "synonyms": [
+   "showy",
+   "splashy",
+   "ostentatious",
+   "pretentious"
+  ],
+  "antonyms": [
+   "unostentatious"
+  ],
+  "flags": []
+ },
+ {
+  "word": "fluctuate",
+  "pos": "verb",
+  "tier": 1,
+  "definition": "cause to fluctuate or move in a wavelike pattern",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "malleable",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "easily influenced",
+  "synonyms": [
+   "ductile",
+   "tractable",
+   "manipulable"
+  ],
+  "antonyms": [
+   "intractable"
+  ],
+  "flags": [
+   "definition is 2 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "gregarious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "(of animals) tending to form a group with others of the same species",
+  "synonyms": [
+   "social"
+  ],
+  "antonyms": [
+   "ungregarious"
+  ],
+  "flags": []
+ },
+ {
+  "word": "fallacious",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "containing or based on a fallacy",
+  "synonyms": [
+   "unsound",
+   "invalid"
+  ],
+  "antonyms": [
+   "valid"
+  ],
+  "flags": [
+   "definition shares the word's root",
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "panacea",
+  "pos": "noun",
+  "tier": 2,
+  "definition": "(Greek mythology) the goddess of healing; daughter of Aesculapius and sister of Hygeia",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no synonyms",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "obstinate",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "tenaciously unwilling or marked by tenacious unwillingness to yield",
+  "synonyms": [
+   "stubborn",
+   "unregenerate",
+   "bloody-minded",
+   "cantankerous"
+  ],
+  "antonyms": [
+   "docile"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "abdicate",
+  "pos": "verb",
+  "tier": 2,
+  "definition": "give up, such as power, as of monarchs and emperors, or duties and obligations",
+  "synonyms": [
+   "renounce"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dispassionate",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "unaffected by strong emotion or prejudice",
+  "synonyms": [
+   "cold-eyed",
+   "impartial"
+  ],
+  "antonyms": [
+   "partial"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "attenuate",
+  "pos": "adjective",
+  "tier": 2,
+  "definition": "reduced in strength",
+  "synonyms": [
+   "faded",
+   "weakened",
+   "decreased"
+  ],
+  "antonyms": [
+   "increased"
+  ],
+  "flags": [
+   "definition is 3 words (want 4-20)"
+  ]
+ },
+ {
+  "word": "ostracize",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "expel from a community or group",
+  "synonyms": [
+   "banish",
+   "ban",
+   "shun"
+  ],
+  "antonyms": [],
+  "flags": [
+   "multi-sense definition: tighten",
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "dilettante",
+  "pos": "adjective",
+  "tier": 3,
+  "definition": "showing frivolous or superficial interest; amateurish",
+  "synonyms": [
+   "sciolistic",
+   "superficial"
+  ],
+  "antonyms": [
+   "profound"
+  ],
+  "flags": [
+   "multi-sense definition: tighten"
+  ]
+ },
+ {
+  "word": "compunction",
+  "pos": "noun",
+  "tier": 3,
+  "definition": "a feeling of deep regret (usually for some misdeed)",
+  "synonyms": [
+   "remorse",
+   "self-reproach"
+  ],
+  "antonyms": [],
+  "flags": [
+   "no antonyms"
+  ]
+ },
+ {
+  "word": "abrogate",
+  "pos": "verb",
+  "tier": 3,
+  "definition": "revoke formally",
+  "synonyms": [],
+  "antonyms": [],
+  "flags": [
+   "definition is 2 words (want 4-20)",
+   "no synonyms",
+   "no antonyms"
+  ]
+ }
+]
