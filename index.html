@@ -169,6 +169,23 @@
               <p class="settings-desc">These come up less often. Show one normally again if you want more practice with it.</p>
               <ul id="easy-list" class="easy-list"></ul>
             </section>
+            <section aria-labelledby="backup-title">
+              <h3 id="backup-title" class="settings-title">Backup &amp; transfer</h3>
+              <p class="settings-desc">Progress lives in this browser only. Save a backup file to keep it safe or move it to another browser or site, then load it there. Loading replaces everything here: progress, grade choice and game options.</p>
+              <div class="reset-actions">
+                <button id="backup-save" class="ghost-btn" type="button">Save backup file</button>
+                <button id="backup-load" class="ghost-btn" type="button">Load backup file</button>
+                <input id="backup-file" type="file" accept="application/json,.json" hidden>
+              </div>
+              <div id="backup-confirm" class="reset-confirm" role="group" aria-labelledby="backup-ask" hidden>
+                <p id="backup-ask"></p>
+                <div class="reset-actions">
+                  <button id="backup-yes" class="danger-btn" type="button">Yes, replace my progress</button>
+                  <button id="backup-no" class="secondary-btn" type="button">Cancel</button>
+                </div>
+              </div>
+              <p id="backup-done" class="hint" aria-live="polite"></p>
+            </section>
             <section aria-labelledby="reset-title">
               <h3 id="reset-title" class="settings-title">Reset progress</h3>
               <p class="settings-desc">Clears every word's misses, streaks and familiar status, plus today's accuracy, your day streak and best Blast scores. Your grade choice and game options stay.</p>

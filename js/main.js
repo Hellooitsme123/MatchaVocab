@@ -236,7 +236,90 @@
       startBtn.focus();
       done.textContent = 'Progress reset. Every word is fresh again.';
     });
-    $('#settings').addEventListener('toggle', () => { if (!$('#settings').open) hideConfirm(); });
+    $('#settings').addEventListener('toggle', () => { if (!$('#settings').open) { hideConfirm(); hideBackupConfirm(); } });
+    initBackup();
+  }
+
+  // ---------- backup & transfer ----------
+  // A backup is every localStorage key starting with "steep." (progress, tiers, prefs), as one JSON file.
+  const BACKUP_PREFIX = 'steep.';
+  let pendingBackup = null;
+  const hideBackupConfirm = () => { pendingBackup = null; $('#backup-confirm').hidden = true; };
+
+  function exportBackup() {
+    const data = {};
+    for (let i = 0; i < root.localStorage.length; i++) {
+      const k = root.localStorage.key(i);
+      if (k && k.startsWith(BACKUP_PREFIX)) data[k] = root.localStorage.getItem(k);
+    }
+    return { app: 'steep', version: 1, exportedAt: new Date().toISOString(), data };
+  }
+
+  // Returns the key -> raw-string map, or throws with a readable message.
+  function parseBackup(text) {
+    let b;
+    try { b = JSON.parse(text); } catch (e) { throw new Error("That file isn't valid JSON."); }
+    if (!b || b.app !== 'steep' || typeof b.data !== 'object' || !b.data) throw new Error("That file isn't a Steep backup.");
+    const entries = Object.entries(b.data).filter(([k, v]) => k.startsWith(BACKUP_PREFIX) && typeof v === 'string');
+    if (!entries.length) throw new Error('That backup is empty.');
+    for (const [, v] of entries) JSON.parse(v); // each value must itself be JSON
+    return { entries, exportedAt: b.exportedAt };
+  }
+
+  function initBackup() {
+    const done = $('#backup-done');
+    const file = $('#backup-file');
+
+    $('#backup-save').addEventListener('click', () => {
+      try {
+        const blob = new Blob([JSON.stringify(exportBackup(), null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `steep-backup-${P().dayKey()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        done.textContent = 'Backup saved. Check your downloads.';
+      } catch (e) {
+        done.textContent = "Couldn't read saved progress in this browser.";
+      }
+    });
+
+    $('#backup-load').addEventListener('click', () => { done.textContent = ''; file.value = ''; file.click(); });
+    file.addEventListener('change', async () => {
+      const f = file.files && file.files[0];
+      if (!f) return;
+      try {
+        pendingBackup = parseBackup(await f.text());
+      } catch (e) {
+        hideBackupConfirm();
+        done.textContent = e.message;
+        return;
+      }
+      const when = pendingBackup.exportedAt ? ` from ${new Date(pendingBackup.exportedAt).toLocaleString()}` : '';
+      $('#backup-ask').textContent = `Load the backup${when}? It replaces all progress and settings in this browser.`;
+      $('#backup-confirm').hidden = false;
+      $('#backup-no').focus();
+    });
+    $('#backup-no').addEventListener('click', () => { hideBackupConfirm(); $('#backup-load').focus(); });
+    $('#backup-yes').addEventListener('click', () => {
+      if (!pendingBackup) return;
+      try {
+        const old = [];
+        for (let i = 0; i < root.localStorage.length; i++) {
+          const k = root.localStorage.key(i);
+          if (k && k.startsWith(BACKUP_PREFIX)) old.push(k);
+        }
+        old.forEach((k) => root.localStorage.removeItem(k));
+        for (const [k, v] of pendingBackup.entries) root.localStorage.setItem(k, v);
+      } catch (e) {
+        hideBackupConfirm();
+        done.textContent = "Couldn't save to this browser's storage.";
+        return;
+      }
+      root.location.reload(); // every module re-reads storage on start
+    });
   }
 
   // ---------- results ----------
